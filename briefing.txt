@@ -1,85 +1,79 @@
 Weather.
 
-Today is soaking at five to ten degrees, then Sunday clears at two to ten and Monday turns cloudy at four to twelve. Today's deluge gives you permission to do nothing, Sunday's blue sky revokes it, and you will resent both.
+Mild and dry today at five to ten, then rain from Monday, heaviest Tuesday and Wednesday, at five to thirteen. Today's dry spell is the only one you get, so you will spend it deciding where to walk and the walk will be to the kettle.
 
-Here are the biggest news stories and how they connect. The Hormuz blockade is squeezing from both sides. The Financial Times counts at least six ships hit twice in two months to deter traffic; American aircraft disabled a commercial ship trying to run the blockade, and an adviser to Iran's supreme leader says the strait stays shut. The bill lands in Britain: energy bills for millions of households rise twenty-six percent in January, and the Bank of England's governor warns banks may pass a one point five billion pound tax rise on to customers. My speculation: both shocks cut demand while one lifts prices, which makes the Bank's seventeenth December decision harder.
+Here are the biggest news stories and how they connect. The Iran war is now a budget problem as well as an oil problem. The International Energy Agency's Birol says a harsh winter could push European energy prices higher and that the pre-war system is not coming back. Houthi missiles are still flying at Riyadh. Brussels is weighing a rollover of pandemic-era debt to buy a budget deal, and the Fed is still expected to hike on the eighth and ninth of December. My speculation: governments borrow and central banks tighten into the same energy shock.
 
 Politics and government.
 
-United States. Trump's embrace of Xi and Nvidia's Jensen Huang has stunned China hawks in Washington, who see a winner-take-all race for artificial intelligence. A planning commission meets in a rush to consider Trump's Washington building projects before he loses control of it to the new Congress in January.
+United States. Trump's food stamp cuts, passed in the domestic policy bill to root out fraud and push adults into work, have cost two million children their benefits.
 
-UK. Nearly all the Department for Work and Pensions' online systems are down after a cyber incident, including pensions, universal credit and disability benefit applications. Badenoch makes Tory candidates pledge to scrap net-zero targets.
+UK. The Department for Work and Pensions confirmed a cyber-attack a day after taking benefits and pension services offline; many systems are still down and the cause is not yet known. England's curriculum overhaul will teach pupils to spot scams and misinformation, add practical AI skills, and set aside daily reading time to counter mindless scrolling.
 
-Europe. Spain votes tomorrow; polls point to a People's Party and Vox coalition. In France, officials say far-right vigilantes have inflamed weeks of antigovernment unrest, fighting left-wing rivals in at least ten towns.
+Europe. Spain votes today. Polls point to a People's Party win that needs far-right Vox to govern, its first government role in half a century. Albania's Independence Day turned violent over corruption, with protesters, journalists and police hurt.
 
-East Africa. Kenya: Ruto begins the second phase of his western tour. Tanzania: the International Monetary Fund projects five point nine percent growth.
+Israel. Netanyahu offered to let Gadi Eisenkot serve first as prime minister in a rotation; they meet this morning, after October's inconclusive election left neither bloc a majority.
+
+East Africa. Kenya's presidency plans to spend eight point four billion shillings renovating State Houses. Tanzania: nothing.
+
+Africa. Herman Mashaba is Johannesburg's new mayor under a power-sharing deal with the ANC; strain between the ANC and the Democratic Alliance threatens the national unity government.
 
 Conflict and security.
 
-Iran. American aircraft fired precision munitions into the stern of the Pacific Archer as it tried to run the blockade. Italy says the drone that killed two Italians in Kuwait was Iranian-made; Tehran denies it.
+Iran. The coalition says it destroyed a Houthi ballistic missile fired at Riyadh; the Houthis claim hits on Riyadh airport, Jazan refinery and two power stations. The Washington Post says Iran used Starlink in attacks on American forces. The Financial Times says US forces repelled six drones at Britain's RAF Lakenheath this month, with Iran suspected.
 
-Ukraine. A Russian flotilla bound for Libya turned back after the Benghazi warship sinking. Ukrainian intelligence claims North Korea has stopped sending troops and missiles to Russia; unconfirmed. Zelensky likens Trump calling Putin his friend to befriending Hitler.
+Ukraine. Russia says it downed over twelve hundred drones overnight, near a record. A Russian strike killed seven at an enterprise in Nizhyn. Kyiv has restricted reporting of damage to key infrastructure.
 
-Gaza. An Israeli strike killed two Doctors Without Borders staff at a clinic; Israel says they were Hamas members.
+Myanmar. An air strike on a wedding venue killed twenty, including children, witnesses say.
 
 International affairs.
 
-Taiwan votes today in local elections; campaigns avoided China while Beijing weighed in. Victoria's state election is today, with polls favouring the Coalition. Costa Rica barred the United Nations Palestinian-territories rapporteur Francesca Albanese, who leaves today after two nights at the airport. Guinea-Bissau's military delayed civilian rule to twenty twenty-eight. Duterte's trial opens at the International Criminal Court next week. Disasters: El Nino floods in Ecuador, thirty-four dead, and Peru; a Peruvian military helicopter crash, eight dead; storms across Australia's east coast; hundreds of thousands still without power on the American East Coast.
+Yesterday's brief said Taiwan votes. Its ruling Democratic Progressive Party nearly doubled the local posts it controls, its best result in a decade, though the Kuomintang held Taipei and New Taipei. Beijing insists on reunification and says nothing changes. Yesterday's brief also said Victoria's polls favoured the Coalition. It won a majority and Labor suffered a historic defeat, with One Nation set for two lower house seats. New Zealand's Luxon needs the Opportunity Party to keep his coalition alive. Kazakhstan holds early local council elections today. Disasters: a magnitude five earthquake off Los Angeles with over forty aftershocks; a blast at an explosives depot near a school in Afghanistan's Kunar province, seven pupils dead.
 
 Economy and markets.
 
-UK. The January energy rise is cost-push from wholesale gas, not demand. Raising rates cannot lower the price of gas, only weaken demand, so the Phillips curve gives the Bank little to lean on. Banks passing on their tax rise would tighten credit without the Bank moving. For sterling, the Federal Reserve's eighth and ninth December meeting against the Bank's seventeenth is the variable.
+Europe. Brussels is weighing delaying repayments of pandemic recovery fund debt to secure the long-term budget. Mechanism: pushing repayment dates out lowers what member states owe in the coming budget. Intended effect: room for the Ukraine loan and farm money without bigger national contributions. Risk, my reading: frugal states call it borrowing against the future, and it leaves the next budget heavier.
 
-France. S and P cut its outlook to negative, saying political instability makes the deficit harder to tackle: a warning, not a downgrade.
+US. United Fidelity Bank, with branches in four states and the Virgin Islands, was seized, the biggest US bank failure since twenty twenty-four; First Citizens takes over. My inference: it strengthens the case against a large December hike.
 
-Oil. OPEC plus is expected to hold first-quarter output steady while it reviews members' capacity for the first time, to head off quota disputes that have pushed members out. Sources say Washington urged Venezuela and Iraq to consider leaving.
+China. Beijing is building a national market to trade wind and solar power in real time to cut coal use.
 
-Mexico. The peso lost more than seven percent in the week, nearly twenty to the dollar, then recovered a little, even as working poverty hit a record low. Growth data do not explain the fall.
-
-Korea. South Korea's chip boom risks becoming a tariff trap as a three hundred fifty billion dollar investment pledge to Washington looms.
-
-Business and industry.
-
-MPs will probe private equity's role on the high street after Poundland's collapse put over ten thousand jobs at risk. OpenAI countersued Apple for stealing trade secrets and accuses it of coercing suppliers that work with both. Centrica warns hundreds of jobs at its Rough gas storage are at risk after ministers rejected its proposals to bolster energy security.
+Ukraine. Russian bombing has halted steel production for the first time in the country's post-Soviet history, raising fears of zombie cities.
 
 Mergers and acquisitions.
 
-Yesterday's brief had Altria weighing a bid for Imperial Brands. It has until Christmas Eve to bid for the thirty-four billion dollar company. Deutsche Boerse's five point three billion euro Allfunds bid won European Union approval. Puig will buy seventy-five percent of perfume houses Parfums de Marly and Initio for one point two billion euros. Verizon is in talks to buy Fidium for six billion dollars from Searchlight Capital and Canada's BCI, a fibre push in New England.
+Eli Lilly has put its obesity windfall into thirty-four billion dollars of deals, spreading beyond weight-loss drugs. In the US, law firms are delaying private equity deals because investors want proof that AI will not wreck their billing model. In the UK, the businessman who rescued HMV is plotting a takeover of TG Jones, formerly WH Smith's high street chain.
 
 Science and technology.
 
-A southern China find includes Denisovan remains and an unknown archaic human lineage. Antarctic sea ice extent hit a new low. Artemis three's astronauts met their spacecraft.
+Google DeepMind's chief says the recent leap in its models comes from AI self-improvement. A plant-root-inspired adhesive joined tiny rat blood vessels in under nine minutes, against thirty-nine for stitching.
 
 Gadgets and consumer tech.
 
-Sony's flagship Walkman went on sale in Japan on Friday for six hundred fifty-five thousand yen; in the United States it costs about five thousand nine hundred dollars, shipping at the end of December.
+TrendForce says memory prices will stabilise in twenty twenty-seven and fall in twenty twenty-eight, earlier than makers claim.
 
 Energy and environment.
 
-Climate talks imploded, but the International Energy Agency's Birol says markets, data centres and energy security keep electrification rolling. Lagos and Alexandria are sinking fastest, exposing seven million people in African megacities to flooding by twenty fifty.
+The EPA found no elevated lead in drinking water after the Iowa detonation; soil and site results are pending.
 
 Health and medicine.
 
-England has more than six thousand pharmacies offering children flu jabs for the first time, after a surge in admissions; the NHS chief warns of a horrible spike.
-
-Built environment.
-
-Texas lifted its freeze on more than eighteen hundred data centre projects.
+Uganda launched Africa's first trial of Moderna's mRNA vaccine against the Bundibugyo strain of Ebola.
 
 Law and justice.
 
-Canada's Supreme Court upheld Quebec's ban on religious symbols for public servants, a win for its sovereigntist government that could complicate Carney.
+The tribunal for the law of the sea rejected, eighteen votes to three, Argentina's bid to halt the Sea Lion oil project off the Falklands, finding it lacked jurisdiction over the sovereignty dispute underneath. Argentina vows to continue.
 
 Culture and sport.
 
-Australia dropped Nathan Lyon from its Test squad. Tyson Fury is cleared to fight Anthony Joshua after his wife retracted her claim.
+Manchester United lost four-nil at home to Brentford. Real Madrid lost at home to Alaves, with Bellingham sent off. Palmeiras won a fourth Libertadores.
 
 Special interests and watchlist.
 
-Cars: Lynk and Co's seven-seat nine hundred L plug-in hybrid went on sale in China from about forty-nine thousand dollars. BMW's all-new i three launched in China from thirty-seven thousand dollars. Aviation: Norse Atlantic's Norwegian operating unit filed for bankruptcy and suspended all flights. Arsenal: Manchester City at the Emirates tomorrow at half past four. Chainlink: no official post. OriginTrail: nothing. Agronomics: nothing from the company; Italy's Grana Padano and Parmigiano Reggiano consortia urge the European Union to be on maximum alert over artificial proteins. Projectors, cameras: nothing.
+Cars: Toyota's Highlander nine X debuts early next year as its first range-extended electric car, with Huawei, CATL and GAC technology inside. Aviation: India's Akasa Air extended its Riyadh and Jeddah suspensions until January. Arsenal: Manchester City at the Emirates today at half past four, two draws in a row behind them. Chainlink: no official post; the Bank of Japan is exploring blockchain-based money alongside conventional payments. Agronomics, OriginTrail: unverified, feeds did not return. Cameras: nothing for Micro Four Thirds. BMW: nothing.
 
 Editorial picks.
 
-The Intelligence: whether a fever for lower-league football can help China's notoriously bad national game. Longreads: Power Slap, the face-slapping sport whose founder says it earned more sponsorship in two years than UFC did in ten.
+Aeon: models of the mind ignore metabolism, though the brain uses a fifth of the body's calories. Rest of World: foreign AI romance apps are hooking young Africans with no local safeguards.
 
-Not returning today: Euronews, covering Europe.
+Not returning today: AllAfrica, covering Sub-Saharan Africa; Dawn, covering South Asia; Google News feeds covering Kenya and Tanzania, North Africa, space, Agronomics, Chainlink, OriginTrail, mergers and acquisitions, cars, projectors, robot vacuums and travel trends; Pulitzer Center, covering editorial.
