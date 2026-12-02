@@ -1,73 +1,77 @@
 Weather.
 
-Wet and mild: ten to thirteen today with about twenty millimetres of rain, then about seventy millimetres on Wednesday at eight to thirteen, before Thursday turns dry at six to ten. You will check three weather apps, believe the driest one, and arrive soaked but vindicated.
+Wet today, eight to thirteen with about sixty-five millimetres of rain, then cloudy and dry on Thursday and Friday at eight to eleven. You will trust Thursday's dry forecast enough to wash the car, which the sky will take as a personal invitation.
 
-Here are the biggest news stories and how they connect. The AI boom is meeting its financing limits and its China politics at once. The Financial Times says OpenAI has struggled to close a funding round even after cutting its price tag and target, and the world's biggest miners have lost five hundred billion dollars as the AI buildout fades. Nvidia's Jensen Huang faces three House panels over Chinese ties, while Washington warns American firms that China could punish them for obeying United States law, two weeks before Trump hosts Xi in Miami. The Fed is still expected to hike on the eighth and ninth of December. My speculation: dearer money plus China risk reprices the AI trade from its edges inward.
+Here are the biggest news stories and how they connect. The AI trade is becoming a political trade. Jensen Huang spent nearly twelve hours before two House committees saying he gave no secrets to an alleged Chinese spy, restricted Nvidia chips were reportedly found at firms linked to her, and Commerce Secretary Lutnick refused to testify to a Senate committee on chip sales to China. Yet BlackRock has turned bullish on American stocks after the tech sell-off. Central banks keep tightening regardless; the Fed meets on the eighth and ninth of December. My speculation: markets price AI demand but not yet export-control enforcement.
 
 Politics and government.
 
-United States. Huang appears before three House panels behind closed doors, reportedly today, over his ties to Alice Huang; the Intelligence Committee says being excluded may delay the truth. Congress has under two weeks to avoid a shutdown.
+United States. Schumer beat Van Hollen to stay Senate Democratic leader, promising an economic populism agenda. Congress sent Trump a permitting overhaul that speeds energy and data-centre projects but weakens environmental laws.
 
-UK. Burnham wants a Group of Twenty accord on AI when Britain hosts next year, warning it could outpace human control; he told MPs the Department for Work and Pensions hack was enabled by AI, with six hundred extra staff deployed and services still offline. England scraps primary spelling and grammar tests and cuts exam time.
+UK. Channel Four pulled its Huw Edwards documentary shortly before broadcast. The Treasury warned departments against pay offers they cannot afford; unions call below-inflation pay a disgrace. Defence spending hit seventy point five billion pounds in twenty twenty-five, above the cold war peak, says a thinktank.
 
-Europe. Spain's Sanchez quit as Socialist leader and is giving up his seat; Vox is weighing joining a coalition under the People's Party's Feijoo. Sweden has formed a centre-right government, another blow to the left.
+Europe. Trump lifted decades-old curbs on Azerbaijan and signed a strategic charter. Macron says he will announce eight new nuclear reactors within days.
 
-East Africa. Kenya: Gachagua accuses the electoral commission chief of rigging the twenty twenty-seven vote; a strike paralyses Kenyatta National Hospital. Tanzania: nothing.
+East Africa. Kenya: the electoral commission is split over a fourteen billion shilling Miru Systems tender for the twenty twenty-seven vote; a poll has Ruto on thirty-seven percent, Sifuna twenty-nine. Tanzania: a priest is among five sentenced to death for murdering an albino child.
 
 Conflict and security.
 
-Iran. Iran says its mines hit three more ships in Hormuz and vows new naval steps against the American blockade; its security chief warns of the century's worst economic crisis if Washington resumes strikes. Netanyahu presses Trump for a new strike before Democrats take Congress.
+Iran. Tehran faces power cuts as the energy crisis deepens; Qatar is working to revive United States talks.
 
-Yemen. The coalition intercepted two Houthi cruise missiles aimed at Riyadh and six drones; the fighting has displaced three hundred seventy thousand.
+Israel. Eisenkot says he has coalition deals with all partners and is close to ousting Netanyahu, who urges supporters onto the streets.
 
-Gaza. Kushner calls on Hamas to disarm as the Board of Peace briefs Trump.
+Lebanon. Hezbollah supporters blocked Beirut roads over a cabinet decision to refer an explosives seizure to a court; a soldier died. Yemen: Houthis killed sixty Yemeni soldiers near the Saudi border.
 
-Russia. Putin signed a record military budget for twenty twenty-seven, seventeen point one trillion rubles.
+Ukraine. A rare daylight barrage killed at least five in Kyiv; shrapnel hit the British ambassador's residence.
 
 International affairs.
 
-Yesterday's brief said Kim Jong-un would make a state visit to China. He left Pyongyang by overnight train. Duterte pleaded not guilty as his International Criminal Court trial opened; his lawyers say it belongs in a domestic court. Estonia has closed its land border with Russia for at least six months after an attempted arson attack on a defence drone maker. Yesterday's brief said Victoria's Greens might become the opposition; Labor sources now concede the Greens hold more seats. Disasters: a magnitude six point eight earthquake in Chiapas, Mexico; a gas-cylinder ship explosion off Colombia, six missing; Los Angeles braces for flooding.
+Kim Jong-un held talks with Xi in Beijing, calling China his top foreign priority. India's lower house passed a bill expanding parliament by half and redrawing boundaries; the upper house is next. In Congo, Kabila-led rebels advanced, sending thousands into Burundi. The Pentagon says China tested a space weapon in orbit. Disasters: a migrant boat capsized off Mauritania, toll reported from fifty to over two hundred twenty; a super storm flooding Southern California; heavy rain in Wales.
 
 Economy and markets.
 
-AI financing. Reuters says giant AI listings are undercutting a key support for American stocks, because new share supply soaks up demand; the Financial Times says the metals index is down more than a quarter since August. Read-through: the capex cycle runs on cheap equity and debt, and both are tightening as the Fed leans to a hike. Bulls say compute demand still outruns supply; sceptics say circular financing is the weak link. Nvidia has created three senior compliance roles and tracking technology to blunt export-control risk.
+Buffett. Berkshire Hathaway says Warren Buffett has died at ninety-six. Greg Abel has been chief executive since January and Howard Buffett became chairman in September, so control does not change; the test is how the cash pile is deployed.
 
-Crypto. Trump Media sold bitcoin to repay a billion dollars of debt, and the Trump-family WLFI token fell sixty-nine percent in a week to a record low as its sponsor sold other tokens to pay down debt.
+Yen. Reports say Bank of Japan officials see a high chance of a December hike. Mechanism: raising the policy rate. Intended effect: narrow the gap with American rates to steady a yen at its weakest since July and cap imported inflation. Risk: a carry-trade unwind that hits global equities, or a hike too small to matter while the Fed tightens too. Read-through: a firmer yen tightens dollar funding for the AI trade; intervention risk is back.
 
-Nigeria. Dangote refinery raised two point zero five billion dollars, Africa's biggest listing, with demand over two and a half times the target; analysts expect deeper Lagos market liquidity.
+AI trade. BlackRock says wider AI adoption lifts American stocks' appeal, and Korea's Kospi rose a fifth day on Samsung and SK Hynix.
 
-US. Consumer sentiment surged after the midterms, the Conference Board says. Mexico's central bank lifted its growth forecast to one point nine percent from one point five after a stronger third quarter.
+Australia. Growth slowed to point three percent in the September quarter, below forecasts, as households tightened belts under five rate rises and dearer oil; the central bank governor says she has the guts to fight inflation.
 
 Business and industry.
 
-Thames Water's creditors raised their rescue funding to over one billion pounds to win Burnham's backing for a solvent deal. The Army's Ajax armoured vehicle programme gets another two point two billion pounds, taking its cost above eight billion.
+Ford will end car production in Germany after nearly a century, closing Cologne with twenty-three hundred jobs lost, citing Chinese competition and slow electric demand. Poundstretcher is for sale days after Poundland collapsed. Thames Water's lenders offer to write off forty percent of its seventeen billion pounds of debt.
 
 Mergers and acquisitions.
 
-EasyJet's profit slumped ahead of its five point seven billion pound Apollo takeover. Cinven tried to bar lenders from using law firm Gibson Dunn on a two point two billion dollar debt deal, part of a push for tighter creditor terms. KKR bid one point one billion dollars for Japan's Ichibanya curry chain, the latest overseas private-equity bite at Japanese fast food. Clariant will buy Ashland for four point seven billion dollars, and Targa Kinetik for thirteen point three billion, lifting its Permian gas processing a quarter.
+Capita's lenders are hiring City advisers amid doubts about its survival, after it dropped its chief executive and announced an emergency cash call. Lindblad Expeditions goes private in a three point two billion dollar sale. MidOcean has launched a two point three billion dollar bid to lift its stake in Australia's Santos. Tata Steel and APL Apollo will review their three point four seven billion dollar deal after investor backlash.
 
 Science and technology.
 
-Anthropic published a theoretical method to break post-quantum encryption, saying it poses no practical threat to current encrypted data. China imposed new robot export controls that could block American access to robotics hardware; Tesla still relies on China's supply chain. Cygnus XL is delivering eleven thousand pounds of cargo to the space station.
+Isar Aerospace unveiled Spectrum Super Heavy, a reusable rocket aimed at Europe's first super-heavy lifter, though it needs venture funding to reach the pad. Harvard scientists coaxed stem cells into the beginnings of a human midsection, a route to organ growing.
+
+Gadgets and consumer tech.
+
+Best Buy is returning Blu-ray discs to most stores, after saying it would stop in twenty twenty-four, on collector demand. Camera makers' October output fell nearly thirty percent year on year, with memory scarcity blamed.
+
+Energy and environment.
+
+Global temperatures stayed above two degrees over preindustrial for nearly two weeks, a streak with no modern precedent, as a record super El Niño builds.
 
 Health and medicine.
 
-Kennedy named Sara Brenner acting head of the Food and Drug Administration. Summit Therapeutics says its lung cancer drug ivonescimab beat Merck's Keytruda head to head outside China, a first.
-
-Law and justice.
-
-Paris's appeals court upheld Sarkozy's Libya-financing conviction, five years and a five-year office ban; he will appeal again. A judge halted Fort Hood gunman Nidal Hasan's firing-squad execution.
+Ebola. Volunteers in Congo received the first candidate vaccine against the Bundibugyo strain; deaths top six thousand. A suspected case at Nairobi airport tested negative.
 
 Culture and sport.
 
-Pochettino's first two Manchester United league games were both four-nil defeats. GTA six's album is the first video game soundtrack to top the Billboard chart.
+Michael Caine has died at ninety-three, from Alfie to The Dark Knight. Kenya sacked coach Benni McCarthy seven months before co-hosting the Africa Cup of Nations. Sindarov leads Gukesh four-two in the world chess final.
 
 Special interests and watchlist.
 
-Cars: Leapmotor revealed the twenty twenty-seven C-nineteen, a smaller seven-seat sibling of its D-nineteen flagship; market, price and date were not in the digest. Aviation: Norse Atlantic's parent will file for bankruptcy after rescue talks failed. Arsenal: six points clear; City wrote to the referees' body over five incidents in the two-all; Brentford away Wednesday night. Chainlink: no official post; support for eleven blockchains ended yesterday, including Core, Abstract and Zora, and the Reserve added four hundred fifty-two thousand LINK in November. Agronomics: nothing from the company; China cleared Changing Bio's precision-fermented whey protein, a first. OriginTrail, cameras, projectors, BMW: nothing.
+Cars: XPeng's G-nine-L seven-seat range-extender is listed for Australia; price and date were not in the digest. Aviation: FedEx ordered sixteen Boeing freighters, first American customer for the seven-seven-seven eight F. Arsenal: Brentford away tonight; Arteta says Arsenal are owed a lot over referee decisions. Chainlink: no official post; the Reserve added four point four million dollars of LINK, a sixty-ninth straight week without an outflow. Agronomics: nothing from the company; Britain announced a two hundred thirty-five million dollar engineering biology package. OriginTrail, cameras, projectors, BMW: nothing.
 
 Editorial picks.
 
-The Intelligence: conflict may be brewing in Colombia a decade after the FARC peace deal, and why Chicago students are crying over onions. Rest of World: mahjong is Silicon Valley's new networking game, helped by a trend called Chinamaxxing.
+The Intelligence: why the English flag is becoming taboo, and what teenagers really think about AI. New Lines: Syria's Daraa breadbasket is running dry as drought and unlicensed wartime wells drain groundwater.
 
-Not returning today: CSM Culture, covering society and culture.
+Not returning today: NYT Space, covering space.
