@@ -1,77 +1,87 @@
 Weather.
 
-Wet today, eight to thirteen with about sixty-five millimetres of rain, then cloudy and dry on Thursday and Friday at eight to eleven. You will trust Thursday's dry forecast enough to wash the car, which the sky will take as a personal invitation.
+Cloudy and damp today, eight to ten, then dry and bright Friday at six to eleven and foggy Saturday at five to seven. You will take Friday's clear sky as licence to leave the coat behind, and Saturday's fog will give you a long walk to regret it.
 
-Here are the biggest news stories and how they connect. The AI trade is becoming a political trade. Jensen Huang spent nearly twelve hours before two House committees saying he gave no secrets to an alleged Chinese spy, restricted Nvidia chips were reportedly found at firms linked to her, and Commerce Secretary Lutnick refused to testify to a Senate committee on chip sales to China. Yet BlackRock has turned bullish on American stocks after the tech sell-off. Central banks keep tightening regardless; the Fed meets on the eighth and ninth of December. My speculation: markets price AI demand but not yet export-control enforcement.
+Here are the biggest news stories and how they connect. Washington is closing in on Nvidia while Tokyo loses its grip on the yen. Jensen Huang has admitted for the first time that Nvidia chips were diverted to China, and lawmakers called the company's general counsel alarmingly clueless. The yen broke one hundred sixty to the dollar, its weakest since July, and Japanese and American finance chiefs meet online today. Both squeeze the dollar-funded AI trade days before the Fed meets on the eighth and ninth of December. My speculation: export-control enforcement and a possible Japanese intervention are the next two repricing events.
 
 Politics and government.
 
-United States. Schumer beat Van Hollen to stay Senate Democratic leader, promising an economic populism agenda. Congress sent Trump a permitting overhaul that speeds energy and data-centre projects but weakens environmental laws.
+United States. The Epstein files bill cleared Congress, the Senate unanimously, and goes to Trump, whose signature is uncertain. On Wednesday I said Commerce Secretary Lutnick had refused to testify on Nvidia. He now plans to testify under oath, behind closed doors, on the seventeenth of December.
 
-UK. Channel Four pulled its Huw Edwards documentary shortly before broadcast. The Treasury warned departments against pay offers they cannot afford; unions call below-inflation pay a disgrace. Defence spending hit seventy point five billion pounds in twenty twenty-five, above the cold war peak, says a thinktank.
+UK. The Rosebank oilfield decision is likely to slip into next year amid Labour splits. Hospitals, schools and power plants will be banned from paying hackers' ransoms. Smart glasses are banned from Parliament from Monday.
 
-Europe. Trump lifted decades-old curbs on Azerbaijan and signed a strategic charter. Macron says he will announce eight new nuclear reactors within days.
+Europe. NATO foreign ministers failed to agree any new deterrent against Russia; Rubio warns the war risks metastasising. Norway's governing party ousted the chair of the Nobel Peace Prize committee.
 
-East Africa. Kenya: the electoral commission is split over a fourteen billion shilling Miru Systems tender for the twenty twenty-seven vote; a poll has Ruto on thirty-seven percent, Sifuna twenty-nine. Tanzania: a priest is among five sentenced to death for murdering an albino child.
+East Africa. Kenya: Ruto switched on the first commercial oil production, in Turkana; the next budget plan shows a deficit of one point two three trillion shillings. Tanzania: the IMF projects five point nine percent growth.
 
 Conflict and security.
 
-Iran. Tehran faces power cuts as the energy crisis deepens; Qatar is working to revive United States talks.
+Yemen. Debris from an intercepted Houthi missile hit a Riyadh office tower, injuring four; the UN counts three hundred eighty thousand Yemenis displaced since August. Pakistan is sending defensive troops to Saudi Arabia under the Mecca pact.
 
-Israel. Eisenkot says he has coalition deals with all partners and is close to ousting Netanyahu, who urges supporters onto the streets.
+Israel. On Wednesday I said Eisenkot had deals with all partners. Bennett has now rejected a government backed by Arab-led parties, narrowing his path to ousting Netanyahu.
 
-Lebanon. Hezbollah supporters blocked Beirut roads over a cabinet decision to refer an explosives seizure to a court; a soldier died. Yemen: Houthis killed sixty Yemeni soldiers near the Saudi border.
+Lebanon. Hezbollah supporters protested a second evening over the court referral; a UN inquiry says Israel likely committed war crimes there.
 
-Ukraine. A rare daylight barrage killed at least five in Kyiv; shrapnel hit the British ambassador's residence.
+Ukraine. Russian strikes killed at least twenty-four, damaged the German embassy in Kyiv and the opera house. Russia's petrol output fell by a quarter in November under drone attacks.
 
 International affairs.
 
-Kim Jong-un held talks with Xi in Beijing, calling China his top foreign priority. India's lower house passed a bill expanding parliament by half and redrawing boundaries; the upper house is next. In Congo, Kabila-led rebels advanced, sending thousands into Burundi. The Pentagon says China tested a space weapon in orbit. Disasters: a migrant boat capsized off Mauritania, toll reported from fifty to over two hundred twenty; a super storm flooding Southern California; heavy rain in Wales.
+Senegal's president forced a budget through by decree to unlock a two point two billion dollar IMF bailout after his former prime minister's allies blocked it; snap elections are possible. The UAE quit the Sudan peace Quad. South Korea's Supreme Court upheld the five-year sentence for former first lady Kim. Maria Ressa told Duterte's International Criminal Court trial the drug-war killings began when he took office; his daughter Sara testifies Friday at her impeachment trial. Disasters: more than a hundred feared dead on a migrant boat off Mauritania; flooding and mudslides in Southern California; a heatwave across every Australian mainland state.
 
 Economy and markets.
 
-Buffett. Berkshire Hathaway says Warren Buffett has died at ninety-six. Greg Abel has been chief executive since January and Howard Buffett became chairman in September, so control does not change; the test is how the cash pile is deployed.
+Yen. Mechanism: the Bank of Japan's rate sits far below the Fed's three point seven five to four percent range, so capital flows to dollars. Intended effect of a hike or intervention: lift the yen and cap imported inflation; Rengo, the union federation, seeks wage rises of about six percent, giving the bank cover. Risk: a carry-trade unwind that hits global equities, or intervention that fades without rates. Read-through: a firmer yen tightens dollar funding for the AI trade.
 
-Yen. Reports say Bank of Japan officials see a high chance of a December hike. Mechanism: raising the policy rate. Intended effect: narrow the gap with American rates to steady a yen at its weakest since July and cap imported inflation. Risk: a carry-trade unwind that hits global equities, or a hike too small to matter while the Fed tightens too. Read-through: a firmer yen tightens dollar funding for the AI trade; intervention risk is back.
+Berkshire. The Financial Times says Greg Abel must chart a path for the one point two trillion dollar group while keeping Buffett's culture; Japanese investors expect his trading-house stakes to endure.
 
-AI trade. BlackRock says wider AI adoption lifts American stocks' appeal, and Korea's Kospi rose a fifth day on Samsung and SK Hynix.
+UK. Petrol fell sixteen pence in November, the biggest monthly drop on record, though far above pre-war levels, easing cost-push pressure before the Bank of England meets on the seventeenth. An Office for Budget Responsibility official says Britons may need to work into their seventies unless population grows sharply: the ageing arithmetic the next Budget cannot avoid.
 
-Australia. Growth slowed to point three percent in the September quarter, below forecasts, as households tightened belts under five rate rises and dearer oil; the central bank governor says she has the guts to fight inflation.
+US. Black Friday through Cyber Monday drew nearly two hundred twenty million shoppers against two hundred three million last year; the retail federation keeps its holiday forecast.
+
+Elsewhere. Mexico's remittances hit a two-year high of six point oh six nine billion dollars as the peso fell three point eight percent. Vietnam races for a US trade deal under fresh tariff threats.
 
 Business and industry.
 
-Ford will end car production in Germany after nearly a century, closing Cologne with twenty-three hundred jobs lost, citing Chinese competition and slow electric demand. Poundstretcher is for sale days after Poundland collapsed. Thames Water's lenders offer to write off forty percent of its seventeen billion pounds of debt.
+Flock is cutting three hundred fifty jobs, over a quarter, as cities drop its AI cameras. Business Insider cuts a quarter of staff, its third round this year, as AI erodes web traffic. Ford recalls over seven hundred thousand cars for carbon monoxide leaks.
 
 Mergers and acquisitions.
 
-Capita's lenders are hiring City advisers amid doubts about its survival, after it dropped its chief executive and announced an emergency cash call. Lindblad Expeditions goes private in a three point two billion dollar sale. MidOcean has launched a two point three billion dollar bid to lift its stake in Australia's Santos. Tata Steel and APL Apollo will review their three point four seven billion dollar deal after investor backlash.
+Gold Fields has raised its hostile bid for Australia's Northern Star, rejected in September, to about thirty-eight point five billion Australian dollars, which would create the world's second-largest gold miner. Activist Elliott wants Northern Star to open talks. Veolia buys ninety percent of Chinese membrane maker N-Tech. Safran is in talks for night-vision firm Theon.
 
 Science and technology.
 
-Isar Aerospace unveiled Spectrum Super Heavy, a reusable rocket aimed at Europe's first super-heavy lifter, though it needs venture funding to reach the pad. Harvard scientists coaxed stem cells into the beginnings of a human midsection, a route to organ growing.
+The European Space Agency released Gaia's largest data set, a map of two point eight billion stars. The NSA urges a faster move to quantum-resistant encryption, warning adversaries already hoard encrypted traffic.
 
 Gadgets and consumer tech.
 
-Best Buy is returning Blu-ray discs to most stores, after saying it would stop in twenty twenty-four, on collector demand. Camera makers' October output fell nearly thirty percent year on year, with memory scarcity blamed.
+Nikon announced the Z-seventy, an APS-C mirrorless with a new forty-one megapixel sensor aimed at sports and wildlife, two thousand two hundred dollars; the ship date was not in the digest.
 
 Energy and environment.
 
-Global temperatures stayed above two degrees over preindustrial for nearly two weeks, a streak with no modern precedent, as a record super El Niño builds.
+The EPA finalised a rule limiting states' power to block pipelines under the Clean Water Act. Australia approved its largest coalmine expansion in New South Wales history.
 
 Health and medicine.
 
-Ebola. Volunteers in Congo received the first candidate vaccine against the Bundibugyo strain; deaths top six thousand. A suspected case at Nairobi airport tested negative.
+The US proposed its first federal definition of ultraprocessed foods, with school lunch reform. The CDC will publish a plan to regain measles elimination status.
+
+Law and justice.
+
+Supreme Court justices sounded sceptical of AR-fifteen-style rifle bans, though NPR calls it no slam dunk. An appeals court cleared Nidal Hasan's firing-squad execution, scheduled for today.
+
+Society.
+
+A report finds the US population will shrink in twenty twenty-six on reduced immigration.
 
 Culture and sport.
 
-Michael Caine has died at ninety-three, from Alfie to The Dark Knight. Kenya sacked coach Benni McCarthy seven months before co-hosting the Africa Cup of Nations. Sindarov leads Gukesh four-two in the world chess final.
+Newcastle beat Manchester United two-one, deepening United's relegation worries. Bad Bunny is Spotify's most-streamed artist of twenty twenty-six, BTS in the top five.
 
 Special interests and watchlist.
 
-Cars: XPeng's G-nine-L seven-seat range-extender is listed for Australia; price and date were not in the digest. Aviation: FedEx ordered sixteen Boeing freighters, first American customer for the seven-seven-seven eight F. Arsenal: Brentford away tonight; Arteta says Arsenal are owed a lot over referee decisions. Chainlink: no official post; the Reserve added four point four million dollars of LINK, a sixty-ninth straight week without an outflow. Agronomics: nothing from the company; Britain announced a two hundred thirty-five million dollar engineering biology package. OriginTrail, cameras, projectors, BMW: nothing.
+Aviation: Delta will fly Seattle to Singapore daily on the A-three-fifty from late twenty twenty-seven, its third-longest route. Cars: Zeekr launched its seven GT electric wagon in Australia from fifty-five thousand nine hundred Australian dollars, about a quarter below the Dutch price. Cameras: SG-image's eighteen millimetre f-two-point-two Micro Four Thirds autofocus lens is now open to preorder. Arsenal: a late Ouattara equaliser at Brentford angered Arteta; north London derby at the weekend. Chainlink: no official post; Fidelity International scaled its first tokenised fund on Chainlink data. Agronomics: nothing from the company; the UK extended its cultivated-meat sandbox a year and added precision fermentation. OriginTrail, projectors, BMW, seven-seaters: nothing.
 
 Editorial picks.
 
-The Intelligence: why the English flag is becoming taboo, and what teenagers really think about AI. New Lines: Syria's Daraa breadbasket is running dry as drought and unlicensed wartime wells drain groundwater.
+The Intelligence: Kim Jong Un's China visit as a diplomatic upgrade for North Korea, and a global history of wine. Longreads: why diners on GLP-one drugs keep vomiting in San Francisco's fine-dining restaurants.
 
 Not returning today: NYT Space, covering space.

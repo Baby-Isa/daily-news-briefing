@@ -26,6 +26,7 @@ permission, a subagent error, something else).
 
 ## Log
 
+- 2026-12-03 — OK — 1212 words, Thursday edition, one failed source (NYT Space) noted on air; all checks passed, no DRIFT lines.
 - 2026-12-02 — OK — 1076 words, Wednesday edition, one failed source (NYT Space) noted on air; all checks passed, no DRIFT lines.
 - 2026-12-01 — OK — 1150 words, Tuesday edition, one failed source (CSM Culture) noted on air; all checks passed, no DRIFT lines.
 - 2026-11-30 — OK — 1075 words, Monday edition, one failed source (CSM Culture) noted on air; all checks passed, no DRIFT lines.
