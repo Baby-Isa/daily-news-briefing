@@ -1,87 +1,83 @@
 Weather.
 
-Cloudy and damp today, eight to ten, then dry and bright Friday at six to eleven and foggy Saturday at five to seven. You will take Friday's clear sky as licence to leave the coat behind, and Saturday's fog will give you a long walk to regret it.
+Foggy but dry today at eight to eleven, then a cloudy, nearly dry weekend at seven to ten. You will switch the fog lights on at the first hint of grey and still be driving with them on in Sunday's clear air.
 
-Here are the biggest news stories and how they connect. Washington is closing in on Nvidia while Tokyo loses its grip on the yen. Jensen Huang has admitted for the first time that Nvidia chips were diverted to China, and lawmakers called the company's general counsel alarmingly clueless. The yen broke one hundred sixty to the dollar, its weakest since July, and Japanese and American finance chiefs meet online today. Both squeeze the dollar-funded AI trade days before the Fed meets on the eighth and ninth of December. My speculation: export-control enforcement and a possible Japanese intervention are the next two repricing events.
+Here are the biggest news stories and how they connect. AI is now both the trade and the threat. The National Security Agency and eight big technology firms urged a rapid move to quantum-safe encryption, after OpenAI and Anthropic disclosures suggested AI could threaten it sooner than expected; Bitcoin hit a two-year low. Nvidia's Jensen Huang told the Senate under oath that chips are being smuggled into China, and investors cooled on TSMC. The Fed is expected to hike on the eighth and ninth of December. My speculation: a rate rise lands on an AI trade already questioning its security and its supply chain.
 
 Politics and government.
 
-United States. The Epstein files bill cleared Congress, the Senate unanimously, and goes to Trump, whose signature is uncertain. On Wednesday I said Commerce Secretary Lutnick had refused to testify on Nvidia. He now plans to testify under oath, behind closed doors, on the seventeenth of December.
+United States. Democrats reach two hundred sixty House seats after a Minnesota recount. Trump signed the permitting bill that speeds energy and data-centre projects, and denies planning to sack Hegseth.
 
-UK. The Rosebank oilfield decision is likely to slip into next year amid Labour splits. Hospitals, schools and power plants will be banned from paying hackers' ransoms. Smart glasses are banned from Parliament from Monday.
+UK. Burnham revives a levy on all households to replace the BBC licence fee; Washington is reportedly concerned by a streaming charge. The grid operator Neso's boss resigned. Scotland's budget freezes higher tax thresholds and adds a landlord tax.
 
-Europe. NATO foreign ministers failed to agree any new deterrent against Russia; Rubio warns the war risks metastasising. Norway's governing party ousted the chair of the Nobel Peace Prize committee.
+Europe. Russia summoned the British and French ambassadors over a fake transcript of Macron and Burnham plotting a Kaliningrad blockade. Lavrov rules out talks with both.
 
-East Africa. Kenya: Ruto switched on the first commercial oil production, in Turkana; the next budget plan shows a deficit of one point two three trillion shillings. Tanzania: the IMF projects five point nine percent growth.
+East Africa. Kenya: the electoral commission picked Korean firm Miru Systems for its election technology tender amid a storm. Ethiopia: backing grows for Abiy to become president next April. Tanzania: nothing.
 
 Conflict and security.
 
-Yemen. Debris from an intercepted Houthi missile hit a Riyadh office tower, injuring four; the UN counts three hundred eighty thousand Yemenis displaced since August. Pakistan is sending defensive troops to Saudi Arabia under the Mecca pact.
+Iran and Yemen. Saudi air defences intercepted another Houthi missile fired at Riyadh. An Iran-linked bulk carrier tried to breach the American blockade; Centcom says one hundred sixty-three vessels have been redirected.
 
-Israel. On Wednesday I said Eisenkot had deals with all partners. Bennett has now rejected a government backed by Arab-led parties, narrowing his path to ousting Netanyahu.
+Ukraine. Russia bombed Kyiv a third day, hitting a shopping centre; at least five were killed. The Wall Street Journal says Rubio privately told NATO allies he doubts Putin wants to end the war.
 
-Lebanon. Hezbollah supporters protested a second evening over the court referral; a UN inquiry says Israel likely committed war crimes there.
-
-Ukraine. Russian strikes killed at least twenty-four, damaged the German embassy in Kyiv and the opera house. Russia's petrol output fell by a quarter in November under drone attacks.
+Israel. On Thursday I said Bennett had rejected an Arab-backed government. Eisenkot is now close to a deal after a torpedo attempt backfired.
 
 International affairs.
 
-Senegal's president forced a budget through by decree to unlock a two point two billion dollar IMF bailout after his former prime minister's allies blocked it; snap elections are possible. The UAE quit the Sudan peace Quad. South Korea's Supreme Court upheld the five-year sentence for former first lady Kim. Maria Ressa told Duterte's International Criminal Court trial the drug-war killings began when he took office; his daughter Sara testifies Friday at her impeachment trial. Disasters: more than a hundred feared dead on a migrant boat off Mauritania; flooding and mudslides in Southern California; a heatwave across every Australian mainland state.
+India's parliament passed the bill expanding its legislatures and reserving a third of seats for women; critics fear gerrymandering as boundaries are redrawn. Brazil warned Mercosur partners it will cut its own trade deals if Argentina and Uruguay keep going outside the bloc, on the eve of today's summit. Carney conceded Canada will miss its twenty thirty climate target. Disasters: flooding in Southern California and Tijuana; at least thirty-eight dead in Indonesia's Papua violence; an Australian heatwave with Tasmanian bushfires.
 
 Economy and markets.
 
-Yen. Mechanism: the Bank of Japan's rate sits far below the Fed's three point seven five to four percent range, so capital flows to dollars. Intended effect of a hike or intervention: lift the yen and cap imported inflation; Rengo, the union federation, seeks wage rises of about six percent, giving the bank cover. Risk: a carry-trade unwind that hits global equities, or intervention that fades without rates. Read-through: a firmer yen tightens dollar funding for the AI trade.
+Encryption. On Tuesday I said Anthropic published a theoretical attack on post-quantum encryption, with no practical threat. Now the agency and eight firms, including Amazon, Apple, Google, Microsoft, OpenAI and Anthropic, urge an upgrade as soon as possible. Anthropic's paper leaves today's RSA encryption intact and the agency has not said what sparked the alarm. Crypto executives call it existential for Bitcoin, which has no one to order an upgrade. The crypto market fell below two trillion dollars. My inference: the threat is slow, the migration slower, and markets are pricing uncertainty, not a break.
 
-Berkshire. The Financial Times says Greg Abel must chart a path for the one point two trillion dollar group while keeping Buffett's culture; Japanese investors expect his trading-house stakes to endure.
+Nvidia. Lawmakers say Nvidia agreed to keep key technology outside the United States to win Beijing's approval of its seven billion dollar Mellanox deal; Huang calls it a nonpublic agreement. Read-through: export-control enforcement is an earnings risk for your largest look-through exposure.
 
-UK. Petrol fell sixteen pence in November, the biggest monthly drop on record, though far above pre-war levels, easing cost-push pressure before the Bank of England meets on the seventeenth. An Office for Budget Responsibility official says Britons may need to work into their seventies unless population grows sharply: the ageing arithmetic the next Budget cannot avoid.
+Fed. Markets expect a hike next week despite Trump's push for lower rates. Wall Street is set to open lower, SoftBank among the biggest fallers. A hike into an AI sell-off tests whether the capex cycle runs on cheap money.
 
-US. Black Friday through Cyber Monday drew nearly two hundred twenty million shoppers against two hundred three million last year; the retail federation keeps its holiday forecast.
-
-Elsewhere. Mexico's remittances hit a two-year high of six point oh six nine billion dollars as the peso fell three point eight percent. Vietnam races for a US trade deal under fresh tariff threats.
+Oil. Prices extended their fall as rising American supply offset Middle East disruption.
 
 Business and industry.
 
-Flock is cutting three hundred fifty jobs, over a quarter, as cities drop its AI cameras. Business Insider cuts a quarter of staff, its third round this year, as AI erodes web traffic. Ford recalls over seven hundred thousand cars for carbon monoxide leaks.
+TeraWulf, Anthropic's data-centre partner, seeks five billion dollars in bonds for a Kentucky site, its first post-IPO deal. Vinted is reportedly in talks to double its valuation to sixteen billion euros as secondhand sales boom. A federal court found Woolworths misled Australian shoppers with illusory discounts.
 
 Mergers and acquisitions.
 
-Gold Fields has raised its hostile bid for Australia's Northern Star, rejected in September, to about thirty-eight point five billion Australian dollars, which would create the world's second-largest gold miner. Activist Elliott wants Northern Star to open talks. Veolia buys ninety percent of Chinese membrane maker N-Tech. Safran is in talks for night-vision firm Theon.
+Hershey buys protein-bar maker Built Brands for two point eight billion dollars cash plus up to four hundred million contingent: snacking buys protein growth. Safran buys seventy percent of night-vision firm Theon at a three point nine two billion euro valuation. Tesla's chair sees progress on a merger with SpaceX, worth about three and a half trillion dollars, with no guarantee.
 
 Science and technology.
 
-The European Space Agency released Gaia's largest data set, a map of two point eight billion stars. The NSA urges a faster move to quantum-resistant encryption, warning adversaries already hoard encrypted traffic.
+Amazon bought one hundred twenty launches on Blue Origin's New Glenn, the largest launch contract ever. China's DeepSeek and Moonshot are pushing into physical AI to power humanoid robots; XPeng's humanoid heads for mass production in January.
 
 Gadgets and consumer tech.
 
-Nikon announced the Z-seventy, an APS-C mirrorless with a new forty-one megapixel sensor aimed at sports and wildlife, two thousand two hundred dollars; the ship date was not in the digest.
+Sony now takes pre-orders for refurbished PlayStation Fives of any version, as new ones are nearly impossible to find. Google's first big December update to its Googlebook laptop operating system fixes virtual desktops and file management.
 
 Energy and environment.
 
-The EPA finalised a rule limiting states' power to block pipelines under the Clean Water Act. Australia approved its largest coalmine expansion in New South Wales history.
+November's record heat reached levels models did not expect until the twenty thirties, and the World Meteorological Organization says the super El Nino persists into next year.
 
 Health and medicine.
 
-The US proposed its first federal definition of ultraprocessed foods, with school lunch reform. The CDC will publish a plan to regain measles elimination status.
+Flu hospitalisations in England are a record for the time of year.
+
+Built environment.
+
+Arup-SYSTRA will design Baltimore's roughly four billion dollar Key Bridge replacement.
 
 Law and justice.
 
-Supreme Court justices sounded sceptical of AR-fifteen-style rifle bans, though NPR calls it no slam dunk. An appeals court cleared Nidal Hasan's firing-squad execution, scheduled for today.
-
-Society.
-
-A report finds the US population will shrink in twenty twenty-six on reduced immigration.
+The Supreme Court declined to exempt a Maine parent from school vaccine requirements on religious grounds.
 
 Culture and sport.
 
-Newcastle beat Manchester United two-one, deepening United's relegation worries. Bad Bunny is Spotify's most-streamed artist of twenty twenty-six, BTS in the top five.
+South Africa's Pieter Coetze broke the hundred metre backstroke world record. Tiger Woods shot seventy-seven on his return after two years.
 
 Special interests and watchlist.
 
-Aviation: Delta will fly Seattle to Singapore daily on the A-three-fifty from late twenty twenty-seven, its third-longest route. Cars: Zeekr launched its seven GT electric wagon in Australia from fifty-five thousand nine hundred Australian dollars, about a quarter below the Dutch price. Cameras: SG-image's eighteen millimetre f-two-point-two Micro Four Thirds autofocus lens is now open to preorder. Arsenal: a late Ouattara equaliser at Brentford angered Arteta; north London derby at the weekend. Chainlink: no official post; Fidelity International scaled its first tokenised fund on Chainlink data. Agronomics: nothing from the company; the UK extended its cultivated-meat sandbox a year and added precision fermentation. OriginTrail, projectors, BMW, seven-seaters: nothing.
+Aviation: Air France-KLM is renamed Aravel Group; New York's JFK Terminal Six is open. Cars: BYD cars can now be bought on AliExpress in the UK. Arsenal: one-all at Brentford, blamed on final-third quality. Chainlink: no official post; the SEC chair wants broader rules for tokenised securities beyond a temporary exemption. Agronomics: nothing from the company; Eat Just's Good Meat Singapore equipment is being auctioned, and China's first biomanufacturing plan backs cultivated meat and microbial protein. OriginTrail, cameras, projectors, BMW, seven-seaters: nothing.
 
 Editorial picks.
 
-The Intelligence: Kim Jong Un's China visit as a diplomatic upgrade for North Korea, and a global history of wine. Longreads: why diners on GLP-one drugs keep vomiting in San Francisco's fine-dining restaurants.
+The Intelligence: the economic boom times are over for boomers, and the pirarucu, the Amazon's largest fish, gets the gourmet treatment. Longreads: one writer's war on leaf blowers and other noise.
 
-Not returning today: NYT Space, covering space.
+Not returning today: ArchDaily, covering urbanism; Euronews, covering Europe.

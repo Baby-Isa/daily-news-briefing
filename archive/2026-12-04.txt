@@ -1,0 +1,83 @@
+Weather.
+
+Foggy but dry today at eight to eleven, then a cloudy, nearly dry weekend at seven to ten. You will switch the fog lights on at the first hint of grey and still be driving with them on in Sunday's clear air.
+
+Here are the biggest news stories and how they connect. AI is now both the trade and the threat. The National Security Agency and eight big technology firms urged a rapid move to quantum-safe encryption, after OpenAI and Anthropic disclosures suggested AI could threaten it sooner than expected; Bitcoin hit a two-year low. Nvidia's Jensen Huang told the Senate under oath that chips are being smuggled into China, and investors cooled on TSMC. The Fed is expected to hike on the eighth and ninth of December. My speculation: a rate rise lands on an AI trade already questioning its security and its supply chain.
+
+Politics and government.
+
+United States. Democrats reach two hundred sixty House seats after a Minnesota recount. Trump signed the permitting bill that speeds energy and data-centre projects, and denies planning to sack Hegseth.
+
+UK. Burnham revives a levy on all households to replace the BBC licence fee; Washington is reportedly concerned by a streaming charge. The grid operator Neso's boss resigned. Scotland's budget freezes higher tax thresholds and adds a landlord tax.
+
+Europe. Russia summoned the British and French ambassadors over a fake transcript of Macron and Burnham plotting a Kaliningrad blockade. Lavrov rules out talks with both.
+
+East Africa. Kenya: the electoral commission picked Korean firm Miru Systems for its election technology tender amid a storm. Ethiopia: backing grows for Abiy to become president next April. Tanzania: nothing.
+
+Conflict and security.
+
+Iran and Yemen. Saudi air defences intercepted another Houthi missile fired at Riyadh. An Iran-linked bulk carrier tried to breach the American blockade; Centcom says one hundred sixty-three vessels have been redirected.
+
+Ukraine. Russia bombed Kyiv a third day, hitting a shopping centre; at least five were killed. The Wall Street Journal says Rubio privately told NATO allies he doubts Putin wants to end the war.
+
+Israel. On Thursday I said Bennett had rejected an Arab-backed government. Eisenkot is now close to a deal after a torpedo attempt backfired.
+
+International affairs.
+
+India's parliament passed the bill expanding its legislatures and reserving a third of seats for women; critics fear gerrymandering as boundaries are redrawn. Brazil warned Mercosur partners it will cut its own trade deals if Argentina and Uruguay keep going outside the bloc, on the eve of today's summit. Carney conceded Canada will miss its twenty thirty climate target. Disasters: flooding in Southern California and Tijuana; at least thirty-eight dead in Indonesia's Papua violence; an Australian heatwave with Tasmanian bushfires.
+
+Economy and markets.
+
+Encryption. On Tuesday I said Anthropic published a theoretical attack on post-quantum encryption, with no practical threat. Now the agency and eight firms, including Amazon, Apple, Google, Microsoft, OpenAI and Anthropic, urge an upgrade as soon as possible. Anthropic's paper leaves today's RSA encryption intact and the agency has not said what sparked the alarm. Crypto executives call it existential for Bitcoin, which has no one to order an upgrade. The crypto market fell below two trillion dollars. My inference: the threat is slow, the migration slower, and markets are pricing uncertainty, not a break.
+
+Nvidia. Lawmakers say Nvidia agreed to keep key technology outside the United States to win Beijing's approval of its seven billion dollar Mellanox deal; Huang calls it a nonpublic agreement. Read-through: export-control enforcement is an earnings risk for your largest look-through exposure.
+
+Fed. Markets expect a hike next week despite Trump's push for lower rates. Wall Street is set to open lower, SoftBank among the biggest fallers. A hike into an AI sell-off tests whether the capex cycle runs on cheap money.
+
+Oil. Prices extended their fall as rising American supply offset Middle East disruption.
+
+Business and industry.
+
+TeraWulf, Anthropic's data-centre partner, seeks five billion dollars in bonds for a Kentucky site, its first post-IPO deal. Vinted is reportedly in talks to double its valuation to sixteen billion euros as secondhand sales boom. A federal court found Woolworths misled Australian shoppers with illusory discounts.
+
+Mergers and acquisitions.
+
+Hershey buys protein-bar maker Built Brands for two point eight billion dollars cash plus up to four hundred million contingent: snacking buys protein growth. Safran buys seventy percent of night-vision firm Theon at a three point nine two billion euro valuation. Tesla's chair sees progress on a merger with SpaceX, worth about three and a half trillion dollars, with no guarantee.
+
+Science and technology.
+
+Amazon bought one hundred twenty launches on Blue Origin's New Glenn, the largest launch contract ever. China's DeepSeek and Moonshot are pushing into physical AI to power humanoid robots; XPeng's humanoid heads for mass production in January.
+
+Gadgets and consumer tech.
+
+Sony now takes pre-orders for refurbished PlayStation Fives of any version, as new ones are nearly impossible to find. Google's first big December update to its Googlebook laptop operating system fixes virtual desktops and file management.
+
+Energy and environment.
+
+November's record heat reached levels models did not expect until the twenty thirties, and the World Meteorological Organization says the super El Nino persists into next year.
+
+Health and medicine.
+
+Flu hospitalisations in England are a record for the time of year.
+
+Built environment.
+
+Arup-SYSTRA will design Baltimore's roughly four billion dollar Key Bridge replacement.
+
+Law and justice.
+
+The Supreme Court declined to exempt a Maine parent from school vaccine requirements on religious grounds.
+
+Culture and sport.
+
+South Africa's Pieter Coetze broke the hundred metre backstroke world record. Tiger Woods shot seventy-seven on his return after two years.
+
+Special interests and watchlist.
+
+Aviation: Air France-KLM is renamed Aravel Group; New York's JFK Terminal Six is open. Cars: BYD cars can now be bought on AliExpress in the UK. Arsenal: one-all at Brentford, blamed on final-third quality. Chainlink: no official post; the SEC chair wants broader rules for tokenised securities beyond a temporary exemption. Agronomics: nothing from the company; Eat Just's Good Meat Singapore equipment is being auctioned, and China's first biomanufacturing plan backs cultivated meat and microbial protein. OriginTrail, cameras, projectors, BMW, seven-seaters: nothing.
+
+Editorial picks.
+
+The Intelligence: the economic boom times are over for boomers, and the pirarucu, the Amazon's largest fish, gets the gourmet treatment. Longreads: one writer's war on leaf blowers and other noise.
+
+Not returning today: ArchDaily, covering urbanism; Euronews, covering Europe.
