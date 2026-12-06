@@ -1,85 +1,69 @@
 Weather.
 
-Cloudy all three days, eight to ten today, seven to nine Sunday, six to eight Monday, with drizzle today and none by Monday. Three identical grey days remove every excuse, so you will announce a Sunday project and spend it checking the sky for one.
+Cloudy and dry for three days: six to nine today, three to seven Monday, three to nine Tuesday, with the rain holding off until Thursday. Monday's three degrees will have you in the big coat at breakfast and carrying it by lunch, a routine you will call planning.
 
-Here are the biggest news stories and how they connect. The AI trade lost its footing on three fronts at once. Nvidia delayed its quarterly report and admitted weak financial controls, a day after Huang's Senate grilling; its shares fell eight percent. American employers cut six thousand jobs against an expected gain of ninety thousand. The OECD, the rich-country economic forum, lifted world growth but named an AI crash plus dear energy as the main risk. The Fed meets Tuesday and Wednesday with a hike expected. My speculation: raising rates into falling payrolls and a wounded AI leader is the real stress test.
+Here are the biggest news stories and how they connect. The dollar is this week's pressure point. It is at its strongest against a basket of peers since March last year, on bets the Fed hikes Wednesday, while the yen sits near one hundred sixty and Tokyo weighs intervention. A dearer dollar tightens funding for the AI trade just as the Financial Times shows how concentrated it is: SK Hynix and TSMC each take nearly a fifth of revenue from Nvidia, itself under board and congressional scrutiny. Meanwhile the Central Intelligence Agency says Putin will not talk peace before spring, so the energy shock lingers. My speculation: Wednesday's guidance matters more than the hike.
 
 Politics and government.
 
-United States. Trump named UN ambassador Mike Waltz his new press secretary, renamed a California forest for John Wayne after Orange County dropped his name from its airport, and pardoned Billie Holiday posthumously.
+United States. Lawmakers are negotiating a deal to avert a shutdown next week that may include language restricting the Iran war; Hegseth is pressing for the full one point five trillion dollar military request. Senator Gallego says Democrats will use their coming majority to end the war. The Central Intelligence Agency director broadly confirmed Alice Huang's ties to Chinese intelligence.
 
-UK. Chancellor John Healey released one point two billion pounds into the miners' pension scheme, lifting pensions for more than one hundred thousand former miners. Reform's Hull and East Yorkshire mayor, Luke Campbell, quit the party over press intrusion.
+UK. Badenoch calls the proposed charge extending the licence fee to streaming a Netflix tax, wrong and unfair, and wants ministers back at the drawing board. The BBC's director-general calls it a moment of genuine jeopardy. Three Channel Four non-executive directors will step down next month after the Huw Edwards documentary row.
 
-Europe. Christine Lagarde will leave the European Central Bank to chair the World Economic Forum from around March. The Dutch prime minister called a US chip export-control bill exceptionally unwise because it threatens ASML.
+Europe. Le Pen, frontrunner for next year's French presidency, is to meet Italy's Meloni in a surprise rapprochement.
 
-East Africa. Kenya: Sifuna says citizens may scrutinise Miru Systems, the firm picked for election technology. Ethiopia: lawmakers backed the constitutional change that lets Abiy become president. Tanzania: nothing.
+East Africa. Kenya: Ruto has given Mudavadi an expanded Executive Office role, making him unofficial number two and sidelining Kindiki; Gachagua questions it. Turkana crude has reached Mombasa, with exports targeted for March. Tanzania: nothing.
 
 Conflict and security.
 
-Iran. A US F-sixteen went down near Hormuz; the pilot was rescued. Centcom says the cause is under investigation; the Pentagon reportedly believes an Iranian missile hit it. Trump says the US could finish Iran off whenever it wants. Pakistan offered to host talks; Iran says it is ready.
+Iran. On Saturday I said the Pentagon believed an Iranian missile downed the American F-sixteen near Hormuz. Investigators are now reported to be probing friendly fire, and Iran says another American jet shot it down by mistake; Centcom has not confirmed. The Revolutionary Guards say five tankers on an unauthorised route caught fire in the strait. Regional ministers in Doha urged dialogue.
 
-Yemen. Saudi air defences intercepted a Houthi drone and two missiles aimed at Riyadh since Friday.
+Ukraine. The Central Intelligence Agency director says Putin plans to break Kyiv this winter. Britain's spy chief puts Russian dead above six hundred thousand. Saturday's attacks killed at least eight, including a drone strike at a Zaporizhzhia Christmas tree.
 
-Ukraine. A Russian missile attack on Kyiv killed two. A blast at Sarov, Russia's main nuclear weapons research centre, killed five; officials say a non-nuclear site, under control.
-
-Israel. Eisenkot promises a new government next week without Netanyahu.
+Israel and Lebanon. Eisenkot faces a Sunday-night deadline to announce a government or ask two more weeks. Hezbollah protests entered a fifth day, its chief vowing to continue indefinitely; over eighty soldiers and police were hurt.
 
 International affairs.
 
-Mercosur's presidents, as Milei took the bloc's chair, backed Argentina's Falklands claim and called resource exploitation there, meaning the Sea Lion oil project, incompatible with UN resolutions. Gambians vote today; Barrow seeks a third term amid blackouts and high prices. Singapore and Malaysia pledged to speed their Johor economic zone as a hedge against US tariffs. Putin will skip the Miami G-twenty summit; Lavrov leads. Gunmen took about thirty hostages, including two Australians, at Barrick's Reko Diq mine in Pakistan. Disasters: twenty-six dead in a truck fire in a Fujian expressway tunnel; Papua unrest toll at sixty-two.
+Eight hostages died in the Reko Diq mine attack in Pakistan, including an Australian and two South Africans; all seven attackers and a soldier were killed. Gambia's count follows Saturday's vote, with Barrow favoured for a third term. Niger has expelled over a thousand people from its Arab communities to Chad, including people born in both countries. Albanese vowed to contest the twenty twenty-eight election amid Labor unease over the Victorian rout. Disasters: flash floods in Portugal's Azores; dozens dead after illicit alcohol in India's Odisha; three Channel crossing deaths in two days.
 
 Economy and markets.
 
-Jobs. Employers cut six thousand jobs in November, the first loss since July, with the prior two months revised down seventy-eight thousand. Unemployment still fell to four percent because the workforce is shrinking with fewer immigrants: a supply shock, not weak demand, so the Phillips curve still points to inflation pressure.
+Fed. Mechanism: a rate rise of at least a quarter point is fully priced for Wednesday, with the two-year Treasury yield near four point seven percent. Intended effect: stop energy-driven inflation seeping into expectations. Risk: monetarists say hiking into a supply shock cuts demand without cutting oil, while a strong dollar exports tightening to dollar borrowers and payrolls just fell six thousand. Read-through: the Financial Times calls it yield supremacy, the dollar up nearly ten percent. For a sterling spender holding dollar equities, that cushions falls, but the next test is the Bank of England on the seventeenth.
 
-Fed. Mechanism: a rate hike, the second this year, is expected Wednesday. Intended effect: hold inflation expectations down through the energy shock. Risk: monetarists say hiking into a supply shock cuts demand without cutting oil prices, while hawks say waiting lets expectations drift; the jobs print arms the doves. Read-through: a hike tightens financing for the AI capex cycle and lifts the dollar.
+Chips. SK Hynix and TSMC rely on Nvidia for almost a fifth of revenue and are seeking other customers. Nvidia's legal and governance trouble is therefore their revenue risk, concentrated in Taiwan and Korea.
 
-Nvidia. On Friday I said Huang told the Senate chips were smuggled to China. Nvidia has now delayed its quarterly filing, citing the board's probe of Huang and possible export-control violations, and says controls over financial reporting had material weaknesses; it says past results are not misstated. For your largest look-through exposure, that is governance risk on top of export risk.
-
-OECD. World growth this year is lifted to three point two percent from two point nine, Britain's to one point six from one point one. A crash in AI shares plus dear energy could cost seven tenths of a point next year. UK inflation is projected near three point nine percent in twenty twenty-seven, which keeps the Bank of England hawkish.
-
-Business and industry.
-
-The SEC sued Timur Turlov, president of the world chess federation, and his Freedom Holding for securities fraud over nearly four billion dollars of shares, mid-way through the world championship match his company sponsors; the company denies it. TSMC broke ground on its fifth Arizona plant with Trump present, reportedly pledging another hundred billion dollars of US investment.
-
-Mergers and acquisitions.
-
-Apollo and Canada's pension fund CPP Investments will take Capital Power private at eighty-five Canadian dollars a share, a twenty-three percent premium, about fourteen billion Canadian dollars of equity: pension money buying the power behind AI demand. Altria and Japan Tobacco are weighing a bid for Imperial Brands, reportedly splitting its assets by geography to avoid antitrust trouble; Altria must bid or walk away by December twenty-fourth. Clariant will buy Ashland for four point seven billion dollars.
+Markets. The two big American exchanges are extending trading hours to serve global investors, edging towards round-the-clock trading.
 
 Science and technology.
 
-On Friday I said the NSA urged quantum-safe encryption. Chrome will now stop trusting popular secure-web certificates in March. The European Space Agency wants its own human spaceflight programme, citing uncertainty over access.
+OpenAI and Anthropic will move to post-quantum encryption by the first half of next year, after warning of weaknesses in current internet cryptography. China's Tianwen-two probe collected its first samples from asteroid twenty sixteen H-O-three, a quasi-satellite of Earth.
 
 Gadgets and consumer tech.
 
-Commodore's Callback flip phone ships at three hundred ninety-nine dollars, blocking social apps, with its own plan from ten dollars a month in the US, eight pounds in the UK. Chamberlain, maker of LiftMaster garage openers, will from January sixth hold a permanent licence to use its camera data, including for AI training.
-
-Energy and environment.
-
-The International Energy Agency calls the Hormuz crisis the largest energy shock in history, turbocharging electrification, yet the world remains on course for at least two point four degrees of warming.
+Memory costs keep biting: the sixteen gigabyte Raspberry Pi five now costs three hundred eighty-five dollars, over three times its one hundred twenty dollar launch price. Micron is exiting mobile phone storage, after dropping its Crucial retail sales.
 
 Health and medicine.
 
-The FDA approved the first drug specifically for primary central nervous system lymphoma, a rare, aggressive cancer. Five dairy workers in Washington and Oregon caught bird flu.
+Somalia's suspected cholera cases rose over sixty percent in three weeks as El Nino floods deepen, the World Health Organization says.
+
+Built environment.
+
+Victoria's new premier, Jess Wilson, will weigh cancelling Melbourne's Suburban Rail Loop in a three-month review led by Sir Rod Eddington.
 
 Law and justice.
 
-Nidal Hasan is scheduled to face a firing squad at Fort Hood today, the military's first execution since nineteen sixty-one, after the Supreme Court refused to halt it. John Bolton got six months for retaining classified documents.
-
-Society.
-
-A Japanese family court recognised a same-sex marriage performed abroad, the first ruling of its kind.
+On Saturday I said Nidal Hasan faced a firing squad that day. He was executed, the military's first execution since nineteen sixty-one.
 
 Culture and sport.
 
-Cliff Richard became the oldest man to have a UK number one album.
+Red Bull's Hadjar took a first pole for today's Abu Dhabi season finale, ahead of both Mercedes and Verstappen. Manchester United ended their winless run at Coventry after a fan protest delayed kickoff.
 
 Special interests and watchlist.
 
-Aviation: India's SpiceJet will suspend all scheduled flights for six days. Cars: Chery's Omoda and Jaecoo passed one hundred thousand UK sales this year, more than their first two years combined. Arsenal: away at Tottenham Sunday, listed for four thirty, after a run of draws. Chainlink: no official post; Chainlink Labs urged the US commodities regulator to write oracle rules. Agronomics: nothing from the company; China cleared Changing Bio's precision-fermented whey protein, the first. OriginTrail, cameras, projectors, BMW, seven-seaters: nothing.
+Aviation: KLM cancelled over ninety intercontinental flights this month for lack of available aircraft; the American aviation regulator issued a second Airbus A-two-twenty safety order in a week after a jammed thrust lever. Cars: Geely's UK chief says China's electric price war is coming to Britain, with new entrants forcing rivals to cut. A seven-seat Honda Avancier hybrid is likely in India in twenty twenty-seven, aimed at the Fortuner, no price yet. Arsenal: at Tottenham at four thirty today after a run of draws. Chainlink: no official post. Agronomics, OriginTrail, cameras, projectors, BMW: nothing.
 
 Editorial picks.
 
-Longreads: two men switched at birth in North Dakota lived each other's lives for thirty-six years until a DNA test; and Pedro Pascal on a childhood begun in hiding from Chile's dictatorship.
+Rest of World: satellite internet is not shutdown-proof, because states control licences, spectrum and gateways. New Lines: Algeria's Men of Dawn campaign, getting children to dawn prayers, has spread across the Muslim world and alarms Gulf critics who see the Muslim Brotherhood behind it.
 
-Not returning today: CoinDesk, covering Chainlink; Green Queen, covering Agronomics.
+Not returning today: CoinDesk, covering Chainlink.

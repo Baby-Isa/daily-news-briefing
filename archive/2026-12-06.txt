@@ -1,0 +1,69 @@
+Weather.
+
+Cloudy and dry for three days: six to nine today, three to seven Monday, three to nine Tuesday, with the rain holding off until Thursday. Monday's three degrees will have you in the big coat at breakfast and carrying it by lunch, a routine you will call planning.
+
+Here are the biggest news stories and how they connect. The dollar is this week's pressure point. It is at its strongest against a basket of peers since March last year, on bets the Fed hikes Wednesday, while the yen sits near one hundred sixty and Tokyo weighs intervention. A dearer dollar tightens funding for the AI trade just as the Financial Times shows how concentrated it is: SK Hynix and TSMC each take nearly a fifth of revenue from Nvidia, itself under board and congressional scrutiny. Meanwhile the Central Intelligence Agency says Putin will not talk peace before spring, so the energy shock lingers. My speculation: Wednesday's guidance matters more than the hike.
+
+Politics and government.
+
+United States. Lawmakers are negotiating a deal to avert a shutdown next week that may include language restricting the Iran war; Hegseth is pressing for the full one point five trillion dollar military request. Senator Gallego says Democrats will use their coming majority to end the war. The Central Intelligence Agency director broadly confirmed Alice Huang's ties to Chinese intelligence.
+
+UK. Badenoch calls the proposed charge extending the licence fee to streaming a Netflix tax, wrong and unfair, and wants ministers back at the drawing board. The BBC's director-general calls it a moment of genuine jeopardy. Three Channel Four non-executive directors will step down next month after the Huw Edwards documentary row.
+
+Europe. Le Pen, frontrunner for next year's French presidency, is to meet Italy's Meloni in a surprise rapprochement.
+
+East Africa. Kenya: Ruto has given Mudavadi an expanded Executive Office role, making him unofficial number two and sidelining Kindiki; Gachagua questions it. Turkana crude has reached Mombasa, with exports targeted for March. Tanzania: nothing.
+
+Conflict and security.
+
+Iran. On Saturday I said the Pentagon believed an Iranian missile downed the American F-sixteen near Hormuz. Investigators are now reported to be probing friendly fire, and Iran says another American jet shot it down by mistake; Centcom has not confirmed. The Revolutionary Guards say five tankers on an unauthorised route caught fire in the strait. Regional ministers in Doha urged dialogue.
+
+Ukraine. The Central Intelligence Agency director says Putin plans to break Kyiv this winter. Britain's spy chief puts Russian dead above six hundred thousand. Saturday's attacks killed at least eight, including a drone strike at a Zaporizhzhia Christmas tree.
+
+Israel and Lebanon. Eisenkot faces a Sunday-night deadline to announce a government or ask two more weeks. Hezbollah protests entered a fifth day, its chief vowing to continue indefinitely; over eighty soldiers and police were hurt.
+
+International affairs.
+
+Eight hostages died in the Reko Diq mine attack in Pakistan, including an Australian and two South Africans; all seven attackers and a soldier were killed. Gambia's count follows Saturday's vote, with Barrow favoured for a third term. Niger has expelled over a thousand people from its Arab communities to Chad, including people born in both countries. Albanese vowed to contest the twenty twenty-eight election amid Labor unease over the Victorian rout. Disasters: flash floods in Portugal's Azores; dozens dead after illicit alcohol in India's Odisha; three Channel crossing deaths in two days.
+
+Economy and markets.
+
+Fed. Mechanism: a rate rise of at least a quarter point is fully priced for Wednesday, with the two-year Treasury yield near four point seven percent. Intended effect: stop energy-driven inflation seeping into expectations. Risk: monetarists say hiking into a supply shock cuts demand without cutting oil, while a strong dollar exports tightening to dollar borrowers and payrolls just fell six thousand. Read-through: the Financial Times calls it yield supremacy, the dollar up nearly ten percent. For a sterling spender holding dollar equities, that cushions falls, but the next test is the Bank of England on the seventeenth.
+
+Chips. SK Hynix and TSMC rely on Nvidia for almost a fifth of revenue and are seeking other customers. Nvidia's legal and governance trouble is therefore their revenue risk, concentrated in Taiwan and Korea.
+
+Markets. The two big American exchanges are extending trading hours to serve global investors, edging towards round-the-clock trading.
+
+Science and technology.
+
+OpenAI and Anthropic will move to post-quantum encryption by the first half of next year, after warning of weaknesses in current internet cryptography. China's Tianwen-two probe collected its first samples from asteroid twenty sixteen H-O-three, a quasi-satellite of Earth.
+
+Gadgets and consumer tech.
+
+Memory costs keep biting: the sixteen gigabyte Raspberry Pi five now costs three hundred eighty-five dollars, over three times its one hundred twenty dollar launch price. Micron is exiting mobile phone storage, after dropping its Crucial retail sales.
+
+Health and medicine.
+
+Somalia's suspected cholera cases rose over sixty percent in three weeks as El Nino floods deepen, the World Health Organization says.
+
+Built environment.
+
+Victoria's new premier, Jess Wilson, will weigh cancelling Melbourne's Suburban Rail Loop in a three-month review led by Sir Rod Eddington.
+
+Law and justice.
+
+On Saturday I said Nidal Hasan faced a firing squad that day. He was executed, the military's first execution since nineteen sixty-one.
+
+Culture and sport.
+
+Red Bull's Hadjar took a first pole for today's Abu Dhabi season finale, ahead of both Mercedes and Verstappen. Manchester United ended their winless run at Coventry after a fan protest delayed kickoff.
+
+Special interests and watchlist.
+
+Aviation: KLM cancelled over ninety intercontinental flights this month for lack of available aircraft; the American aviation regulator issued a second Airbus A-two-twenty safety order in a week after a jammed thrust lever. Cars: Geely's UK chief says China's electric price war is coming to Britain, with new entrants forcing rivals to cut. A seven-seat Honda Avancier hybrid is likely in India in twenty twenty-seven, aimed at the Fortuner, no price yet. Arsenal: at Tottenham at four thirty today after a run of draws. Chainlink: no official post. Agronomics, OriginTrail, cameras, projectors, BMW: nothing.
+
+Editorial picks.
+
+Rest of World: satellite internet is not shutdown-proof, because states control licences, spectrum and gateways. New Lines: Algeria's Men of Dawn campaign, getting children to dawn prayers, has spread across the Muslim world and alarms Gulf critics who see the Muslim Brotherhood behind it.
+
+Not returning today: CoinDesk, covering Chainlink.
