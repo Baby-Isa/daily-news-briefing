@@ -1,0 +1,77 @@
+Weather.
+
+Cloudy for three days: five to seven today, four to ten Tuesday, nine to twelve Wednesday, dry until a spot of drizzle midweek. Wednesday's mild air will tempt you into clearing the gutters, a job you will abandon at the first drip.
+
+Here are the biggest news stories and how they connect. The Fed decides Wednesday into a fragile AI trade. A Financial Times poll finds economists expect back-to-back hikes, looking past stock volatility to stubborn inflation. SoftBank's credit risk has hit its highest since two thousand nine on worries about OpenAI, and Nvidia's delayed filing and China-export questions linger. Dearer money and a stronger dollar meet an AI cycle financed on cheap credit. My speculation: a hawkish steer hits the leveraged financiers of AI before it hits the chipmakers.
+
+Politics and government.
+
+United States. Schumer will not seek re-election in twenty twenty-eight, opening a New York Senate seat and a Democratic leadership contest. Attorney General Blanche says there is no evidence Jensen Huang was a national security risk. The New York Times reports three hundred million dollars from the TikTok settlement went to Trump's arch and ballroom projects; such money normally goes to the Treasury.
+
+UK. Burnham meets Zelensky today, decides BBC funding within days, sources say, and will soon publish his meetings with Manchester City. Business secretary Reynolds rejects laws to slow AI, warning Britain would lose access to new models.
+
+Europe. Saxony-Anhalt votes Tuesday; a majority for the far right would be its first regional government since the Second World War. Le Pen and Meloni met in Rome, raising the prospect of a right-wing alliance in Brussels.
+
+East Africa. Kenya: Gachagua, named opposition spokesman, vows a January march on the electoral commission over election technology. Tanzania: eight members of a gospel band died in a road crash.
+
+Conflict and security.
+
+Iran. On Saturday I said the Pentagon believed an Iranian missile downed the American F-sixteen near Hormuz. Central Command now says incorrect targeting by another American aircraft did. A Houthi drone hit Riyadh's Faisaliah Tower, the fifth strike on a Riyadh office tower since November; damage limited, no injuries. Centcom disabled a tanker breaching the blockade.
+
+Israel. On Sunday I said Eisenkot faced a deadline. He has told the president he formed a government; a confidence vote comes within days. Israel says it killed Hamas's military chief in Gaza.
+
+Ukraine. New army commander Drapatyi says the front has stabilised and there is absolutely no reason for talks with Russia.
+
+Lebanon. Hezbollah supporters are leaving the Beirut airport road after the group asked for it to reopen.
+
+International affairs.
+
+Gambia's Barrow won a third term with about thirty-nine percent against six challengers. Washington warned Venezuela's opposition leader Machado not to touch oil deals signed with acting president Rodriguez. Pakistan blames Indian intelligence for the Reko Diq mine attack, while the United States and Pakistan resume formal dialogue after a decade. China's Zhuhai air show opened with stealth fighters and drones as a senior American air force officer attended, a sign of thawing military contact. Argentina's poverty rate is thirty-two percent officially, forty-three by Catholic University's count. Nigeria's Plateau village attacks have killed ninety-eight. Disasters: tornadoes across Texas, Arkansas, Louisiana and Mississippi; a landslide killing five children in Ecuador; Beijing's first big snowstorm grounding over three hundred flights as Shanghai broke its December heat record.
+
+Economy and markets.
+
+Fed. Mechanism: Wednesday's meeting is expected to deliver a second rate rise. Intended effect: keep energy-driven inflation out of expectations. Risks: monetarists say hiking into a supply shock cuts demand without cutting oil, while hawks say waiting lets expectations drift; Trump meanwhile calls for a giant cut, a political pressure the Fed must visibly ignore. Read-through: a strong dollar exports tightening, and money for AI borrowers gets dearer.
+
+India. The Reserve Bank raised its policy rate half a point to six percent on Friday, five votes to one, after October's quarter-point rise, and upgraded growth to seven and a half percent. Economists now lift their peak-rate forecasts. My inference: an oil importer hiking ahead of Washington is defending the rupee as much as prices.
+
+UK. Recruiters report temporary hiring fell at its steepest rate in over a year, with employers citing fear of AI and the Iran war. Cost-push inflation plus a cooling labour market gives Bank of England doves an argument before the seventeenth.
+
+Australia. Treasury expects unemployment at five and a quarter percent next financial year, over one hundred thousand job losses.
+
+Business and industry.
+
+Airlines face a deep fuel-cost rise from the Middle East conflict. SpiceJet's auditors flag significant doubt over its survival, days after its six-day flight suspension. Archer cut twenty percent of staff.
+
+Mergers and acquisitions.
+
+Clearlake, the American buyout firm, is selling a stake in itself to Hunter Point Capital rather than float, raising cash from private investors for acquisitions and new funds: private markets are easier than public ones for sponsors. MatHolding buys seventy percent of Israel's Netafim, an irrigation giant, valuing it at one point two billion dollars. Orient Securities buys Shanghai Securities for twenty-five billion yuan, more Chinese broker consolidation. Warburg Pincus dropped its Ingenia takeover plan; shares sank.
+
+Science and technology.
+
+The European Space Agency released its most detailed Milky Way map yet from the Gaia telescope, two billion stars, with motions of stars in other galaxies. The National Security Agency is weighing restrictions on AI-powered cryptography work.
+
+Energy and environment.
+
+El Nino drought, heat and wildfires have sharply cut forests' and soils' absorption of carbon dioxide, so more emissions stay in the air.
+
+Health and medicine.
+
+Congo: an armed attack killed two men moving Ebola supplies; the World Health Organization says violence makes halting the spread nearly impossible. England: the Marmot review puts health inequalities at one hundred billion pounds a year.
+
+Law and justice.
+
+A majority of Brazil's Supreme Court backs a law reducing sentences for the twenty twenty-two coup plot, which could cut Bolsonaro's twenty-seven years.
+
+Culture and sport.
+
+Manchester City: the commission's nine hundred fifty-eight page judgement says club officials misled the inquiry and the chairman knew of disguised funding. Verstappen won the Abu Dhabi finale, a record sixth win there.
+
+Special interests and watchlist.
+
+Aviation: the American regulator's proposed freezing-fog takeoff ban for the Airbus A-two-twenty hits Delta, JetBlue and Breeze; Malaysia resumed the MH-three-seventy deep-sea search, sixty days in total. Cars: Chinese-owned MG's ZS was Spain's best-seller in November, from fourteen thousand nine hundred ninety euros. Arsenal: one-all at Tottenham, Kudus scoring a scissor-kick opener and Gabriel equalising, a fourth straight league draw; Bournemouth at home Saturday. Chainlink: no official post. Agronomics, OriginTrail, cameras, projectors, BMW, seven-seaters: nothing.
+
+Editorial picks.
+
+Rest of World: Character.AI is being sold in a bankruptcy auction for thirty-two million dollars, with its users' chats; forty-two American state attorneys general object, and over half its downloads come from developing economies. New Lines: Syria's Daraa breadbasket is running dry from drought, overpumping and unlicensed wartime wells, and farmers are uprooting orchards.
+
+Not returning today: CoinDesk, covering Chainlink.
