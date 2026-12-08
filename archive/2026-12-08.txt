@@ -1,0 +1,79 @@
+Weather.
+
+Cloudy and damp for three days: four to nine today, eight to twelve Wednesday with the heaviest rain, ten to eleven Thursday. You will leave the umbrella at home on Wednesday because the morning looks dry, a decision the afternoon will review at length.
+
+Here are the biggest news stories and how they connect. The AI financing machine took two hits at once. Tesla and SpaceX abandoned their roughly three and a half trillion dollar merger over valuation, and Tesla shares fell more than eleven percent. Congress released testimony from Nvidia's top lawyer on a nonpublic assurance to Chinese regulators, given to win approval of its Mellanox deal, after Nvidia admitted material weaknesses in its financial controls. The Fed decides Wednesday, with a second hike expected, and the Financial Times warns that top credit ratings are being used to fund AI deals with retirement savings at risk. My speculation: valuation disputes, governance doubts and dearer money are arriving together, and the AI trade has little cushion.
+
+Politics and government.
+
+United States. The funding deadline is the eleventh. Trump says a shutdown means halting Ukraine aid and pulling troops from other countries, and the Pentagon is preparing. The White House confirmed three hundred million dollars of TikTok settlement money will go to Trump's Washington arch; critics call it illegal.
+
+UK. Under-sixteens could be barred from up to a hundred and fifty online services, anything with an infinite feed or recommendation algorithm, going further than Australia.
+
+Europe. Saxony-Anhalt's parliament is expected to pick the far-right AfD's Ulrich Siegmund as premier today, unless mainstream parties block him; it would be Germany's first far-right state government. On Friday I said Russia summoned envoys over a fake transcript of Macron and Burnham. The Kyiv Independent reports Kushner and Witkoff raised it with Ukrainians and Europeans on the fourth, leaving them in shock.
+
+East Africa. Kenya: foreign-exchange reserves fell twenty-nine point four billion shillings as remittances declined. Tanzania: nothing.
+
+Conflict and security.
+
+Iran. Vance says the downed F-sixteen shows an acceleration of activity, but the United States is not in major combat operations. Houthis hit a Riyadh skyscraper again; they say Saudi strikes then killed nine.
+
+Israel and Lebanon. Eisenkot announced a minority government and is seeking to broaden it; Netanyahu calls the plan treason. Lebanon's army fired tear gas at Hezbollah supporters; the standoff has injured one hundred fifteen security personnel.
+
+Ukraine. Zelensky says Russia is at its weakest in years. Britain will send more Storm Shadow missiles. Fuel purchase limits have spread to eight Russian regions, and Germany will share target coordinates inside Russia from January first.
+
+International affairs.
+
+The Security Council holds an eleventh informal poll this week for the next United Nations secretary-general; the Emirati candidate Lana Nusseibeh gained on Costa Rica's Rebeca Grynspan. The thirty-year Ganges water treaty between India and Bangladesh expires within days, as Bangladesh accuses Indian drones of violating its airspace. Sydney police arrested an accountant accused of spying for China's civilian intelligence agency. Disasters: a tornado in Siloam Springs, Arkansas, thirty hurt; floods on Ecuador's Pacific coast, three dead; snow closing schools in Greece and Turkey.
+
+Economy and markets.
+
+Fed. Mechanism: under chairman Kevin Warsh, who has been guarded about his preferences, the Fed is expected to raise rates again Wednesday. Intended effect: stop energy-driven inflation reaching expectations. Risks: monetarists say hiking into a supply shock cuts demand without cutting oil; hawks say waiting lets expectations drift; the real fight is the pace in twenty twenty-seven. Read-through: guidance matters more than the move, and a firm dollar plus dearer credit squeezes the leveraged end of AI financing.
+
+China. Exports jumped by a third despite European and American pushback, and the trade surplus hit a record one point one six trillion dollars. European textile makers say American tariffs diverted cheap Chinese goods to them. My inference: tariffs on one market export China's overcapacity to another.
+
+Australia. The Reserve Bank held at four point eight five percent, avoiding a sixth hike in a year, but governor Bullock calls twenty twenty-seven difficult. Business conditions are the weakest since the global financial crisis, excluding the pandemic, a stagflation-lite mix.
+
+Mexico. The minimum wage rises ten point five percent while the peso sits at a nineteen-month low; the rate gap with the United States is the narrowest since two thousand eight.
+
+Business and industry.
+
+Woolworths shut online shopping and its rewards programme across Australia and New Zealand after a second cyber-attack. Albemarle will close its Kemerton lithium refinery in Western Australia permanently.
+
+Mergers and acquisitions.
+
+Cinven is exploring selling a stake in itself to an outside investor, to bolster its next fundraising: sponsors are finding private capital easier than public, as Clearlake showed on Monday. Northern Star rebuffed Gold Fields' sweetened twenty-five billion dollar bid and declined to talk. Verizon will buy fibre operator Fidium for six point five billion dollars, adding two million locations. The New York Times buys film network Letterboxd for three hundred thirty million dollars, its biggest deal since The Athletic.
+
+Science and technology.
+
+NASA released the first images from the Roman Space Telescope, a wide-field survey instrument with a three hundred megapixel camera.
+
+Gadgets and consumer tech.
+
+Meta's Muse Charm, an AI keychain device, is on sale in the United States at two hundred ninety-nine dollars, with twelve months of Verizon five-G; a paid plan follows, price unpublished. Sony's PlayStation five digital is back at its six hundred dollar list price, as GTA six drained supply.
+
+Energy and environment.
+
+Laurene Powell Jobs will spend three point four billion dollars over a decade on climate, run by former Environmental Protection Agency chief Lisa Jackson.
+
+Health and medicine.
+
+Lilly's retatrutide beat Zepbound head to head: up to twenty-nine percent weight loss against twenty-three point five. Nigeria is declared free of Ebola.
+
+Law and justice.
+
+French billionaire Vincent Bollore went on trial for allegedly bribing Togo's president for port contracts; a man slapped him arriving at court.
+
+Culture and sport.
+
+The Odyssey leads the Golden Globe nominations with nine. Michael Jackson's Thriller jacket sold for a record twenty-four point six million dollars.
+
+Special interests and watchlist.
+
+Aviation: Etihad Guest miles now book Starlux first class, from forty-five thousand miles in Asia. Airbus needs a record hundred sixty-one deliveries in December. Cars: Chery's four brands registered fourteen thousand one hundred twenty-three UK cars in November, more than Volkswagen. Arsenal: Real Madrid at the Emirates Wednesday, eight o'clock; Bournemouth at home Saturday. Chainlink: a new post sets post-quantum security for twenty twenty-seven, pairing existing cryptography with quantum-resistant algorithms; no production date. Agronomics: nothing from the company; China's Demeter Bio-Tech raised a Series A for precision-fermented microalgae protein. OriginTrail, cameras, projectors, BMW, seven-seaters: nothing.
+
+Editorial picks.
+
+Rest of World: Gulf states are setting exams for Arabic chatbots on local customs, and the marks are shaping what gets built. Longreads: what time-loop stories teach about the consequences of our actions.
+
+Not returning today: CoinDesk, covering Chainlink.
