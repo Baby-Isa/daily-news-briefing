@@ -1,0 +1,81 @@
+Weather.
+
+Cloudy and dry today at nine to eleven, then Thursday brings eight millimetres of rain at the same temperatures, and Friday turns brighter but colder, two to nine. You will call today's dry hours perfect for the bins, then carry them out in Thursday's downpour.
+
+Here are the biggest news stories and how they connect. The Fed is expected to hike today, and the AI trade is exposed on three sides. Dearer money lifts the dollar and squeezes carry trades. The Financial Times says investment-grade ratings are funding AI deals with private capital, and asks how sturdy they are. Prosecutors charged an executive for diverting Nvidia chips to China, the first criminal case since Jensen Huang's affair with a suspected Chinese intelligence asset surfaced. Samsung nonetheless paid a record fourteen and a half billion dollars for data-centre cooling. My speculation: AI spending is still accelerating while its financing gets dearer and its governance shakier.
+
+Politics and government.
+
+United States. Funding runs out Friday. The Pentagon has drafted an order to suspend Ukraine aid and pull troops from Europe if government shuts down. Zelensky tells Politico he is frustrated that Trump does not want Ukraine to win. Ocasio-Cortez will run for Senate in twenty twenty-eight, skipping the presidency, after Schumer announced his retirement.
+
+UK. MPs voted by a majority of two hundred twelve for three billion pounds of preparatory work to restore Parliament over seven years. The under-sixteen social media ban starts in May twenty twenty-seven, with fines up to eighteen million pounds. A minister confirms a household levy is under consideration to fund the BBC.
+
+Europe. On Tuesday I said Saxony-Anhalt was expected to pick the far-right AfD's Ulrich Siegmund as premier. He won, Germany's first far-right state government, with five decisive votes from the other camp; suspicion falls on Merz's CDU.
+
+East Africa. Kenya's High Court ruled the three hundred twenty-five billion shilling health deal with the United States unconstitutional; the government will appeal. The procurement watchdog suspended the Mrima Hill minerals award to a United States-led consortium. Tanzania: nothing.
+
+Conflict and security.
+
+Iran. A Houthi missile hit Riyadh's Kingdom Tower overnight, injuring thirteen, two days after the Faisaliah Tower. Treasury announced new sanctions on shippers and tankers; Bessent threatens a devastating response if Iran lashes out.
+
+Israel and Lebanon. Netanyahu called a protest outside the Knesset today against Eisenkot's coalition. Hezbollah supporters clashed with police in Beirut over a seized-explosives case.
+
+Ukraine. Kushner says a large prisoner swap is planned before Christmas. Ukrainian drones hit a Rosneft depot in Krasnodar.
+
+International affairs.
+
+Afghanistan says retaliatory strikes in Pakistan's Balochistan killed or wounded twenty-four Pakistani personnel, after Pakistani strikes tied to the Reko Diq mine attack. Modi visits Prague, Ottawa, the Miami G-twenty and Brussels, where India and the European Union are preparing to sign their trade deal. Indonesia has evacuated over five thousand from Papua after riots that killed more than sixty. Disasters: Cyclone Kaani strengthening over the Indian Ocean; four dead in a suspected Nipah outbreak in southern India.
+
+Economy and markets.
+
+Fed. Mechanism: the Fed is expected to raise by a quarter point today, lifting the range from three point seven five to four percent up to four to four point two five, with chair Warsh refusing to pre-commit. Intended effect: stop energy-driven inflation reaching expectations. Risks: supply-shock economists say hiking cuts demand without cutting oil, while hawks say waiting lets expectations drift; and Trump aide Natalie Harp emailed Fed officials demanding a cut, testing independence. Read-through: investors now bet on higher rates into twenty twenty-nine, the surging dollar is hitting carry trades and emerging-market currencies, and AI borrowers pay more.
+
+Trade. The American trade deficit spiked in October as data centres import AI chips, defying Trump's goal; the capex boom shows up in the external balance.
+
+China. The Financial Times calls it China shock two point oh, the end of western manufacturing dominance. Brussels readies a kill switch of faster import bans against China. My inference: tariff diversion is pushing Europe toward its own barriers.
+
+UK. The Conservatives pledge to scrap stamp duty on shares for most companies, backed by the London Stock Exchange, though not the biggest.
+
+Crypto. Trump Media's two and a half billion dollar bitcoin holding faces margin calls as prices fall.
+
+Business and industry.
+
+Lululemon cut its outlook and will exit footwear; it expects holiday-quarter revenue down as much as seventeen percent. Ford blames European electric-vehicle mandates for closing its Cologne plant in twenty twenty-eight. Nestlé is investigating a cyber incident after hackers reportedly demanded eighty million dollars.
+
+Mergers and acquisitions.
+
+Samsung buys American cooling maker Modexus for fourteen and a half billion dollars, Korea's largest takeover; its shares fell. On Tuesday I said Northern Star rebuffed Gold Fields' sweetened bid. Gold Fields has walked away, and Northern Star fell almost ten percent. KKR and Blackstone lead the race for Tepco assets, sources say, with a government golden share holding veto rights. NatWest moves eight and a half billion pounds of pension obligations to Rothesay, a record, in a slowing market.
+
+Science and technology.
+
+China's Tianwen-two filmed its own autonomous landing on Kamo'oalewa, one of Earth's quasi-moons. Microsoft's president says AI models converse in a language humans do not understand, and floats pre-release testing or halting models judged too dangerous.
+
+Gadgets and consumer tech.
+
+Rode launched its first wireless headphones, the NTH-fifty, at two hundred fifty dollars; release date not given. Xbox now streams GTA six to Samsung smart TVs, no console needed.
+
+Energy and environment.
+
+California is ending a property-tax exemption for solar, weakening rooftop payback. America is loosening its block on wind-power approvals.
+
+Health and medicine.
+
+Inventiva says data from its liver-disease trial of lanifibranor cannot be reliably interpreted, throwing its plans into disarray.
+
+Law and justice.
+
+The New York Times sued SpaceX's AI unit, formerly xAI, for training Grok on millions of its articles; it seeks billions and destruction of the models.
+
+Culture and sport.
+
+Slavia Prague beat Bayern Munich five-three; Barcelona beat Manchester City two-one. Comics creator Frank Miller died at sixty-nine. Chess: Gukesh beat Sindarov, cutting his championship lead to one point.
+
+Special interests and watchlist.
+
+Aviation: JetBlue's BlueFirst cabin entered service, reaching thirty-nine routes by April. Cameras: OM System's new Micro Four Thirds PEN broke sales records at Japan's Map Camera in three days. Cars: BYD outsold Tesla in Britain, Germany, Italy and Spain in November. Arsenal: Real Madrid at the Emirates tonight at eight; Bournemouth home Saturday. Chainlink: no official post. Agronomics: nothing from the company; Amyris won an FDA no-questions letter for Oobli's precision-fermented sweet protein. OriginTrail, projectors, BMW, seven-seaters: nothing.
+
+Editorial picks.
+
+New Lines: Iraq's compromise prime minister is making real anti-corruption progress, but structural limits remain. The Intelligence: after Anthropic's blockbuster listing, charities brace for a windfall from its employees.
+
+Not returning today: CoinDesk, covering Chainlink; The Block, covering Chainlink; Skift Meetings, covering trends.
