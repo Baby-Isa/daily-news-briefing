@@ -26,6 +26,7 @@ permission, a subagent error, something else).
 
 ## Log
 
+- 2026-12-10 — OK — 1141 words, Thursday edition, four failed sources (CoinDesk, Euronews, GN robot vacuums, Skift Meetings) noted on air; all checks passed, no DRIFT lines.
 - 2026-12-09 — OK — 1144 words, Wednesday edition, three failed sources (CoinDesk, The Block, Skift Meetings) noted on air; all checks passed, no DRIFT lines.
 
 - 2026-12-08 — OK — 1153 words, Tuesday edition, one failed source (CoinDesk) noted on air; all checks passed, no DRIFT lines.

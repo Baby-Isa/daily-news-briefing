@@ -11,23 +11,22 @@ appended daily notes and was being read only in part):
 
       - [expires 2026-12-15] Fed, dollar and rates | said Tue 8 Dec: Fed expected to hike Wed under Warsh, debate over 2027 pace, China exports +1/3 and $1.16tn surplus, RBA held 4.85% | watch: FOMC Wed 9 Dec guidance, BoJ Dec, BoE 17 Dec, cable
 
-- [expires 2026-12-16] Fed, dollar and rates | said Wed 9 Dec: hike to 4-4.25% expected today, Warsh no pre-commit, Harp email demanding cut, markets price higher rates into 2029, carry trades hit | watch: FOMC result and guidance, BoJ Dec, BoE 17 Dec, cable
-- [expires 2026-12-16] Nvidia and Huang | said Wed 9 Dec: Megaspeed executive charged over chip diversion, Teter testimony on 2020 Mellanox pledge | watch: 10-Q, Lutnick testifies 17 Dec, defence bill chip loopholes
-- [expires 2026-12-16] US shutdown deadline | said Wed 9 Dec: funding ends Fri 11 Dec, Pentagon draft order to halt Ukraine aid and pull troops from Europe | watch: funding deal, order issued
-- [expires 2026-12-16] Iran war and Gulf | said Wed 9 Dec: Houthi missile hit Riyadh Kingdom Tower, 13 hurt, new US sanctions, Bessent warns | watch: US strike decision, Riyadh strikes
-- [expires 2026-12-16] Israel coalition | said Wed 9 Dec: Netanyahu protest at Knesset today vs Eisenkot minority government | watch: confidence vote, ultra-Orthodox exemptions
-- [expires 2026-12-16] Saxony-Anhalt and European right | said Wed 9 Dec: AfD Siegmund elected premier, five votes from other camp, CDU suspected | watch: Merz fallout, Le Pen
-- [expires 2026-12-16] Ukraine and Russia | said Wed 9 Dec: Kushner says big prisoner swap before Christmas, Zelensky says Trump does not want Ukraine to win; fake Macron-Burnham transcript, Duma wants probe | watch: swap, G20 Miami 14-15 Dec, sanctions
-- [expires 2026-12-16] AOC and Schumer seat | said Wed 9 Dec: AOC to run for Senate 2028, skipping presidency | watch: rivals, primary
-- [expires 2026-12-16] EU-China trade | said Wed 9 Dec: Brussels kill switch for faster import bans, FT China shock 2.0, China exports +1/3 | watch: proposal text, Chinese response
-- [expires 2026-12-16] BBC funding and Man City | said Wed 9 Dec: household levy under consideration, Burnham decision due | watch: decision, City sanctions
-- [expires 2026-12-16] UK under-16 social media ban | said Wed 9 Dec: starts May 2027, fines up to 18m pounds | watch: legislation detail
-- [expires 2026-12-16] Lebanon and Hezbollah | said Wed 9 Dec: Beirut clashes over seized explosives case, shutdown call | watch: cabinet vs Hezbollah, UNIFIL expiry 31 Dec
-- [expires 2026-12-16] Pakistan and Afghanistan | said Wed 9 Dec: Afghan retaliatory strikes in Balochistan, 24 hit, after Reko Diq attack | watch: escalation, mine operations
-- [expires 2026-12-13] Encryption scare | said Tue 8 Dec: Anthropic bars crypto-breaking use, Ethereum eyes early 2027 quantum upgrade | watch: Bitcoin, NIST
-- [expires 2026-12-18] Rates: BoJ, BoE | said Tue 8 Dec: Japan GDP deeper contraction, REC jobs slowdown | watch: BoJ Dec, BoE 17 Dec
+- [expires 2026-12-17] Fed, dollar and rates | said Thu 10 Dec: Fed hiked unanimously to 4-4.25%, more hikes projected 2027, home sales lowest since 2010, yen weakest since July, HKMA and HSBC prime up | watch: BoJ Dec, BoE 17 Dec, cable, Trump reaction
+- [expires 2026-12-17] Nvidia and Huang | said Thu 10 Dec: 10-Q delayed over material weaknesses, Megaspeed subpoena, Huang pay $1 and $189m shares forfeited, export-fine warning on Taiwan sales | watch: 10-Q, Lutnick testifies 17 Dec, defence bill chip loopholes
+- [expires 2026-12-17] AI financing | said Thu 10 Dec: Nscale paused $45bn Anthropic data centre, dropped $1.65bn deal | watch: financing, other neocloud builders
+- [expires 2026-12-17] US shutdown deadline | said Thu 10 Dec: House stopgap to 19 Mar passed 344-74, Senate stalled, midnight Fri | watch: Senate deal, Pentagon Ukraine order
+- [expires 2026-12-17] Israel coalition | said Thu 10 Dec: Eisenkot signed UTJ deal, confidence vote today, Netanyahu ousted if won | watch: vote result, ultra-Orthodox exemptions, Iran policy
+- [expires 2026-12-17] Iran war and Gulf | said Thu 10 Dec: Trump may strike Pickaxe Mountain, Iran shutdown, CIA says no oil income by year-end, 133 Saudi strikes on Sanaa | watch: US strike decision, Riyadh strikes
+- [expires 2026-12-17] Ukraine and Russia | said Thu 10 Dec: Taganrog strike 8 dead, Rubio calls Zelensky ungrateful, postwar defence up to $900bn, Kushner swap before Christmas | watch: swap, G20 Miami 14-15 Dec
+- [expires 2026-12-17] Saxony-Anhalt and European right | said Thu 10 Dec: Merz denies CDU rebels helped, Siegmund at minister-presidents conference | watch: Merz fallout, Le Pen
+- [expires 2026-12-17] EU-China trade | said Thu 10 Dec: Commission unveiled rapid trade-defence tools incl kill switch | watch: Chinese response, Council approval
+- [expires 2026-12-17] BBC funding and Man City | said Thu 10 Dec: Nandy says BBC ceases without reform, council-tax levy warning, Burnham Man City dossier due | watch: decision, dossier
+- [expires 2026-12-17] Melrose bid | said Thu 10 Dec: Advent/Bain GBP8.8bn possible offer, shares +24% | watch: firm offer, board response
+- [expires 2026-12-17] Lebanon and Hezbollah | said Thu 10 Dec: ninth day of Beirut protests | watch: cabinet vs Hezbollah, UNIFIL expiry 31 Dec
+- [expires 2026-12-17] Modi Canada and EU trade | said Thu 10 Dec: Canada CEPA 11-12 Dec, trade to $50bn by 2030 | watch: signing, Brussels deal
+- [expires 2026-12-17] Kenya and Tanzania | said Thu 10 Dec: affordable housing Airbnb row, Lissu detained 610 days, BA to Tanzania 29 May | watch: housing appeal, Gachagua January march
+- [expires 2026-12-18] World chess championship | said Thu 10 Dec: Sindarov half a point from title | watch: result by 12 Dec
+- [expires 2026-12-18] Rates: BoJ, BoE | said Tue 8 Dec: Japan GDP contraction, REC jobs slowdown | watch: BoJ Dec, BoE 17 Dec
 - [expires 2026-12-25] Altria and Imperial Brands | said Sat 5 Dec: Altria and Japan Tobacco weighing split bid | watch: firm offer or walk-away by 24 Dec
-- [expires 2026-12-16] Tepco assets | said Wed 9 Dec: KKR and Blackstone lead race, golden share for government | watch: bids, Man Utd Saudi interest
-- [expires 2026-12-16] Kenya | said Wed 9 Dec: High Court voids US health deal, appeal, Mrima Hill award suspended | watch: appeal, IEBC technology, Gachagua January march
-- [expires 2026-12-31] Ebola and Somalia cholera | said Tue 8 Dec: Nigeria Ebola-free; Congo violence blocks response, UN 2027 appeal | watch: Uganda trial, Kenya
-- [expires 2026-12-16] Arsenal | said Wed 9 Dec: Real Madrid home tonight 8pm, fourth draw running at Spurs | watch: result, Bournemouth home Sat
+- [expires 2026-12-31] Ebola and Somalia cholera | said Thu 10 Dec: WHO wants six-month Congo truce, deadliest Ebola outbreak on record | watch: truce, Uganda trial
+- [expires 2026-12-17] Arsenal | said Thu 10 Dec: lost 2-4 to Real Madrid, six games winless | watch: Bournemouth home Sat
