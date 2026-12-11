@@ -1,0 +1,83 @@
+Weather.
+
+Dry and cold today, zero to six, then Saturday turns wet at minus one to ten with eleven millimetres of rain, and Sunday dries out at six to ten. You will call Saturday a perfect day indoors and still go out three times for milk.
+
+Here are the biggest news stories and how they connect. Rates and AI spending now move markets together. American inflation held at three point seven percent a day after the Fed hiked and signalled more rises next year, and stocks fell about three percent on fears of AI overspending. Jensen Huang told Congress Nvidia will keep ownership of systems it supplies abroad, renting rather than selling, to stop smuggling into China. That moves cost and risk onto Nvidia's own balance sheet. The strong dollar is spreading the squeeze: Mexico's peso broke twenty per dollar. My speculation: leasing calms Washington but slows the payback on AI hardware.
+
+Politics and government.
+
+United States. On Thursday I said the Senate had failed to advance its broader package before tonight's funding deadline. It now plans a vote on the House stopgap, and the shutdown threat is dimming. The House voted two hundred thirteen to two hundred eight to demand an end to the Iran war without congressional authorisation; largely symbolic.
+
+UK. Burnham's ten-year Plan for Britain lands next week. The Home Office barred all Eritreans from visiting, the first blanket visa suspension against a whole country, over Asmara refusing returned migrants.
+
+Europe. Spain's Vox hit a record sixteen percent in last month's snap election, clearing its path into government, and Sanchez's defeat has pushed EU budget talks, including Ukraine money, to January. Von der Leyen will not seek a third term.
+
+East Africa. Kenya: Uhuru Kenyatta hosted Gachagua at his home to discuss opposition unity and break the flagbearer deadlock. Tanzania: nothing.
+
+Conflict and security.
+
+Iran. Tehran has closed some schools to save energy as shortages bite. The Revolutionary Guards claim to have captured a United States underwater drone, their third such claim. The UN nuclear chief calls the months of war a waste of time: they have not set the programme back beyond the twenty twenty-five strike.
+
+Ukraine. Putin called taking the rest of Donetsk inevitable and gave no end date; hours later Russia fired sixteen ballistic missiles at Kyiv and Dnipro. Taganrog's death toll is fourteen, nine missing.
+
+International affairs.
+
+On Thursday I said parliament would vote on Eisenkot's government and he was expected to win narrowly. He won, fifty-eight to fifty with eleven abstentions, heading a minority government; Netanyahu goes into opposition. He plans a state inquiry into October seventh, opposes a two-state solution, and Trump phoned to congratulate him. Trump says he will extend the China trade truce past tenth January, before meeting Xi at the G-twenty in Miami from Monday. South Korea's parliament impeached its chief justice over martial-law cases, a first. The India-Bangladesh Ganges water treaty expires with no deal. Disasters: Cyclone Kaani hit the Maldives, the first in a hundred fifty years; fire destroyed homes at Swannanoa in New Zealand; Nipah virus is spreading in Telangana.
+
+Economy and markets.
+
+United States. Mechanism: November inflation stayed at three point seven percent, cheaper petrol offsetting broad price rises, after Wednesday's quarter-point hike to four to four and a quarter percent. Intended effect: hold expectations down. Risks: supply-shock economists say hikes cannot cut oil-driven prices, while hawks say stuck inflation proves expectations are at risk. Read-through: a longer hiking path raises the discount rate on long-dated AI earnings, which is why technology fell hardest; Asian markets followed and the yen is weak, with Bank of Japan watchers expecting hikes in December and March.
+
+Emerging markets. Three chip stocks account for the entire return of the main emerging-market index this year, so the pension allocation is really a bet on Taiwan and Korean chips.
+
+Australia. The mid-year budget cuts thirteen billion dollars of spending, including disability support, with no cost-of-living relief.
+
+Business and industry.
+
+Nvidia faces House Intelligence Committee members calling Huang's affair with a suspected Chinese agent a counterintelligence catastrophe. Australia's cyber-attack wave has hit at least fifteen businesses and three departments, among them Woolworths, Bunnings and the attorney general's; the government blames AI in criminal hands. Gatwick announced seven billion pounds, its largest investment, to expand both terminals alongside a second runway.
+
+Mergers and acquisitions.
+
+Melrose set sixth January as the deadline for a firm offer on Advent and Bain's eight point eight billion pound bid; another FTSE one hundred company heading overseas, with dearer leverage the constraint. Hogan Lovells and Cahill are set to merge, a transatlantic law-firm tie-up driven by partner poaching. Bristol Myers Squibb will buy Halia Therapeutics for over one point eight billion dollars to deepen its blood-cancer pipeline.
+
+Science and technology.
+
+The Rubin observatory's survey has logged over six thousand new solar-system objects, including a potentially hazardous asteroid. Anthropic says catastrophic AI risks, from misalignment and automated AI development, have risen since August; Time named its chief executive Dario Amodei person of the year. Hong Kong launched its first chip pilot production lines.
+
+Gadgets and consumer tech.
+
+Apple's HomeView smart display can now hold voice conversations with ChatGPT, Gemini and Claude, via software version twenty-seven point three, its first major update.
+
+Energy and environment.
+
+Texas drafted permits to release treated fracking wastewater into rivers, over thirty million gallons a day. CATL began its first sodium-ion battery storage deliveries.
+
+Health and medicine.
+
+Voyager's tau-targeting Alzheimer's drug missed its endpoint and is dropped. America will close ten organ-donation groups for poor performance.
+
+Built environment.
+
+Foster and Partners unveiled a pyramid-shaped two hundred sixty-five metre tower for JPMorgan in Canary Wharf. Construction began on Chicago O'Hare's nine hundred seventeen million dollar Concourse E, adding twenty-four gates.
+
+Law and justice.
+
+A New York court rejected Mangione's double-jeopardy bid, so the state murder trial proceeds alongside the federal case.
+
+Society.
+
+UK life expectancy hit a record high, but the north-south divide widens.
+
+Culture and sport.
+
+Grand Theft Auto six won Game of the Year at the Game Awards, eight awards in all. Javokhir Sindarov, twenty-one, is the Uzbek nineteenth world chess champion. Frank Gehry's Guggenheim Abu Dhabi, his last major museum, opens today.
+
+Special interests and watchlist.
+
+Aviation: Qantas starts a fifteen-hour Sydney to Las Vegas route in three weeks, three weekly on a Dreamliner; Etihad and Hyatt expand their partnership with dual points earning and a status match. Cars: BYD's Ti Seven launched in Britain at forty-seven thousand nine hundred ninety-five pounds, after its EU ban. Arsenal: Bournemouth at home Saturday; Mourinho's Real Madrid win stings. Chainlink: no official post; the UAE dirham stablecoin DDSC adopts it for reserve checks. Agronomics: nothing from the company; the USDA secretary threatens to repeal the cultivated-meat framework and asks states to ban it, while Vivici won Canadian clearance for precision-fermented whey. OriginTrail, cameras, projectors, BMW, seven-seaters: nothing.
+
+Editorial picks.
+
+The Intelligence: how Princess Diana's revenge dress set a cultural trend, and an auction record. Longreads: why the Boltzmann brain paradox is a useful measuring stick for physics theories.
+
+Not returning today: CoinDesk and Decrypt, covering Chainlink; Google News robot vacuums, covering projectors.

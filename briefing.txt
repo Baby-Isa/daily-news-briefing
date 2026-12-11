@@ -1,79 +1,83 @@
 Weather.
 
-Heavy rain today at nine to eleven degrees, then Friday drops to freezing overnight and eight by day, and Saturday runs minus two to six and damp. You will find the windscreen needs scraping at the exact minute you are already late.
+Dry and cold today, zero to six, then Saturday turns wet at minus one to ten with eleven millimetres of rain, and Sunday dries out at six to ten. You will call Saturday a perfect day indoors and still go out three times for milk.
 
-Here are the biggest news stories and how they connect. The Fed raised rates a quarter point, unanimously, and signalled more hikes in twenty twenty-seven; futures point lower and the yen is at its weakest since July. Meanwhile the AI build-out's funding and governance are fraying. Nvidia missed its filing deadline over material weaknesses and disclosed a subpoena over Megaspeed. Nscale paused construction of a forty-five billion dollar Anthropic data centre while it chases financing. My speculation: dearer money hits the leveraged builders before the chipmakers.
+Here are the biggest news stories and how they connect. Rates and AI spending now move markets together. American inflation held at three point seven percent a day after the Fed hiked and signalled more rises next year, and stocks fell about three percent on fears of AI overspending. Jensen Huang told Congress Nvidia will keep ownership of systems it supplies abroad, renting rather than selling, to stop smuggling into China. That moves cost and risk onto Nvidia's own balance sheet. The strong dollar is spreading the squeeze: Mexico's peso broke twenty per dollar. My speculation: leasing calms Washington but slows the payback on AI hardware.
 
 Politics and government.
 
-United States. Funding runs out at midnight Friday. The House passed a stopgap to nineteenth March, three hundred forty-four to seventy-four; the Senate failed to advance its broader package. The House also voted to bar lawmakers, the president, vice-president and Supreme Court justices from buying stocks.
+United States. On Thursday I said the Senate had failed to advance its broader package before tonight's funding deadline. It now plans a vote on the House stopgap, and the shutdown threat is dimming. The House voted two hundred thirteen to two hundred eight to demand an end to the Iran war without congressional authorisation; largely symbolic.
 
-UK. Chancellor Healey promises cheap energy first in the ten-year plan but no more help with bills this winter. Nandy says the BBC will cease to exist in its current form without licence fee reform.
+UK. Burnham's ten-year Plan for Britain lands next week. The Home Office barred all Eritreans from visiting, the first blanket visa suspension against a whole country, over Asmara refusing returned migrants.
 
-Europe. Merz denies rebels in his own party helped the AfD win Saxony-Anhalt; premier Siegmund joins the minister-presidents' conference today, putting its confidential format in question.
+Europe. Spain's Vox hit a record sixteen percent in last month's snap election, clearing its path into government, and Sanchez's defeat has pushed EU budget talks, including Ukraine money, to January. Von der Leyen will not seek a third term.
 
-East Africa. Kenya's affordable housing units are being let on Airbnb, while the housing secretary says use is not the government's concern. Tanzania marks sixty-five years of independence with opposition leader Tundu Lissu detained six hundred ten days.
+East Africa. Kenya: Uhuru Kenyatta hosted Gachagua at his home to discuss opposition unity and break the flagbearer deadlock. Tanzania: nothing.
 
 Conflict and security.
 
-Iran. Trump says the United States is winning and cannot quit, and perhaps will strike Pickaxe Mountain. Iran declared a one-day national shutdown over fuel shortages and flu; the CIA director says it will have no oil export income by year-end.
+Iran. Tehran has closed some schools to save energy as shortages bite. The Revolutionary Guards claim to have captured a United States underwater drone, their third such claim. The UN nuclear chief calls the months of war a waste of time: they have not set the programme back beyond the twenty twenty-five strike.
 
-Ukraine. A Ukrainian strike on Taganrog killed eight and injured nearly eighty. Rubio calls Zelensky ungrateful. Postwar defence would cost up to nine hundred billion dollars over ten years, half that inside NATO.
+Ukraine. Putin called taking the rest of Donetsk inevitable and gave no end date; hours later Russia fired sixteen ballistic missiles at Kyiv and Dnipro. Taganrog's death toll is fourteen, nine missing.
 
 International affairs.
 
-On Wednesday I said Netanyahu had called a protest against Eisenkot's coalition. Parliament votes today; Eisenkot signed a deal with the ultra-Orthodox United Torah Judaism and is expected to win narrowly, ending Netanyahu's tenure. Modi arrives in Canada tomorrow to finalise a trade agreement, aiming to double trade to nearly fifty billion dollars by twenty thirty, after the Nijjar row. Colombia's president says a drone attack targeted his helicopter, killing one woman. Disasters: a storm killed twelve in Paraguay; a fast fire near Christchurch.
+On Thursday I said parliament would vote on Eisenkot's government and he was expected to win narrowly. He won, fifty-eight to fifty with eleven abstentions, heading a minority government; Netanyahu goes into opposition. He plans a state inquiry into October seventh, opposes a two-state solution, and Trump phoned to congratulate him. Trump says he will extend the China trade truce past tenth January, before meeting Xi at the G-twenty in Miami from Monday. South Korea's parliament impeached its chief justice over martial-law cases, a first. The India-Bangladesh Ganges water treaty expires with no deal. Disasters: Cyclone Kaani hit the Maldives, the first in a hundred fifty years; fire destroyed homes at Swannanoa in New Zealand; Nipah virus is spreading in Telangana.
 
 Economy and markets.
 
-Fed. Mechanism: it raised the range a quarter point to four to four and a quarter percent, unanimously, and projects more hikes in twenty twenty-seven. As I said yesterday, a hike was expected; the news is the guidance. Intended effect: stop energy-driven inflation reaching expectations; chair Warsh says inflation is too high. Risks: supply-shock economists say hiking cuts demand without cutting oil, while hawks say waiting lets expectations drift; Trump calls the hike very unfair, testing independence. November home sales fell to their lowest since twenty ten, so the housing channel is biting. Read-through: futures point down, the dollar firms, the yen is at its weakest since July, and Hong Kong's monetary authority raised its base rate with HSBC lifting prime for the first time in over three years, because the peg imports Fed policy.
+United States. Mechanism: November inflation stayed at three point seven percent, cheaper petrol offsetting broad price rises, after Wednesday's quarter-point hike to four to four and a quarter percent. Intended effect: hold expectations down. Risks: supply-shock economists say hikes cannot cut oil-driven prices, while hawks say stuck inflation proves expectations are at risk. Read-through: a longer hiking path raises the discount rate on long-dated AI earnings, which is why technology fell hardest; Asian markets followed and the yen is weak, with Bank of Japan watchers expecting hikes in December and March.
 
-EU. The Commission unveiled rapid trade-defence tools, including a kill switch for faster import bans, aimed at China and the US.
+Emerging markets. Three chip stocks account for the entire return of the main emerging-market index this year, so the pension allocation is really a bet on Taiwan and Korean chips.
 
-Elsewhere. Brazil's lower house approved a five percent tax on big-tech revenue and raised the bank profit levy from twenty to twenty-five percent. Argentina's Milei signed a central bank charter barring it from financing the state.
+Australia. The mid-year budget cuts thirteen billion dollars of spending, including disability support, with no cost-of-living relief.
 
 Business and industry.
 
-Nvidia cut Jensen Huang's pay to one dollar, forfeited one hundred eighty-nine million dollars of his shares, and warned of large fines over possible export-control breaches on Taiwan deliveries. Honda replaced its chief executive after a two point six billion dollar electric-vehicle loss.
+Nvidia faces House Intelligence Committee members calling Huang's affair with a suspected Chinese agent a counterintelligence catastrophe. Australia's cyber-attack wave has hit at least fifteen businesses and three departments, among them Woolworths, Bunnings and the attorney general's; the government blames AI in criminal hands. Gatwick announced seven billion pounds, its largest investment, to expand both terminals alongside a second runway.
 
 Mergers and acquisitions.
 
-Melrose, owner of GKN Aerospace, received an eight point eight billion pound possible offer from Advent and Bain; shares jumped twenty-four percent. It would be another FTSE one hundred company lost to foreign owners this year. T F One is in talks to buy rival M Six for one point nine billion euros, arguing it needs scale against global tech platforms. A German buyout firm quit the Poundland rescue.
+Melrose set sixth January as the deadline for a firm offer on Advent and Bain's eight point eight billion pound bid; another FTSE one hundred company heading overseas, with dearer leverage the constraint. Hogan Lovells and Cahill are set to merge, a transatlantic law-firm tie-up driven by partner poaching. Bristol Myers Squibb will buy Halia Therapeutics for over one point eight billion dollars to deepen its blood-cancer pipeline.
 
 Science and technology.
 
-Webb's young-planet survey found three possible moons, which would be the first outside our solar system, and unexpected flares. Google will build and run a quantum computer at MIT from twenty twenty-eight. NASA's Mars Odyssey ended a record twenty-five-year mission, out of fuel.
+The Rubin observatory's survey has logged over six thousand new solar-system objects, including a potentially hazardous asteroid. Anthropic says catastrophic AI risks, from misalignment and automated AI development, have risen since August; Time named its chief executive Dario Amodei person of the year. Hong Kong launched its first chip pilot production lines.
+
+Gadgets and consumer tech.
+
+Apple's HomeView smart display can now hold voice conversations with ChatGPT, Gemini and Claude, via software version twenty-seven point three, its first major update.
 
 Energy and environment.
 
-November was the first month on record more than two degrees above the preindustrial average. A UN report says a quarter of the world's land is degraded, costing eight hundred seventy-eight billion dollars a year.
+Texas drafted permits to release treated fracking wastewater into rivers, over thirty million gallons a day. CATL began its first sodium-ion battery storage deliveries.
 
 Health and medicine.
 
-The World Health Organization wants a six-month truce in eastern Congo to contain its deadliest Ebola outbreak on record, as violence blocks the response.
+Voyager's tau-targeting Alzheimer's drug missed its endpoint and is dropped. America will close ten organ-donation groups for poor performance.
 
 Built environment.
 
-Amtrak cleared a two point seven billion dollar replacement of its one hundred nineteen-year-old Susquehanna River bridge, keeping over one hundred daily trains running.
+Foster and Partners unveiled a pyramid-shaped two hundred sixty-five metre tower for JPMorgan in Canary Wharf. Construction began on Chicago O'Hare's nine hundred seventeen million dollar Concourse E, adding twenty-four gates.
 
 Law and justice.
 
-The Supreme Court heard Trump's third-country deportation policy and appeared divided. It ruled nine to nothing that a nineteen eighty-eight video privacy law covers viewers who never bought a video.
+A New York court rejected Mangione's double-jeopardy bid, so the state murder trial proceeds alongside the federal case.
 
 Society.
 
-Australia's under-sixteen social media ban turned one: most teens are still online by lying about their age, and TikTok has had the first fine, two hundred forty thousand dollars.
+UK life expectancy hit a record high, but the north-south divide widens.
 
 Culture and sport.
 
-Iraq banned Grand Theft Auto six, with retailer fines up to twenty thousand dollars. Chess: Sindarov is half a point from the world title.
+Grand Theft Auto six won Game of the Year at the Game Awards, eight awards in all. Javokhir Sindarov, twenty-one, is the Uzbek nineteenth world chess champion. Frank Gehry's Guggenheim Abu Dhabi, his last major museum, opens today.
 
 Special interests and watchlist.
 
-Aviation: British Airways returns to Tanzania on twenty-ninth May after fourteen years. Cameras: OM System's Micro Four Thirds PEN won DPReview's best entry-level camera. Cars: Omoda cut five thousand five hundred pounds off its electric E-five in Britain. Arsenal: lost four-two to Real Madrid, Mbappé scoring twice, six games without a win; Bournemouth at home Saturday. Chainlink: no official post; S and P Global Ratings stablecoin peg scores are coming to the Canton Network. Agronomics: nothing from the company; Onego Bio's egg protein is in macarons. OriginTrail: nothing official. Projectors, BMW, seven-seaters: nothing.
+Aviation: Qantas starts a fifteen-hour Sydney to Las Vegas route in three weeks, three weekly on a Dreamliner; Etihad and Hyatt expand their partnership with dual points earning and a status match. Cars: BYD's Ti Seven launched in Britain at forty-seven thousand nine hundred ninety-five pounds, after its EU ban. Arsenal: Bournemouth at home Saturday; Mourinho's Real Madrid win stings. Chainlink: no official post; the UAE dirham stablecoin DDSC adopts it for reserve checks. Agronomics: nothing from the company; the USDA secretary threatens to repeal the cultivated-meat framework and asks states to ban it, while Vivici won Canadian clearance for precision-fermented whey. OriginTrail, cameras, projectors, BMW, seven-seaters: nothing.
 
 Editorial picks.
 
-The Intelligence: new mothers are thought prone to mental-health worries, but the data say otherwise; and why eggs are hard to break from outside, easy from inside. Longreads: Foshan, the Chinese city making luxury-furniture dupes shipped direct at a tenth of the price.
+The Intelligence: how Princess Diana's revenge dress set a cultural trend, and an auction record. Longreads: why the Boltzmann brain paradox is a useful measuring stick for physics theories.
 
-Not returning today: CoinDesk, covering Chainlink; Euronews, covering Europe; Google News robot vacuums, covering projectors; Skift Meetings, covering trends.
+Not returning today: CoinDesk and Decrypt, covering Chainlink; Google News robot vacuums, covering projectors.
