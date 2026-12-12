@@ -11,21 +11,22 @@ appended daily notes and was being read only in part):
 
       - [expires 2026-12-15] Fed, dollar and rates | said Tue 8 Dec: Fed expected to hike Wed under Warsh, debate over 2027 pace, China exports +1/3 and $1.16tn surplus, RBA held 4.85% | watch: FOMC Wed 9 Dec guidance, BoJ Dec, BoE 17 Dec, cable
 
-- [expires 2026-12-18] Fed, inflation and AI selloff | said Fri 11 Dec: CPI held 3.7%, stocks fell ~3% on AI overspend and hikes, Huang to rent not sell chips, peso past 20, BoJ hikes eyed Dec and Mar | watch: BoJ Dec, BoE 17 Dec, cable, Nvidia 10-Q
-- [expires 2026-12-18] Eisenkot government | said Fri 11 Dec: won 58-50 (11 abstain), minority govt, Netanyahu in opposition, Oct 7 inquiry planned, Trump called | watch: UAL talks, Haredi draft, Gaza and Iran policy
-- [expires 2026-12-18] US shutdown deadline | said Fri 11 Dec: Senate plans vote on House stopgap to 19 Mar, threat dimming, House 213-208 Iran war resolution | watch: Senate vote, Pentagon Ukraine order
-- [expires 2026-12-18] G20 Miami and China truce | said Fri 11 Dec: Trump to extend truce past 10 Jan, meets Xi Mon-Tue | watch: summit outcome, Brazil breaking consensus
-- [expires 2026-12-18] Nvidia and Huang | said Fri 11 Dec: lease not sell Vera Rubin, lawmakers call affair counterintelligence catastrophe, 10-Q delayed | watch: 10-Q, Lutnick testifies 17 Dec, defence bill chip loopholes
-- [expires 2026-12-18] Iran war and Gulf | said Fri 11 Dec: schools closed to save energy, IRGC claims US underwater drone, IAEA chief says war waste of time | watch: US strike decision, Riyadh strikes
-- [expires 2026-12-18] Ukraine and Russia | said Fri 11 Dec: Putin says rest of Donetsk inevitable, 16 ballistic missiles on Kyiv and Dnipro, Taganrog toll 14 | watch: Kushner swap before Christmas, EU budget talks to January
-- [expires 2026-12-18] Melrose bid | said Fri 11 Dec: Advent/Bain GBP8.8bn, 6 Jan deadline for firm offer | watch: firm offer, board response
-- [expires 2026-12-18] UK politics | said Fri 11 Dec: Burnham 10-year plan next week, Eritrea visa ban, BBC funding pending | watch: plan, BBC decision, Man City dossier
-- [expires 2026-12-18] Spain and European right | said Fri 11 Dec: Vox record 16.1%, Sanchez lost, von der Leyen no third term | watch: Spanish coalition, Saxony-Anhalt fallout, Le Pen
-- [expires 2026-12-18] Australia cyber wave and Myefo | said Fri 11 Dec: 15 firms and 3 departments hit, 13bn cuts budget | watch: further breaches, Albanese at G20
-- [expires 2026-12-18] Lebanon and Hezbollah | said Fri 11 Dec: protests day ten, cabinet meeting postponed | watch: cabinet vs Hezbollah, UNIFIL expiry 31 Dec
-- [expires 2026-12-18] Modi Canada and EU trade | said Fri 11 Dec: Modi in Canada for trade deal, Ganges treaty lapsing | watch: signing, Brussels deal
-- [expires 2026-12-18] Kenya and Tanzania | said Fri 11 Dec: Uhuru hosts Gachagua on opposition unity, Miru tender row | watch: flagbearer deal, Gachagua January march
-- [expires 2026-12-18] Cultivated meat and USDA | said Fri 11 Dec: Rollins threatens repeal of framework, asks states to ban | watch: rule action, state bans, Agronomics response
+- [expires 2026-12-19] Oil and Iran de-escalation | said Sat 12 Dec: Brent down up to 7% to 4-month low, Netanyahu out, House war resolution, Houthis threaten Riyadh and Jeddah, Iran second shutdown | watch: oil path, Houthi strikes, US strike decision, BoE 17 Dec
+- [expires 2026-12-19] Ukraine holiday ceasefire | said Sat 12 Dec: Putin agreed New Year and Orthodox Christmas truces and thousands-prisoner swap next week, Kremlin confirmed, bus strike 20 dead, Kyiv car bomb killed 3 officers | watch: swap, truce terms and breaches, EU budget talks
+- [expires 2026-12-19] Fed, inflation and AI selloff | said Sat 12 Dec: stocks and bonds rose Fri on oil drop, FT says Bessent yen and Treasury buyback interventions fading, Anthropic joins Nasdaq 100 on 21 Dec | watch: BoJ Dec, BoE 17 Dec, cable, Nvidia 10-Q
+- [expires 2026-12-19] Eisenkot government | said Sat 12 Dec: restored detention of violent settlers, Trump invited him to White House, Netanyahu urged Iran strike | watch: White House visit, Gaza and Iran policy, Haredi draft
+- [expires 2026-12-19] US funding and Congress | said Sat 12 Dec: Senate passed stopgap to 19 Mar, Trump to sign, copyright office power, SC to hear acting US attorneys | watch: signature, Pentagon Ukraine order
+- [expires 2026-12-19] G20 Miami and China truce | said Fri 11 Dec: Trump to extend truce past 10 Jan, meets Xi Mon-Tue; South Africa excluded | watch: summit outcome, Brazil breaking consensus
+- [expires 2026-12-19] Nvidia and Huang | said Sat 12 Dec: lawmakers say Huang should go, unsure of clearance, SoftBank sold SkyVault, lease not sell chips | watch: 10-Q, Lutnick testifies 17 Dec, defence bill chip loopholes
+- [expires 2026-12-19] Melrose bid | said Sat 12 Dec: Apollo and CVC eye airframes unit, investors object to GBP8.8bn | watch: firm offer by 6 Jan, board response
+- [expires 2026-12-19] UK politics | said Sat 12 Dec: Burnham plan next week, 54 Man City meetings list, Eritrea reciprocal threat, UK GDP flat in Oct | watch: plan, BBC decision, BoE 17 Dec
+- [expires 2026-12-19] Passport data breach | said Sat 12 Dec: researcher exposed six countries' immigration systems, leaders and royals affected | watch: government probes, fixes
+- [expires 2026-12-19] Cuba and US | said Sat 12 Dec: NYT says US offered leaders exile in Turkey or invasion risk | watch: Havana response
+- [expires 2026-12-19] Japan defence and Russia | said Sat 12 Dec: $410bn plan, Hokkaido missiles, Russia threatens response | watch: Moscow countermeasures
+- [expires 2026-12-19] Australia cyber wave and Myefo | said Fri 11 Dec: 15 firms and 3 departments hit, 13bn cuts budget | watch: further breaches
+- [expires 2026-12-19] Modi Canada and EU trade | said Sat 12 Dec: Toronto speech, Sikh protests, trade deal pending | watch: signing, Brussels deal
+- [expires 2026-12-19] Kenya and Tanzania | said Sat 12 Dec: Uhuru backs Matiang'i for Jubilee, Gachagua meeting | watch: flagbearer deal, Gachagua January march
+- [expires 2026-12-19] Cultivated meat and USDA | said Fri 11 Dec: Rollins threatens repeal of framework, asks states to ban | watch: rule action, state bans, Agronomics response
 - [expires 2026-12-25] Altria and Imperial Brands | said Sat 5 Dec: Altria and Japan Tobacco weighing split bid | watch: firm offer or walk-away by 24 Dec
-- [expires 2026-12-31] Ebola and Somalia cholera | said Thu 10 Dec: WHO wants six-month Congo truce, deadliest Ebola outbreak on record | watch: truce, Uganda trial
-- [expires 2026-12-18] Arsenal | said Fri 11 Dec: six games winless after 2-4 Real Madrid | watch: Bournemouth home Sat
+- [expires 2026-12-31] Ebola and Somalia cholera | said Sat 12 Dec: Congo Ebola passes 13,000 confirmed cases | watch: truce, Uganda trial
+- [expires 2026-12-19] Arsenal | said Sat 12 Dec: six games winless, Arteta says standards a monster they created | watch: Bournemouth home Sun 2pm
