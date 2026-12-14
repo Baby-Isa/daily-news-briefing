@@ -1,85 +1,83 @@
 Weather.
 
-Cloudy and dry for three days: five to eight today, five to eleven Monday, ten to twelve Tuesday, with the rain waiting until Wednesday. Tuesday's twelve will convince you winter is over and send you to wash the car, which Thursday's nine millimetres will then un-wash.
+Cloudy for three days: eight to eleven today and dry, ten to thirteen Tuesday with three millimetres of rain, ten to eleven Wednesday with five. Today's mildness will persuade you to put the winter coat away, and Tuesday will fetch it back out before you have finished congratulating yourself.
 
-Here are the biggest news stories and how they connect. The Group of Twenty opens in Miami with the rules being rewritten around Washington. Vice President Vance told executives the era of globalism is over, and the White House will sign a bilateral trade deal with Vietnam, with India close behind; no announcements are expected from Xi. Meanwhile Putin joins by video, and Trump reportedly pressed Zelensky to go to Moscow. Belgium's government fell on a budget, and Italians are protesting living costs. My speculation: bilateral bargains, not shared rules, now set both tariffs and war terms.
+Here are the biggest news stories and how they connect. The Group of Twenty opened in Miami with no joint declaration likely. Xi told European leaders China is not the source of their problems, while conceding trade imbalances and warning against de-Sinicising supply chains. Washington's talks with Beijing on AI are stalled over chip-access rules and the Nvidia scandal. Meanwhile Iran claims a drone strike on a Kuwaiti airbase, and oil rebounded from four-month lows on Houthi fears. That feeds Thursday's Bank of England decision. My speculation: with no shared text, bilateral deals set trade terms, and the oil price sets the rate path.
 
 Politics and government.
 
-United States. A federal judge indefinitely blocked the administration from closing East Potomac Park in Washington to build a championship golf course, in a long ruling. Homeland Security's secretary says Immigration and Customs Enforcement may investigate its own shootings, over objections inside the Justice Department and FBI. Democrats will lead a majority of states from January.
+United States. Trump says he may veto the defence authorisation bill, a record one point one five trillion dollars, if it restricts money for the Iran war. Philadelphia will host the twenty twenty-eight Democratic convention. Speaker Johnson, leaving leadership, will not say whether he serves out his term.
 
-UK. Burnham's ten-year plan lands Thursday. He writes that it will reverse austerity, with deprived towns promised a youth club, a library and green space by twenty thirty.
+UK. Burnham ruled out a Scottish-style model for English social care; Louise Casey's interim report is due this week. Public hearings begin in the national grooming gangs inquiry. Healey signals Britain may redefine defence spending to meet the Nato target.
 
-Europe. Belgian Prime Minister De Wever resigned and the king accepted, after budget talks failed again; the country now has no government in a deficit-cutting year. Germany's far-right AfD has its first state premier, in Saxony-Anhalt; tens of thousands marched against it.
+Europe. EU ambassadors are set to formally approve the twenty-second Russia sanctions package today; Denmark wants visas for Russian tourists stopped now. Meloni torpedoed a deal on the EU carbon market.
 
-East Africa. Kenya: Ruto's Mount Kenya tour turned into a war of words with Gachagua. Tanzania: nothing.
+East Africa. Kenya: Ruto is in Miami, one of two African guests, seeking trade and investment deals. Tanzania: nothing.
 
 Conflict and security.
 
-Ukraine. On Saturday I said Putin agreed holiday truces. Now the Financial Times reports Trump raised his voice at Zelensky in a fifty-minute call and urged him to meet Putin in Moscow.
+Iran. Iran's Revolutionary Guards claim a drone attack on Kuwait's Ali Al Salem airbase, saying it guides US drones; Kuwait reports interceptions. Central Command denies Guards claims that five tankers hit mines. Trump says the US may go on the offensive.
 
-Yemen and Iran. A Houthi drone aimed at Riyadh was intercepted. Houthi media say Saudi strikes killed fifty-five at a Saada detention site; Riyadh is checking. Iran claims it downed a US drone over Bushehr.
+Yemen. On Sunday I said Houthi media reported fifty-five killed in a Saudi strike on a Saada detention site. A Guardian analysis puts the toll at least fifty-seven and finds remnants of a British-made Paveway Four guidance system.
 
-Lebanon. Washington gave Beirut a plan to disarm Hezbollah, as Israel drills in the south.
+Israel. Eisenkot's government opens an inquiry today into the seventh of October failures, which Netanyahu long blocked. Trump hosts him at Mar-a-Lago next week. Foreign Minister Lapid rules out Palestinian statehood in the coming years.
 
 International affairs.
 
-Argentina sanctioned firms drilling at Sea Lion off the Falklands; Britain is reportedly drafting retaliation, and Buenos Aires recalled its ambassador to Chile over a Chilean ship bound for the islands. Canada and India concluded a trade deal cutting tariffs on ninety-five percent of trade. Salvadoran troops are fighting gangs in Carrefour, Haiti; thousands fled. Cuba is boosting defences as Trump downplays attack reports. Disasters: a Serbian explosives factory blast near Belgrade killed eleven and injured over seventeen hundred; Cyclone Yani strengthening near the Cook Islands; Sydney festival deaths, two.
+Britain's intelligence assessment says Russia will intensify sabotage across Europe next year. Trump and Xi meet at the summit amid disagreement over nuclear arms control, and rare-earth shortages raise the stakes. Disasters: an earthquake in Gansu, China, magnitude five point eight, killed at least sixty-one in sub-zero cold; Serbia's explosives plant blast toll is thirteen or fourteen dead, over seventeen hundred injured; Cyclone Yani hits the Cook Islands.
 
 Economy and markets.
 
-Trade. Mechanism: Washington is replacing blanket tariffs and multilateral rules with country-by-country deals, Vietnam first. Intended effect: tariff relief traded for market access and supply chains moved away from China. Risks: bilateral deals erode most-favoured-nation treatment, and free-trade economists expect diversion, not creation; Vance's warning that firms must share gains with workers hints at wage mandates. Read-through: a firmer dollar-and-tariff regime keeps import costs sticky for the Fed, the lever behind rates and long-duration AI valuations.
+Chips and debt. Mechanism: lenders are packaging loans against AI chips, over two hundred billion dollars so far, a new asset class growing faster than data-centre debt. Intended effect: finance capex without equity dilution. Risks: chips depreciate faster than the loans amortise, so collateral falls as repayment is due; SoftBank's collapsing shares and credit warnings show leverage biting. Read-through: if the AI cycle rolls over, the strain lands in credit before earnings. Against that, Wall Street banks forecast double-digit US equity gains in twenty twenty-seven.
 
-Belgium. A fiscal-consolidation fight between spending-restraint parties and partners wanting wealth taxes ended in resignation. Austerity versus tax-led adjustment is the live debate, and a budgetless Belgium is a small preview for euro-area peers.
+UK. The Bank of England is expected to raise rates for a second month running on Thursday. Rightmove says new asking prices fell two point nine percent, the biggest monthly drop since twenty twelve, and sees prices down one percent next year: tighter policy hitting housing, the textbook channel.
 
-Argentina. The Catholic University puts poverty above forty-three percent, and Milei attacked its researcher; stabilisation without shared gains is the strain.
+China. Its stock market is the world's worst-performing major one, the FT notes, a verdict on its economic problems.
 
-UK. The Bank of England meets Thursday, the same day as Burnham's plan, so sterling gets both. The Guardian says ninety billion pounds of water-company debt could be reclassified onto government books, which would eat fiscal headroom.
-
-Crypto. The Financial Times says a Kremlin-backed scheme laundered ten billion dollars through Tether to pay for sanctioned imports.
+Japan. The Bank of Japan's Tankan shows business sentiment at its most bullish in about three decades, which my reading says keeps further rate rises in play.
 
 Business and industry.
 
-Adobe posted record revenue but warns AI headwinds may flatten Creative Cloud growth in twenty twenty-seven. Two-thirds of planned Texas data centres reportedly have no customers yet, a warning for the AI capex cycle.
+A Microsoft service outage cancelled about two hundred seventy IndiGo flights, twelve percent of daily operations. Woolworths in Australia took a hundred and eighty million Australian dollars of damage from cyberattacks, with pre-Christmas produce gaps. On Sunday I said a German buyout firm abandoned its Poundland bid. Now a Lancashire property group is staging a last-gasp rescue, with administrators expected to start liquidating this week.
 
 Mergers and acquisitions.
 
-Kirkbi, the Lego owners' vehicle, will buy the remaining fifty-two and a half percent of Merlin from Blackstone and Canada's CPP, price undisclosed, closing in the first half of next year; a private-equity exit after seven years to a strategic owner. AstraZeneca is nearing a ten billion dollar deal for Rhythm, adding an obesity drug. A German buyout firm has abandoned its Poundland bid.
+BP agreed to sell its North Sea business to Serica Energy for three point six billion dollars, ending sixty years there; it creates the largest publicly owned operator in UK waters. AstraZeneca is reportedly nearing a ten billion dollar purchase of obesity drugmaker Rhythm. Melrose's board gave Advent and Bain until the sixth of January for a firm eight point eight billion pound offer.
 
 Science and technology.
 
-The Geminid meteor shower peaks tonight, up to one hundred fifty an hour. NASA's Roman telescope released a billion-pixel Carina Nebula mosaic with two million stars.
+Physicists captured the first moments of electron motion in liquids on a timescale of billionths of a billionth of a second. Astronomers found a gamma-ray burst whose long duration suggests a collapsing star but whose properties point to a merger of compact objects.
 
 Gadgets and consumer tech.
 
-Seagate says it has sold out all of next year's hard-drive supply and keeps raising prices, so storage costs rise again.
+Nothing shipped with a price and date today.
 
 Energy and environment.
 
-The Iran war has spurred electric vehicle and solar investment; the test is whether it continues if fuel prices fall.
+China's carbon dioxide emissions fell at their fastest quarterly pace since Covid; coal use in chemicals shrank for three straight months, the first time since at least twenty twenty, as the Hormuz shock raised coal prices.
 
 Health and medicine.
 
-A federal ban on hemp-derived edibles and drinks took effect Friday. Beam's gene-editing sickle cell therapy eliminated severe pain episodes in a key trial.
+At the American Society of Hematology meeting, fecal microbiota capsules cut severe graft-versus-host disease in blood-cell transplant patients.
 
 Law and justice.
 
-Trump ordered model state laws with longer sentences and adult prosecution of minors for violent crimes.
+A divided appeals court, two to one, upheld the block on the Pentagon's discipline of Senator Mark Kelly, which had threatened his retired rank and pay.
 
 Society.
 
-Milwaukee mosque leaders say the man killed, twenty-one-year-old David Alston, rushed the gunman and saved dozens.
+Japan passed a law barring Princess Aiko from becoming empress, drawing protests.
 
 Culture and sport.
 
-Manchester City and Chelsea drew in a six-goal match, Haaland missing a late sitter. Greaves was the first woman to whitewash an opponent at the World Darts Championship.
+Harry Kane won BBC Sports Personality of the Year. Crystal Palace beat Manchester United two-one, deepening United's relegation fears.
 
 Special interests and watchlist.
 
-Aviation: Qatar Airways will cut its cabin layouts from about twenty-five to nine by the mid-twenty-thirties. Cars: BYD delivered its hundred-and-fiftieth-thousandth UK car, fifty thousand in six months; Financial Times says petrol cars are discounted harder than EVs in a Chinese-led price war. Arsenal: Bournemouth at home today. Chainlink: no official post; an analysis says banks can use CCIP without holding LINK. Agronomics: nothing from the company; Melt and Marble scaled precision-fermented fats to seventy-five thousand litres and is filling orders. OriginTrail, cameras, projectors, BMW, seven-seaters: nothing.
+Aviation: Boeing wins up to twenty triple-seven X jets from Vietnam's Sun PhuQuoc Airways, nineteen point five billion dollars. Cars: Audi cut the China price of its A six L by about twenty-five thousand dollars to clear stock. Arsenal: beat Bournemouth four-one, Ødegaard twice, six points clear and top at Christmas. Chainlink: no official post; the Chainlink Reserve added over a hundred and fifty thousand LINK. Agronomics: nothing from the company; Solar Foods' Finnish retail plan with S Group awaits mid-twenty-twenty-seven EU approval. OriginTrail, cameras, projectors, BMW, seven-seaters: nothing.
 
 Editorial picks.
 
-Rest of World: why a winner-takes-all AI race hurts countries seeking integration; Chinese open models now dominate usage. Aeon: Sven Beckert argues capitalism is as Asian as European.
+Aeon: Ernst Mach and Max Planck's feud over whether physics describes reality or only observation, reopened by quantum mechanics. Longreads: how Foshan, China, makes luxury furniture knockoffs shipped direct at a tenth of the price.
 
-Not returning today: CoinDesk, covering Chainlink; Google News robot vacuums, covering projectors.
+Not returning today: CoinDesk, covering Chainlink.
