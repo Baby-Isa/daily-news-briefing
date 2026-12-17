@@ -1,73 +1,85 @@
 Weather.
 
-Cloudy and wet today at six to twelve degrees, then Thursday turns dry and colder at four to nine, with rain back on Friday and Saturday. Thursday's dry spell will persuade you to cycle, and Friday's drizzle will find you at the furthest point from home.
+Today is cloudy at four to nine degrees, then Friday brings nearly fifty millimetres of rain at six to ten, and Saturday stays damp at seven to nine. Friday's deluge will send you into the garden in slippers to inspect the gutter you promised to clear in October.
 
-Here are the biggest news stories and how they connect. The Group of Twenty ended with a declaration written by the White House that never mentions Ukraine, which Brazil refused to sign. Trump also rejected global oversight of artificial intelligence. Rules gave way to bilateral bargains: Turkey is promised F-thirty-five jets for dropping Russian missiles. Money meanwhile is circular and dear. Nvidia reportedly financed Oracle's equipment, then halted some China shipments, and the Bank of England decides tomorrow. My speculation: with weaker rules, markets will price deals and credit, not law.
+Here are the biggest news stories and how they connect. Energy is the common input. The International Energy Agency says the Iran war pushed global coal use to a record, tankers are being hit off Basra, and British inflation held at three point six percent. The Bank of England decides today on a knife-edge, the same day Burnham unveils a ten-year plan he admits needs spending cuts. Meanwhile a senior Federal Reserve official warns that opaque financing behind AI data centres is a stability risk, as Nvidia nears a seventeen billion dollar chip sale to Anthropic arranged through Wall Street. My speculation: dear energy raises both the rate path and the cost of that leverage.
 
 Politics and government.
 
-United States. Minnesota prosecutors charged federal immigration officer Jesus Ochoa with second-degree murder over the January killing of nurse Alex Pretti; the Justice Department says its own investigation continues. Trump will be questioned under oath on the nineteenth of January in his ten billion dollar BBC defamation suit, the first deposition of a sitting president. Twenty-four states sued to stop the prediction-market regulator taking control of sports betting.
+United States. Trump vetoed the Epstein records bill minutes before the deadline, calling it unconstitutional; it would have let victims obtain their own files, including FBI reports. Commerce Secretary Lutnick faces a Senate hearing today on how Nvidia chips reached China.
 
-UK. Burnham is expected to cut the BBC licence fee by thirty pounds from one hundred eighty, in a settlement that still demands cuts at the broadcaster. A leaked memo from the ambassador in Washington said Trump's friendship with Putin blocks Ukraine progress; Downing Street ordered a leak inquiry and backs him. The Tube strike is off.
+UK. On Wednesday I said Burnham was expected to cut the BBC licence fee by thirty pounds. Culture Secretary Nandy has set a one hundred fifty pound licence on every household, replacing one hundred eighty, with one hundred for poorer homes. Burnham's plan lands today, and he admits spending will be cut to fund it.
 
-Europe. Saxony-Anhalt's far-right premier unveiled a hundred-day plan: a remigration office, work requirements for asylum seekers, a budget freeze. The European Parliament voted to water down the combustion-engine ban, and recommended ending Article Seven proceedings against Hungary, two hundred ninety-three to one hundred seventy-eight, non-binding.
+Europe. EU leaders pushed Ukraine funding and the seven-year budget into next year but gave Kyiv a positive signal on membership talks. Cannes mayor David Lisnard, a free-market right candidate, is third in polls for France's spring presidential election.
 
-East Africa. Kenya: Deputy President Kindiki says Mount Kenya wants to back Ruto's re-election; a three-shilling fuel cut is called paltry. Tanzania: first-half growth six point three percent.
+East Africa. Kenya: a Tifa poll has Ruto and Sifuna level at thirty-one percent for twenty twenty-seven, and the IMF says debt interest takes thirty-four percent of revenue. Tanzania: nothing.
 
 Conflict and security.
 
-Iran. Security chief Rezaei says steps to break the American blockade are under way. Iraq's prime minister ordered three brigades of Iran's most powerful militia ally there disbanded and their weapons handed to the state. Washington is advancing a twenty-four billion dollar F-thirty-five sale to Saudi Arabia.
+Iran. Drones hit two oil tankers off Iraq's Basra port, one ablaze, and targeted a third; a tanker was sunk off Djibouti with crew missing. Houthis struck a Saudi power plant at Jazan, no casualties. Senate leader Thune says there is no path to restrict Iran war funding.
 
-Ukraine. On Saturday I said Putin agreed holiday truces. Tuesday began the largest prisoner swap of the war, five hundred each, three thousand four hundred over two days. That evening a Russian missile strike on Kyiv killed seven. Bloomberg says Putin expects the rest of Donbas by June, then talks. Zelensky says he would step down if it helped.
+Israel. Israeli fire killed four Nepali UN peacekeepers in Syria; Prime Minister Eisenkot called it inadvertent and voiced regret.
+
+Ukraine. Yesterday I said three thousand four hundred prisoners would swap over two days. It is a three-phase deal running to new year; the second phase went ahead Wednesday with Witkoff and Kushner watching in Belarus.
 
 International affairs.
 
-Doral Declaration: every member signed except Brazil, which said climate was ignored; China signed after a trade fight. Trump widened his corridor bypassing Russia and Iran to Turkey, Kazakhstan and Uzbekistan. Saudi Arabia hosts in twenty thirty. Trump and Xi dined; the Financial Times saw pomp, little substance, and the truce ends on the tenth of January. Colombia cut ties with Cuba and Nicaragua. New Zealand police charged a man with twenty-nine manslaughters over the Pike River mine disaster. Disasters: China's earthquake toll sixty-two; about fifty miners trapped in an Indian coalmine over forty hours.
+The European Union and India signed trade deals covering about two billion people; Washington and Delhi have announced only a substantial conclusion of an interim deal, no text. Argentina suspended its twenty twenty-seven primaries and widened private campaign funding, helping Milei's re-election. The Philippine Senate votes on Vice President Sara Duterte's impeachment. Australian cyberattacks have cost Woolworths over seven billion dollars of market value. Nigeria's January election: an ACLED count puts deaths at fifteen thousand four hundred in a year, and candidate Atiku says gunmen fired on his convoy. Disasters: hopes fade for about fifty miners in an Indian coal blast; Nigeria's national grid collapsed; five dead in Kenya from anthrax-infected hippo meat.
 
 Economy and markets.
 
-Bank of England. Mechanism: a second consecutive rate rise is expected tomorrow. Intended effect: stop energy-driven inflation reaching expectations. Risks: regular pay growth slowed to three point four percent, flat after inflation for the first time in over three years, and house-price asking has fallen sharply, so the supply-shock school says hikes cut demand without cutting oil costs, while hawks say expectations may drift. Read-through: the vote split drives sterling.
+Bank of England. Mechanism: it is expected to lift its rate from four to four and a quarter percent today, though not certain. Intended effect: stop energy-driven inflation, steady at three point six percent, seeping into pay and expectations. Risks: the supply-shock school says hikes cut demand without cutting oil costs, while hawks say waiting lets expectations drift; with Burnham's spending cuts, fiscal and monetary tightening arrive together. Read-through: the vote split, more than the decision, moves sterling.
 
-Credit. Semafor says Nvidia provided Oracle's fifteen point seven billion dollar equipment financing: the chipmaker funds its own customer, circular demand. The Financial Times says the US bank index is down twenty-two percent since August on high rates and cyber risk.
+AI credit. The Fed's supervision chief warns increasingly opaque data-centre financing threatens financial stability. Nvidia selling Anthropic seventeen billion dollars of chips through a Wall Street financing deal is that structure in miniature, my reading: the supplier's customer buys with borrowed money.
 
-Car finance. The Financial Conduct Authority scrapped its nine point one billion pound redress scheme after admitting errors in its figures. About nineteen million complaints, averaging eight hundred twenty-nine pounds, go back to lenders and courts: delayed payouts, uncertain provisions.
-
-Elsewhere. Japan's exports rose eleven point five percent in November and the dollar briefly topped one hundred sixty-two yen, my reading: pressure on the Bank of Japan. India's trade deal is called one-sided with few details published; Vietnam's final tariff is unset.
+Trade. The Senate unanimously passed a ban on Chinese-made cars until at least twenty forty-two; the House passed its own version last week. Beijing says Trump promised chip cooperation at dinner with Xi while Congress tightens curbs; statute is hardening as diplomacy softens, my inference.
 
 Business and industry.
 
-Nvidia halted shipments of four AI chip models to China, and Huang disclosed more affairs, raising questions over his sworn testimony. BP's new chief executive pushed back the peak in fossil-fuel demand to twenty thirty-five, refocusing on production. Tesla's assisted driving is approved across the European Union.
+Evri faces a fraud investigation after two arrests over claims parcels were miscategorised to underpay hundreds of drivers. Drahi gives up control of Optimum, formerly Altice USA, in a twenty-five billion dollar debt restructuring as it files for bankruptcy. Google will pay one billion dollars to settle Federal Trade Commission claims over AI tools pushed on children.
 
 Mergers and acquisitions.
 
-On Monday I said AstraZeneca was nearing a Rhythm deal. It agreed: ten point one billion dollars upfront, up to eleven point two, adding a rare-obesity drug. Imperial Brands rejected Altria and Japan Tobacco's bid; they are preparing a higher offer before the twenty-fourth of December deadline. Altor nears a one billion euro purchase of supplements maker Wellma, Nordic private equity deploying capital in a tight market. Armani nears a stake sale valuing it at up to five point five billion euros.
+Altria and Japan Tobacco raised their Imperial Brands bid to twenty-eight point five billion pounds, a third offer after two rejections, as both firms chase growth beyond cigarettes; the deadline is the twenty-fourth. The Hearn family is exploring a sale of its boxing and darts business at over one billion pounds.
 
 Science and technology.
 
-NASA's Roman Space Telescope reached its orbital station to begin science. Two supermassive black holes were found locked in a record-tight orbit. Kazakhstan signed the Artemis Accords.
+A Chinese researcher says he used OpenAI's new model to find a theoretical attack on elliptic-curve encryption, which underpins modern digital security; theoretical, not a working break. Japan's Mars-bound probe sent its first pictures of the red planet.
 
 Gadgets and consumer tech.
 
-Apple's Home Collection of LG and Schneider smart-home gear goes on sale today, from about forty to four hundred dollars. Motorola will launch a foldable phone on the sixth of January at CES.
+Apple Vision Pro is reportedly unavailable at nearly all American stores, Bloomberg says, a sign Apple is scaling back its three thousand five hundred dollar headset for smart glasses.
 
 Energy and environment.
 
-China will join the aviation offset scheme for twenty twenty-seven to twenty twenty-nine only, though all one hundred thirty-four mandated states have now confirmed.
+The Energy Department will lend Fervo up to four point three billion dollars for an enhanced geothermal plant in Utah.
 
 Health and medicine.
 
-The FDA approved Grail's Galleri, the first multi-cancer screening blood test; specialists say benefit is unproven and warn of fruitless follow-up testing.
+The NHS warns critically low blood stocks could cancel surgery. Medicare's obesity-drug pilot reached one point one million seniors since July.
+
+Built environment.
+
+Toronto banned large data centres for a year, twenty-two votes to two, over power bills and noise.
+
+Law and justice.
+
+The Supreme Court will hear a challenge to New Jersey's high-capacity magazine ban, and Trump's appeal of the eighty-three million dollar E. Jean Carroll verdict.
+
+Society.
+
+Cloudflare's annual review finds bots now outnumber humans online for the first time.
 
 Culture and sport.
 
-Manchester City beat ten-man Bradford into the League Cup semi-finals. Pat Cummins misses the Adelaide Test with a shoulder injury.
+Avengers: Doomsday is the worst-reviewed Avengers film. Paris Saint-Germain beat Mamelodi Sundowns two-nil to retain the Intercontinental Cup.
 
 Special interests and watchlist.
 
-Aviation: Southwest took its first Boeing seven-three-seven MAX seven after seven years, flying from the eleventh of March; Airbus will expand its North Carolina A-three-fifty plant by half to twelve a month. Cars: Mercedes-AMG's electric GLC fifty-three has six hundred seventy-one horsepower and a three hundred seventy-three mile range. Arsenal: Manchester United at the Emirates this weekend. Chainlink: NYSE stock and ETF data now live on seventy-plus blockchains via DataLink. Agronomics: nothing from the company; Xandro Lab launched a US supplement with All G's precision-fermented lactoferrin, and Solar Foods pushed its second factory to twenty twenty-nine as reviews drag. OriginTrail, cameras, projectors, BMW, seven-seaters: nothing.
+Aviation: Qatar Airways took its first A-three-twenty-one LR, sixteen flat-bed business seats with doors, flying to Vienna in January. Cameras: Adobe added raw support for GoPro's Micro Four Thirds Mission One Pro. Cars: Chery's iCaur V-twenty-five off-roader was caught testing in British trim, its second UK model; XPeng's six- or seven-seat G-nine-L is priced from ninety thousand New Zealand dollars. Arsenal: Manchester United at home Saturday, most listings say. Chainlink: no official post; Curve added Chainlink to check Ethereum data alongside LayerZero. Agronomics: nothing. OriginTrail, projectors, BMW: nothing.
 
 Editorial picks.
 
-The Intelligence: why London's Wigmore Hall is improbably successful, and the Economist's word of the year. New Lines: Israel's Palestinian parties won a record nineteen seats and enabled Eisenkot's minority government, but the test is a lasting movement.
+The Intelligence: does AI spell the end of privacy online, and the Gulf gets a museum for the social-media age. Longreads: Leslie Jamison in the New Yorker on people who daydream for hours daily inside one fantasy world.
 
-Not returning today: CoinDesk, covering Chainlink; Google News robot vacuums, covering projectors.
+Not returning today: CoinDesk, covering Chainlink; Euronews, covering Europe; Google News robot vacuums, covering projectors; JURIST, covering law; NPR Climate, covering energy.
