@@ -1,0 +1,79 @@
+Weather.
+
+The next three days are wet then grey: six to nine today with a soaking thirty-eight millimetres, five to eight Sunday, and three to eight Monday with another thirty. You will watch Arsenal on Sunday from the sofa and blame the damp pitch for whatever happens.
+
+Here are the biggest news stories and how they connect. Chips are being policed and rationed at once. Washington blacklisted forty-seven more entities over chip smuggling, including a Megaspeed unit, and Nvidia is reportedly moving to rent servers by the hour rather than sell them. Meanwhile Micron says its memory is sold out through twenty twenty-seven and half of twenty twenty-eight, at an eighty-seven percent gross margin. Control tightens on one end, scarcity prices the other. My speculation: renting keeps hardware in Nvidia's hands and makes its revenue steadier, while memory costs set what AI capex buys.
+
+Politics and government.
+
+United States. A judge ordered the administration to restore over seven billion dollars of energy grants; Energy Department filings say they were cut because the money was going to states that did not vote for Trump. The State Department is moving to deport more than four thousand Somali refugees without green cards. Congress cleared the first long-term farm bill in nearly a decade, delaying food-aid cuts two years.
+
+UK. Burnham says Britain cannot become a museum state and is standing by replacing the Lords with a senate of four hundred, which he will consult the King on, after the palace voiced concern.
+
+Europe. France's Lecornu survived several no-confidence votes and the twenty twenty-seven budget passed, with more protests today and seventy thousand police deployed. German states voted to explore banning the far-right AfD.
+
+East Africa. Tanzania: Dar es Salaam flood deaths reach seven or eight, with more rain forecast. Kenya: Mount Kenya leaders are forming new parties against Gachagua's DCP; the High Court kept manual voting but ordered technology reforms.
+
+Conflict and security.
+
+Iran. At least six tankers hit near Hormuz as the Revolutionary Guards announce a new phase of control and threaten decisive measures against ship-to-ship transfers. Over two hundred ships have been hit since the war began, Middle East Eye reports.
+
+Ukraine. Ukraine struck the Kerch bridge again, suspending trains. Drones hit three merchant ships in Romanian Black Sea waters. Zelensky wants one unbroken ceasefire from the twenty-fourth to the eighth of January, not three short truces.
+
+Israel. Prime Minister Eisenkot says Israel will not leave Gaza for the foreseeable future. The Security Council voted thirteen to none, with Russia and China abstaining, for a phased exit of the UN force in Lebanon through twenty twenty-seven.
+
+International affairs.
+
+Trump pressed South Korea's Lee over the trade surplus and the cost of US troops, tying their future to it and consultations continue. Brazil alone refused to sign the Group of Twenty declaration, over missing climate language and South Africa's exclusion. Washington renewed a twenty billion dollar currency swap line with Argentina until October twenty twenty-seven, past its election. The UN will name a caretaker after failing to pick a secretary-general. Disasters: a seven-point-two earthquake off Hokkaido, with Japan issuing a week-long advisory for possible larger quakes; a Peruvian mudslide, at least twenty-one dead.
+
+Economy and markets.
+
+Export controls. Mechanism: Commerce added forty-seven names to the entity list, and Nvidia is reportedly shifting to rent rather than sell. Intended effect: stop diversion to China. Risks: Huawei is asking customers to bring their own high-bandwidth memory as Nvidia pauses shipments, so controls may speed substitution; renting moves depreciation risk onto Nvidia. Read-through: Nvidia, our largest exposure, trades on enforcement as much as demand, and the Lutnick-Bessent feud over the scandal adds noise.
+
+Memory. On Friday I said Japanese external drive prices fell up to sixty percent, an early sign the squeeze was easing. Micron's sold-out books say contract prices are not following spot. That is a cost-push tax on every device and data centre.
+
+Rates. The Bank of Japan's third hike this year is the most since nineteen eighty-nine, yet the yen slipped as it struggles to out-hawk the Fed. Warsh's Fed is signalling it will fight inflation even if Wall Street and Trump dislike it, which keeps the dollar bid.
+
+UK. Retail sales volumes rose zero point three percent in November, helped by Black Friday and Grand Theft Auto six, defying expected falls.
+
+Business and industry.
+
+The Competition and Markets Authority found a cartel of building firms rigged bids and overcharged for schools and hospitals. Carnival lifts its twenty twenty-seven capital spending target sixty percent, mostly on its existing fleet.
+
+Mergers and acquisitions.
+
+Germany's MTU is weighing a counter-bid for Melrose, threatening to gatecrash the eight point eight billion pound Bain and Advent takeover; a trade buyer would pay for synergies, a sponsor must pay for leverage. Geely takes seventy-five percent of Volvo's Ghent plant to build cars inside the EU and dodge Chinese electric-vehicle duties. Stripe buys AI routing platform OpenRouter for seven point five billion dollars.
+
+Science and technology.
+
+NYT investigation: Colossal Biosciences, valued at ten billion dollars, overstated its dire wolf revival; the animals were engineered, not the extinct species, and it sidestepped regulators. Anthropic offers up to one hundred million dollars to scientists testing biology conjectures generated by Claude. SpaceX targets Sunday for Starship's next flight, attempting to catch both stages.
+
+Gadgets and consumer tech.
+
+Fujifilm's X-T six, a forty-megapixel camera with eight-K video, costs two thousand ninety-nine dollars body only and tops sales charts; US stock is slipping to after Christmas.
+
+Energy and environment.
+
+The UK government paused new grid connections, which could delay major projects by years. The EPA loosened limits on truck pollution.
+
+Health and medicine.
+
+The FDA proposed a rule to speed clinical trials and named nine companies for a pilot. The CDC is reinstating about two hundred fifty laid-off staff.
+
+Law and justice.
+
+On Friday I said Luigi Mangione was to be sentenced. He got more than thirty-five years in federal prison. Chile jailed seven firefighters and forestry workers for twenty to thirty-eight years for lighting fires that killed one hundred thirty-eight in twenty twenty-four.
+
+Culture and sport.
+
+England lead South Africa by three hundred ten runs in the first Test. Vancouver won its first MLS Cup. BYU beat Indiana in the playoff.
+
+Special interests and watchlist.
+
+Aviation: Emirates expects no Boeing triple-seven X deliveries in twenty twenty-seven after GE's engine fix failed; Etihad starts Bucharest and Gothenburg. Cars: Rimac stops building cars with the last of seventy-one Neveras. Arsenal: Manchester United at the Emirates on Sunday, not Saturday as I said before; Arteta calls them dangerous. Chainlink: no official post; USD dot AI is replacing LayerZero with Chainlink's cross-chain protocol for one billion dollars of assets. Agronomics: nothing from the company; UK advisers are questioning cattle donors behind Mosa Meat's cultivated fat, headline only; Vivici signed a ten-year deal to make five thousand tons of fermented whey protein in India. OriginTrail, cameras, projectors, BMW, seven-seaters: nothing.
+
+Editorial picks.
+
+The Intelligence: a hopeful lesson from London's gruesome history of death, and a search for frozen ice caps at Christmas. Longreads: a retired engineer made keeper of a Vermont town's junk drawer.
+
+Not returning today: CoinDesk, covering Chainlink; Google News robot vacuums, covering projectors; JURIST, covering law; Skift Meetings, covering travel trends.

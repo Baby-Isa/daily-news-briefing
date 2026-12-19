@@ -11,23 +11,23 @@ appended daily notes and was being read only in part):
 
       - [expires 2026-12-15] Fed, dollar and rates | said Tue 8 Dec: Fed expected to hike Wed under Warsh, debate over 2027 pace, China exports +1/3 and $1.16tn surplus, RBA held 4.85% | watch: FOMC Wed 9 Dec guidance, BoJ Dec, BoE 17 Dec, cable
 
-- [expires 2026-12-25] Epstein law and Lutnick | said Fri 18 Dec: Congress overrode veto 415-5 in House, records via court so slow, Blanche vows court fight; Lutnick admitted blocking DeepSeek/CXMT blacklist, blamed Biden, chips via Dell/Supermicro, Alice Huang indictment soon | watch: court challenge, Nvidia probe, Huang charge
-- [expires 2026-12-25] BoE hold and BoJ hike | said Fri 18 Dec: BoE held 4% in knife-edge vote (Thu said hike expected, corrected), Feb rise possible, CPI 3.6%; BoJ hiked to 31-year high, more signalled | watch: cable, BoE Feb, yen, JGBs
-- [expires 2026-12-25] Burnham plan | said Fri 18 Dec: Lords replaced by senate by 2030, palace and peers warn, BBC GBP150 licence, spending cuts | watch: King response, BBC board
-- [expires 2026-12-25] AI credit, Nvidia | said Thu 17 Dec: Fed supervision chief warns on opaque data-centre financing, Nvidia nears $17bn Anthropic chip sale; Fri: TSMC $22.6bn Texas fab, Micron $25bn NY plant | watch: Nvidia 10-Q, China chip curbs
-- [expires 2026-12-25] Ukraine swap, sanctions, truce | said Fri 18 Dec: EU 22nd package adopted (athletes, crypto, visas), Romania foiled sabotage; Christmas truce 24-25 Dec | watch: truce breaches, phase three swap
-- [expires 2026-12-25] Iran blockade and Gulf | said Fri 18 Dec: eight tankers hit in a day, Iran says no serious talks, Miliband in Berlin on Hormuz | watch: US strike, Hormuz, Houthis
-- [expires 2026-12-25] Cuba | said Fri 18 Dec: Havana readies for air strikes, Trump says something soon, plans reportedly await approval | watch: US action before new year
-- [expires 2026-12-25] Israel Eisenkot | said Fri 18 Dec: UN condemns killing of 4 Nepali peacekeepers, Egypt to train Gaza police, Trump hosts him next week | watch: UN inquiry, meeting
-- [expires 2026-12-25] US-China, chips and cars | said Fri 18 Dec: Congress sent Chinese car ban to 2042 to Trump, Beijing says Trump disowned Taiwan leader (US says inaccurate), truce ends 10 Jan | watch: Trump signature, truce extension
-- [expires 2026-12-24] Imperial Brands bid | said Fri 18 Dec: third Altria/JT bid about GBP28.8bn rejected as undervaluing, deadline 24 Dec | watch: raised bid or walk
-- [expires 2026-12-24] Melrose | said Fri 18 Dec: reported PE interest, firm offer deadline 6 Jan | watch: board, rival bids
+- [expires 2027-01-02] Chips and Nvidia | said Sat 19 Dec: 47 entities blacklisted incl Megaspeed unit, Nvidia reportedly renting GPUs at $5/hr, Huawei told to bring own HBM, Micron sold out to mid-2028 at 86.7% margin, Lutnick-Bessent feud; Fri 18: Lutnick blamed Biden, TSMC/Micron US fabs | watch: Senate board testimony, Huang successor, memory prices
+- [expires 2026-12-26] Iran and Hormuz | said Sat 19 Dec: six tankers hit, IRGC new phase, ship-to-ship transfers threatened, 200+ ships hit since war began (MEE); Fri: eight tankers, Miliband in Berlin | watch: US strike, Houthis, Cuba
+- [expires 2026-12-26] Ukraine truces | said Sat 19 Dec: Kerch bridge hit again, 3 ships hit in Romanian waters, Zelensky wants unbroken truce 24 Dec-8 Jan; EU 22nd package in force | watch: truce start, breaches
+- [expires 2026-12-26] Burnham Lords plan | said Sat 19 Dec: 400-member senate, Burnham will consult King, 'museum state'; Fri: palace concern, BBC licence | watch: King response, Commons
+- [expires 2026-12-26] Fed, BoJ, BoE | said Sat 19 Dec: BoJ 3rd hike of year, yen slips, Warsh Fed hawkish; Fri: BoE held 4% knife-edge, Feb rise possible, CPI 3.6% | watch: cable, yen, BoE Feb
+- [expires 2026-12-26] Epstein law | said Fri 18 Dec: override 415-5 House, records via court, Blanche vows fight | watch: court challenge
+- [expires 2026-12-26] Israel Eisenkot | said Sat 19 Dec: no Gaza withdrawal foreseeable, UNIFIL phased exit 13-0 (Russia, China abstain), $6-7bn arms sale row; Trump hosts him next week | watch: meeting, West Bank
+- [expires 2026-12-26] US-China and chips cars | said Fri 18 Dec: Congress sent Chinese car ban to Trump, Taiwan quote row, truce ends 10 Jan | watch: signature, truce
+- [expires 2026-12-26] France budget | said Sat 19 Dec: Lecornu survived confidence votes, 2027 budget passed, protests today, 70,000 police | watch: protests, presidential race
+- [expires 2026-12-26] Japan quake and defence | said Sat 19 Dec: M7.2 off Hokkaido, week-long megaquake advisory; defence plan $410bn, nuclear sub decision by 2028 | watch: aftershocks, Takaichi
+- [expires 2026-12-25] Imperial Brands bid | said Fri 18 Dec: third Altria/JT bid rejected, deadline 24 Dec | watch: raised bid or walk
+- [expires 2026-12-26] Melrose | said Sat 19 Dec: MTU weighs counter-bid to GBP8.8bn Bain/Advent; PE firm offer deadline 6 Jan | watch: MTU bid
 - [expires 2026-12-30] Apollo and easyJet | said Tue 15 Dec: GBP5.7bn take-private set for EU nod | watch: Commission decision
-- [expires 2026-12-23] Japan food tax cut | said Tue 15 Dec: food tax cut 8% to 1% from April 2027; Tokyo weighing 40trn yen debt | watch: JGB yields, yen
-- [expires 2026-12-24] Kenya and Tanzania | said Fri 18 Dec: Dar es Salaam floods 5 dead, Somalia Speaker accuses Kenya spy chief Haji; Thu: Tifa Ruto 31% Sifuna 31%, IMF interest 34% of revenue | watch: flood toll, flagbearer deals
-- [expires 2026-12-24] UN secretary-general | said Fri 18 Dec: 11 straw polls no winner, Guterres leaves 31 Dec, caretaker likely | watch: Council vote
-- [expires 2026-12-24] Philippines Duterte | said Fri 18 Dec: Senate convicted VP Sara Duterte, removed, barred from 2028 | watch: appeal
-- [expires 2026-12-24] Cultivated meat and USDA | said Fri 18 Dec: USDA reported moving to roll back lab-grown meat rules (headline) | watch: rule text, Agronomics response
+- [expires 2026-12-26] Kenya and Tanzania | said Sat 19 Dec: Dar floods 7-8 dead, Mt Kenya new parties vs Gachagua, court keeps manual voting | watch: flood toll, 2027 coalitions
+- [expires 2026-12-26] UN secretary-general | said Sat 19 Dec: caretaker to be named, Guterres leaves 31 Dec | watch: caretaker pick
+- [expires 2026-12-26] Cultivated meat and USDA | said Fri 18 Dec: USDA rollback reported (headline); Sat: UK advisers query Mosa Meat cattle donors | watch: rule text, Agronomics
 - [expires 2026-12-31] Ebola and Somalia cholera | said Sat 12 Dec: Congo Ebola passes 13,000 | watch: truce
-- [expires 2026-12-24] Arsenal | said Fri 18 Dec: six points clear, Man United home Sat 19 Dec (most listings), Leipzig to block Nusa | watch: result, fitness
-- [expires 2026-12-24] India coal mine blast | said Fri 18 Dec: 42 dead, toxic gases hamper rescue | watch: toll
+- [expires 2026-12-26] Arsenal | said Sat 19 Dec: Man United at Emirates SUNDAY 20 Dec (corrected from Sat), six points clear | watch: result, January window
+- [expires 2026-12-26] Starship | said Sat 19 Dec: flight 16 double catch attempt Sun 20 Dec | watch: result
+- [expires 2026-12-26] Mangione and Somali deportations | said Sat 19 Dec: Mangione 35+ years; State Dept to deport 4,400 Somali refugees | watch: appeals, court
