@@ -26,6 +26,7 @@ permission, a subagent error, something else).
 
 ## Log
 
+- 2026-12-20 — OK — 1153 words, Sunday brief; no DRIFT lines; CoinDesk (Chainlink), Euronews, robot-vacuum, JURIST, MercoPress and Skift Meetings feeds failed and were flagged on air.
 - 2026-12-19 — OK — 1207 words, Saturday brief; no DRIFT lines; CoinDesk (Chainlink), robot-vacuum, JURIST and Skift Meetings feeds failed and were flagged on air.
 - 2026-12-18 — OK — 1185 words, Friday brief; no DRIFT lines; CoinDesk (Chainlink), robot-vacuum and JURIST feeds failed and were flagged on air.
 - 2026-12-17 — OK — 1192 words, Thursday brief; no DRIFT lines; CoinDesk (Chainlink), Euronews, robot-vacuum, JURIST and NPR Climate feeds failed and were flagged on air.
