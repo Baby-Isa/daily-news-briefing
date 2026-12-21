@@ -25,6 +25,7 @@ pushable state - say why, as specifically as you can: rate limit, a blocked
 permission, a subagent error, something else).
 
 ## Log
+- 2026-12-21 — OK — 1092 words, Monday brief; all checks passed, no DRIFT lines; four sources failed (CoinDesk, GN robot vacuums, JURIST, Skift Meetings).
 
 - 2026-12-20 — OK — 1153 words, Sunday brief; no DRIFT lines; CoinDesk (Chainlink), Euronews, robot-vacuum, JURIST, MercoPress and Skift Meetings feeds failed and were flagged on air.
 - 2026-12-19 — OK — 1207 words, Saturday brief; no DRIFT lines; CoinDesk (Chainlink), robot-vacuum, JURIST and Skift Meetings feeds failed and were flagged on air.
