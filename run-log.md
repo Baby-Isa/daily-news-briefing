@@ -26,6 +26,7 @@ permission, a subagent error, something else).
 
 ## Log
 
+- 2026-12-24 — OK — 1155 words, US-China truce extension and hot PCE inflation lead; all checks passed, no drift; seven sources failed and were flagged on air.
 - 2026-12-23 — OK — 1125, Iran escalation warning and chip controls lead; Starship double catch, Eastwood; all checks passed, no drift.
 - 2026-12-22 — OK — 1104 words, Tuesday brief; all checks passed, no DRIFT lines; three sources failed (CoinDesk, GN robot vacuums, JURIST) and were flagged on air.
 - 2026-12-21 — OK — 1092 words, Monday brief; all checks passed, no DRIFT lines; four sources failed (CoinDesk, GN robot vacuums, JURIST, Skift Meetings).
