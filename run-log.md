@@ -26,6 +26,7 @@ permission, a subagent error, something else).
 
 ## Log
 
+- 2026-12-27 — OK — 1108 words, Sunday brief, three Middle East fronts and China rare-earth penalties lead; on-air S-400 correction; all checks passed, no drift; ten failed feed entries flagged on air.
 - 2026-12-26 — OK — 1132 words, Boxing Day brief, the end of the holiday truce and rearmament costs lead; all checks passed, no drift; moved the first story thread out of the header example slot; nine failed feed entries flagged on air.
 - 2026-12-25 — OK — 1122 words, Christmas Day brief, chip controls and the fuel bill lead; all checks passed, no drift; nine failed feed entries flagged on air.
 - 2026-12-24 — OK — 1155 words, US-China truce extension and hot PCE inflation lead; all checks passed, no drift; seven sources failed and were flagged on air.
