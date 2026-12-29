@@ -1,83 +1,89 @@
 Weather.
 
-The next three days run five to ten degrees, dry today, damp Tuesday and properly wet Wednesday with nineteen millimetres of rain. You will put off the food shop until Wednesday, then discover your coat has no hood.
+Today is cloudy with some rain at five to ten, Wednesday partly cloudy at four to ten, and New Year's Eve colder at two to six with showers. You will vow to see the fireworks in person, then watch them from the sofa in two pairs of socks.
 
-Here are the biggest news stories and how they connect. The artificial intelligence boom is being squeezed from three sides. Congress's chip controls will become law over the President's objections, narrowing Nvidia's China market. Insuring the debt that pays for data centres now costs record sums. And Trump is attacking the Federal Reserve just as it raises borrowing costs. Each hits the same spot: a buildout funded on the assumption of open markets and affordable money. My speculation: the next test is whether a big buyer trims its spending plans in January's earnings calls, which would matter more to technology shares than any single rate move.
+Here are the biggest news stories and how they connect. Trump is moving fast before a Democratic Congress arrives in January. He has struck Cuba without authorisation and gone further toward Beijing on Taiwan, while lawmakers force chip controls past his objections. Markets shrugged: Asian shares climbed and oil barely reacted to Cuba. The argument now shifts to who controls war and China policy, and Congress has already shown on chips that it can prevail. My speculation: Havana will try to wait for Congress rather than negotiate, which tempts the White House to press harder first.
 
 Politics and government.
 
-United States. Trump says he will soon order a ban on sending money from America to Somalia, offering no evidence for his claim that it reaches terrorists.
+Cuba. Yesterday I said Trump spoke of liberating the island; on Monday he struck it. American F thirty-five jets hit four warehouses on Havana Bay which Washington says held attack drones. Trump concedes no attack was imminent, and experts doubt the drones' capability. Cuba cut diplomatic ties. Trump offers a short window to negotiate and threatens more force; Democrats promise a motion to curb his war powers. Argentina and Colombia back him, Brazil and Mexico condemn.
 
-UK. The Trades Union Congress warns Burnham that real-terms pay cuts for public workers will not ease the cost of living. Burnham will press European leaders harder to hand Ukraine frozen Russian state assets.
+UK. Cross-party MPs want Burnham to condemn the Cuba strike; the government voices concern but stops short. Small boat arrivals are down about a third this year; ministers credit action against smugglers, opponents say the gangs persist.
 
-Europe. Serbia has elected Radomir Saicic, the chemistry professor backed by the student movement, completing its takeover from the long-ruling nationalists.
+Israel. Prime Minister Eisenkot has ordered a task force against violence after riots at Netanyahu's anti-government protests, with a hundred arrests.
 
-Japan. Education minister Seki has quit over fundraising events, the second cabinet exit under Prime Minister Takaichi.
+Thailand. A court suspended twenty-five senators over vote manipulation.
 
-East Africa. Kenya: Senator Sifuna drew big crowds chanting against a second Ruto term in Kakamega. Tanzania: veteran opposition figure Zitto Kabwe will leave active politics from January.
+East Africa. Kenya: trade union chief Francis Atwoli predicts Senator Sifuna will not win next year's presidential race. Tanzania: nothing significant.
 
 Conflict and security.
 
-Iran. Vice President Vance and Treasury Secretary Bessent wrote to Tehran this month proposing direct talks; no answer yet. Iran plans to put almost thirteen percent of next year's budget into its military.
+Iran. Tehran refuses talks unless sanctions are lifted and the American naval blockade ends, both excluded from Washington's offer. Another tanker was hit in Hormuz.
 
-Lebanon. Hezbollah warns of dangerous consequences for Israel's killing of its military commander.
+Yemen. An army commander leading the fight against the Houthis was killed in Taiz.
 
-Yemen. The Houthis say a Saudi strike killed eighteen at a market in Taiz; the government denies blame.
-
-Sudan. The government has declared Ethiopia an aggressor state over cross-border attacks, raising the risk of war between the two.
+Ukraine. Russian strikes killed at least four and blacked out Kyiv. Putin admits his cruise missile entered Finland, blaming a malfunction.
 
 International affairs.
 
-Disasters: twenty-one dead in a stadium crush in Cameroon; thirteen dead in Bolivia's heatwave; hundreds displaced by floods in Uruguay; catastrophic fire danger in southern Australia tomorrow.
+Taiwan. In a message to Republican lawmakers, as reported, Trump said the island is considered by everyone to be part of China. American policy only acknowledges Beijing's claim, without endorsing it. Taipei rejects the remark.
 
-Bangladesh. Ousted premier Hasina reached the border this morning and says she will cross today, despite a death sentence. The government says she will be arrested; clashes have already killed at least one.
+Bangladesh. Yesterday I said ousted premier Hasina was about to cross into Bangladesh; border guards turned her back.
 
-Cuba. Trump now speaks of an opportunity to liberate the island, as American forces rehearse amphibious landings nearby. Lawmakers from both parties say an attack without congressional approval would be illegal.
+Disasters: catastrophic bushfire danger in southern Australia; a deadly snowstorm on America's east coast; a fatal building collapse in Leverkusen, Germany.
 
 Economy and markets.
 
-Chip controls. On Friday I said Trump would sign. He now says he will neither sign nor veto, so the bill becomes law automatically within days. Mechanism: it bans Nvidia's advanced Blackwell chips from China, limits other approvals, requires location checks on exported chips and toughens penalties. Intended effect: stop smuggling and keep frontier computing from Beijing. Risks: China threatens retaliation, and Trump warns it could push Beijing to invade Taiwan; supporters argue delay buys America a lead, critics that it speeds China's own chipmaking. Read-through: the White House loses much of its freedom to open China to Nvidia, our largest exposure.
+China's AI debt. Dozens of companies outside technology, including a toymaker and a seasoning producer, have piled into buying AI chips to rent out computing power, often with borrowed money. Some are now abandoning projects. The toymaker expected liabilities to reach nearly eighty percent of assets, up from forty-two. The risk is a glut of weak computing alongside a shortage of advanced chips; a bust would hit Chinese lenders before Nvidia, but it tests the boom's assumption that demand absorbs everything.
 
-Federal Reserve. Trump calls it the country's most dangerous enemy and demands the lowest interest rates in the world. If investors doubt its independence, long-term borrowing costs rise, the opposite of what he wants. Last week markets still expected a January increase.
+China equities. The main mainland index is heading for its biggest annual fall since the pandemic, led by technology.
 
-AI credit. The price of insuring Oracle's debt passed four point two percent a year this month, a record, and other heavy AI borrowers have hit highs too. Lenders are doubting the payback; if funding tightens, chip orders follow.
+America's buildout. One tracker counts data centre permits up eighty-three percent this year, to more than two thousand. Building plans are still accelerating, even as lenders charge more to fund the boom.
 
-China. Fixed investment fell almost nine percent in the first eleven months, as Beijing reins in infrastructure, while consumers still will not spend. That leaves growth leaning on exports, just as trading partners turn protectionist.
+Chips. The Pentagon is removing Chinese memory maker CXMT from its list of military-linked firms, a concession that cuts against Congress's tightening.
+
+Europe's listings. New share sales raised nearly ten percent less this year, one count finds, while America raised more than sixteen times as much. War and nerves over software valuations kept candidates waiting.
+
+Mexico. Inflation rose to nearly four point seven percent with the central bank's rate at six and a quarter, narrowing the room to cut.
 
 Business and industry.
 
-Singapore's charges against Megaspeed concern an alleged conspiracy to move servers containing Nvidia chips worth about one hundred sixty-two million dollars. Volkswagen has ended Chinese production of its Bora saloon after more than three point seven million, retooling for newer models.
+Britain's Financial Conduct Authority warns consumers not to hand bank logins to AI agents, and may act against tech firms offering financial services. Ant Group's robotics spin-off Robbyant raised nearly nine hundred million dollars.
 
 Mergers and acquisitions.
 
-South Korea. Goldman Sachs agreed last week to buy eighty-one and a half percent of Tmap Mobility, a navigation app business, from SK Square, for about four hundred fifty million dollars. It is private capital taking control of an asset a Korean conglomerate is letting go.
+Britain. Poundstretcher is weighing administration after its American private equity owner failed to find a viable buyer, with more than three thousand jobs at risk. Notice could come today. Rival Poundland's collapse last month shows how hard discount retail has become to sell. Australia. A KKR affiliate is suing fund manager Perpetual over the collapsed two billion Australian dollar buyout of its wealth and trustee businesses, filed last week.
 
 Science and technology.
 
-Spacewalkers swapped out the space station's failed coolant pump, but a third outing is needed to finish the repair. Carmaker Geely has completed the first seventy-two satellites of its own orbital network.
+NASA's Artemis Three rocket, partly stacked, has reached the launch pad for a fuelling test. Researchers using AI agents beat human competitors in a leading cosmology contest. Science publisher Springer Nature has been offline for days after a cyberattack.
+
+Gadgets and consumer tech.
+
+America has finalised a ban on importing and marketing cameras and drones it identifies as rebranded DJI products. Sellers have sixty days to comply, closing the rebrand route around restrictions on DJI.
 
 Energy and environment.
 
-Warm El Nino weather has hit Peru's potato harvest, forcing Lima's chicken restaurants to ration chips.
+American coal is down more than six percent on a year ago as wind and solar expand. Ukraine is connecting more renewable capacity than in any year since the invasion.
 
 Health and medicine.
 
-Over-sixties treated in England for alcohol-related liver disease are up more than a third since before the pandemic.
+China's first Middle East respiratory syndrome cases in over a decade, three in Urumqi with one death, have Central Asia checking its borders. The source is unknown; contacts tested clear.
 
-Law and justice.
+Society.
 
-An American appeals court has temporarily halted border wall construction on a tribe's land.
+A thinktank wants Burnham to guarantee almost everyone in England a library, youth club or green space within a mile.
 
 Culture and sport.
 
-South Africa start day three of the Centurion Test sixty-three ahead of England, with eight second-innings wickets left.
+South Africa lead England by three hundred eighty-five with one wicket left, leaving England needing a record chase in the second Test.
 
 Special interests and watchlist.
 
-Arsenal: drew one-one at Crystal Palace, cutting the lead over Manchester City to four points; Fulham away is on Wednesday at eight. Cars: BYD is giving city driving assistance, free for life, to three million cars in China. Aviation: Air Canada's first Boeing seven eight seven dash ten enters service in about eight weeks. Longevity: salt substitutes can lower blood pressure, yet only two and a half percent of American adults used them by twenty twenty. Chainlink: no official post; a study found three of its cross-chain messages took up to sixty-five minutes, one mostly waiting on Ethereum. Agronomics, OriginTrail, cameras, projectors, BMW, seven-seaters: nothing.
+Cars: the American ban on Chinese cars until at least twenty forty-two awaits Trump's signature; BYD wants an invitation to build there. Cameras: China's Songdian showed its first Micro Four Thirds lens, a fourteen to one hundred millimetre zoom. Aviation: an American Airlines jet is stranded in Cuba by the flight ban. Arsenal: Fulham away tomorrow; Saka remains a doubt. Chainlink: no official post; Britain's tax authority expects tokenised fund transfers to qualify for relief from the half percent charge. Agronomics: nothing from the company; Australian and New Zealand dairy groups want labelling of yeast-made casein reviewed. OriginTrail, projectors, BMW, seven-seaters: nothing.
 
 Editorial picks.
 
-Rest of World: cooperatives of farmers and workers are building their own AI. Aeon: why probability alone misjudges risk.
+Rest of World: how China's non-tech firms borrowed their way into the AI rush. Longreads: the Madison Avenue beauty shops accused of pressuring elderly customers into enormous spending.
 
-Not returning today: CSM Environment and Carbon Brief, covering energy; CoinDesk, covering Chainlink; Euronews, covering Europe; JURIST, covering law; NYT Space, covering space; Nature, covering science; Nature Aging, covering longevity; Politico Europe, covering Europe and politics; Politico London Playbook, covering the UK.
+Not returning today: CSM Environment and Carbon Brief, covering energy; CoinDesk, covering Chainlink; JURIST, covering law; NYT Space, covering space; Nature, covering science; Nature Aging and Peter Attia, covering longevity; Politico Europe, covering Europe and politics; Politico London Playbook, covering the UK.
