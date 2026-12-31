@@ -26,6 +26,7 @@ permission, a subagent error, something else).
 
 ## Log
 
+- 2026-12-31 — OK — 1042 words, Iran strike talks, Fed minutes and the US copper tariff lead; all checks passed, no drift lines.
 - 2026-12-30 — OK — 1108 words, Houthi warnings on Saudi Red Sea ports, Cuba fallout and China's car subsidy plan; all checks passed, no drift lines.
 - 2026-12-29 — OK — 1142 words, Tuesday brief, the Cuba strike and Trump's pre-Congress moves lead; all checks passed, no drift; eleven failed feed entries flagged on air.
 - 2026-12-28 — OK — 1054 words, Monday brief, the three-sided squeeze on the AI boom and the chip bill becoming law lead; all checks passed, no drift; eleven failed feed entries flagged on air; dedented one story thread.

@@ -1,81 +1,81 @@
 Weather.
 
-Today is partly cloudy with a little rain at four to eight, tomorrow dry at two to six, and New Year's Day brings heavy, sleety rain at one to three. You will resolve to start running on Friday, open the door, and postpone the new you until February.
+Today is partly cloudy with light rain at three to six, New Year's Day carries a snow warning at minus one to two, and Saturday is dry and freezing. On Saturday you will find the de-icer ran out last winter and attack the windscreen with a loyalty card.
 
-Here are the biggest news stories and how they connect. The Gulf energy risk is spreading. Yemen's Houthis have again told people to evacuate Saudi Arabia's Red Sea ports, the kingdom's main way round the dangerous Strait of Hormuz. Households far away are paying: Singapore is raising electricity and gas tariffs from January, citing the Middle East. Yet oil dipped. My speculation: traders are treating this as threat rather than damage, so a real hit on those ports would reprice energy and inflation quickly.
+Here are the biggest news stories and how they connect. Prices are being pushed up from several directions at once. President Trump is weighing fresh strikes on Iran, lifting oil. The Federal Reserve says progress on inflation has stalled and more rate rises are coming. And a new American tariff makes imported copper, the wiring of data centres and power grids, dearer. My speculation: the artificial intelligence buildout feels this first, paying more for power, metal and money together, and January shows whether spending plans bend.
 
 Politics and government.
 
-Cuba. President Trump told regional allies he will do whatever is necessary. His Secretary of State, Rubio, phoned a grandson of Raul Castro to say a deal is still on offer, with more force if talks stall. The United Nations chief, Guterres, says the strikes broke international law. Prime Minister Burnham now says Britain cannot support them, stopping short of condemnation. North Korea's Kim answered by vowing a bigger nuclear arsenal. New accounts on betting site Polymarket wagered on the attack hours beforehand, raising suspicions of insider trading.
+UK. From tomorrow, workers gain unfair dismissal protection after six months rather than two years, and the cap on compensation goes. That raises the cost of a bad hire.
 
-United States. Elon Musk, Meta's Mark Zuckerberg and OpenAI's Sam Altman are to testify to Congress on artificial intelligence in February, House Democrats say.
+Israel. Netanyahu is refusing to leave the prime minister's residence, weeks after losing office, and his successor Eisenkot is living in a hotel.
 
-East Africa. Kenya: the electoral commission has been cleared to award a fourteen billion shilling election technology contract to Miru Systems, despite rivals' challenges. Tanzania: nothing significant.
+Kazakhstan. The ruling party wants an early presidential election, with President Tokayev eligible to run again under the new constitution.
+
+East Africa. Kenya: the competition regulator has opened an inquiry into mobile money and payments, putting the dominance of Safaricom's M-Pesa in focus. Tanzania: the electoral commission gets three new officials, but no new rules.
 
 Conflict and security.
 
-Iraq. The prime minister is folding another Iran-backed militia into state forces, while Reuters sources say Iran is sending more arms and cash to its ally Kataib Hezbollah to resist disarmament. The group says it still honours an arms control pact.
+Iran. Trump met national security aides in Florida on next steps. No decision yet, but Israel's military is on high alert.
 
-Ukraine. Russian strikes hit Kyiv again before the New Year truce, and Zelensky warns of a massive attack.
+Yemen. The Houthis say they struck a tanker at Saudi Arabia's Jazan refinery on the Red Sea; maritime agencies report a drone hit there.
 
-China. New satellite imagery shows its next aircraft carrier advancing fast, with all four catapult positions in place.
+Ukraine. A two-day New Year truce began after huge Russian strikes and a swap of three hundred fifty prisoners each. The Kremlin says new American-led talks could follow in January.
 
 International affairs.
 
-Taiwan. Taipei says Trump's repeated suggestions that it is part of China hurt efforts to secure chip supply chains.
+Cuba. President Díaz-Canel rules out surrender. Trump says the two sides talk daily, while America's embassy tells citizens to consider leaving.
 
-Bangladesh. The toll from unrest over ousted premier Hasina's failed return has reached at least seventeen.
+Turkey. It says every Russian S four hundred air-defence missile has left the country, clearing a key hurdle to buying American F thirty-five jets.
 
-Disasters: forty-one dead in a Nigerian truck crash; four dead in storms in the northeastern United States; record river levels forcing evacuations in Paraguay.
+Disasters: a magnitude six earthquake off Java; storms flooding California, forcing the Rose Parade's first ever weather postponement.
 
 Economy and markets.
 
-China's car subsidies. Mechanism: the plan for twenty twenty-seven offers six percent off a new electric or plug-in car, capped at thirteen thousand yuan, with no old car to hand in, and drops central subsidies for petrol models. Scrapping an old car still earns twelve percent. Intended effect: revive a slowing market by reaching first-time buyers. Risks: it may mostly pay people who would have bought anyway, or borrow sales from later years; supporters argue new buyers add demand that trade-ins cannot. Read-through: a targeted fiscal nudge, with no total budget announced, so do not expect a broad lift to Chinese growth or your emerging market holdings.
+Federal Reserve. Mechanism: minutes of December's meeting, where rates rose a quarter point to four to four and a quarter percent, show almost all officials expect further increases, and a couple would go bigger if inflation does not improve. Intended effect: tighten credit until inflation heads back to two percent. Risks: a Phillips curve reading says demand still needs cooling; the supply-shock school says rate rises cannot produce oil and may cost jobs for little gain. Read-through: markets expect another rise in late January, which supports the dollar and raises the discount rate on your long-dated technology earnings.
 
-AI credit. Trading in insurance against big cloud companies defaulting has averaged more than six times last year's level. Lenders are hedging the data centre boom, and dearer protection would eventually slow chip orders.
+Copper. Mechanism: a fifteen percent tariff on refined copper imports starts tomorrow, doubling in twenty twenty-eight. Intended effect: rebuild American refining for national security. Risks: American manufacturers pay more long before new plants open; supporters say only protection gets them built. Read-through: London copper jumped about seven percent, and data centres and grid upgrades get costlier.
 
-Crypto. North Korea stole a record seven billion dollars in crypto this year, Seoul's spy agency says, including October's raid on the Binance exchange, and it warns of artificial intelligence driven attacks next year.
+Artificial intelligence. Hedge funds are heading for their worst year since twenty twenty-two, hurt by the sell-off. Separately, chip designer Broadcom would reportedly lend Oracle up to fifteen point seven billion dollars to buy chips for OpenAI. Suppliers financing their own customers flatters demand.
 
-Business and industry.
-
-Britain. Outsourcer Capita, which runs government contracts, is preparing an emergency fundraising, reportedly about one hundred ninety million pounds, and ministers have hired restructuring experts to plan for trouble. Discount chain Poundstretcher now has ten business days' protection from creditors to find a buyer.
+Chips. America's tighter export controls become law tomorrow. China has promised countermeasures but named none.
 
 Mergers and acquisitions.
 
-Belgium. French private equity firm Ardian is buying a majority of Wyre, a Flanders fibre network, from Liberty Global for seven hundred eleven million euros. The sale pays down debt before Liberty lists its Dutch and Belgian business next year; private capital wants steady infrastructure cash flows.
+Britain. American investors Sixth Street and Bayview are reportedly in exclusive talks to buy Aldermore, the specialist mortgage and car lender, from South Africa's FirstRand. No price is disclosed. FirstRand is retreating after costly British motor finance compensation; private capital sees a chance to buy once that bill is known.
 
-South Korea. The competition regulator has blocked internet group Naver's takeover of Dunamu, operator of the dominant crypto exchange Upbit, fearing search and payments power would steer users to it.
-
-Global. Deals passed five trillion dollars this year, the second-highest on record, driven by the rush for artificial intelligence capabilities. The Iran war pushed Gulf dealmaking to an eight-year low.
+Reckitt will pay four hundred twenty-five million dollars to settle most American claims over its baby formula, clearing the way to sell that nutrition business.
 
 Science and technology.
 
-Google says a hacker stole software code from two of its new Gemini artificial intelligence models, which experts call the first disclosed theft of its kind from a major Silicon Valley firm. On the space station, spacewalkers installed a new cooling pump, and it is working.
+Physicists at Europe's particle laboratory report compelling evidence for a new family of exotic particles, built from two charm quarks and two charm antiquarks, which helps explain how matter binds together.
 
 Gadgets and consumer tech.
 
-Samsung is rolling out a hearing aid feature in America for its Galaxy Buds three Pro and four Pro, aimed at adults with mild to moderate hearing loss, turning earbuds people own into medical devices.
+Google is removing Camera Coach, its artificial intelligence photo guide, from Pixel ten and eleven phones at the end of January, citing little use. Sony's new PlayStation privacy policy lets it train artificial intelligence on your data, with no dedicated opt-out.
+
+Energy and environment.
+
+Offshore wind developers, including BP and TotalEnergies, are threatening to delay or cancel European projects as costs surge.
 
 Health and medicine.
 
-American drug overdoses are back to pre-pandemic levels, but addiction experts worry about treatment cuts.
+Black and Asian women in Britain are much less likely to have successful fertility treatment, a study finds.
+
+Law and justice.
+
+Yesterday I said new Polymarket accounts bet on the Cuba attack beforehand. Trump has signed a law banning prediction market wagers on war and death. Snapchat's owner will pay up to five hundred million dollars to settle American teen safety claims.
 
 Society.
 
-Britons aged sixty-five and over are projected to outnumber under-eighteens next year for the first time. The accountancy firm PwC also expects the slowest population growth this century, meaning fewer workers per pensioner and more pressure on taxes.
-
-Culture and sport.
-
-England lost the second Test by one hundred ninety-one runs, so the series is one all, with the decider in Cape Town from Sunday.
+Graduate job adverts on the British recruiter Reed's site are down nearly eighty percent in four years; its boss blames artificial intelligence, though higher employer taxes also play a part.
 
 Special interests and watchlist.
 
-Agronomics. Annual results, to June: net asset value per share down almost eight percent. BlueNalu, the cultivated seafood firm, was written down by eleven point three million pounds, to about half a million. CellX and Umami Bioworks were written off, and California Cultured cut heavily. Liberation Bioindustries, the biggest holding by value, was marked up.
-
-Arsenal: Fulham away tonight; Manchester City drew, so victory puts Arsenal six points clear. Aviation: America ordered wing inspections on some Boeing seven five seven jets after thirteen crack reports. Cars: BYD's Denza brand launched its Z sports car in China, from about eighty thousand dollars. Chainlink: no official post. OriginTrail, cameras, projectors, BMW, seven-seaters: nothing.
+Arsenal: won two-one at Fulham and lead by six points; Ipswich at home on Saturday at three. Cars: Trump has signed the ban on Chinese car sales in America until at least twenty forty-two. Aviation: Air India has quietly dropped streaming entertainment, including on planes with no seatback screens. Cameras: Panasonic holds its final event marking twenty-five years of LUMIX on the twenty-third of January. Chainlink: its year in review says more than sixteen billion dollars of tokens moved onto its cross-chain system. Agronomics: nothing from the company; portfolio firm CellX is moving away from cultivated meat. OriginTrail, projectors, BMW, seven-seaters: nothing.
 
 Editorial picks.
 
-New Lines: why Lebanon's veteran speaker Nabih Berri has broken with Hezbollah. The Intelligence: what Himalayan salt reveals about one of the world's most dangerous rivalries.
+The Intelligence: why access to pornography and social attitudes to it have drifted apart, and what that means economically. Longreads: a doula on childbirth's battle between safety and autonomy.
 
-Not returning today: CSM Environment and Carbon Brief, covering energy; CoinDesk, covering Chainlink; Google News robot vacuums, covering projectors; JURIST, covering law; NYT Space, covering space; Peter Attia, covering longevity; Politico Europe, covering Europe and politics; Politico London Playbook, covering the UK.
+Not returning today: CSM Commentary, CSM Environment, CSM Politics, Carbon Brief, CoinDesk, Google News robot vacuums, JURIST, NYT Space, Nature, Peter Attia, Politico Europe, Politico London Playbook.
