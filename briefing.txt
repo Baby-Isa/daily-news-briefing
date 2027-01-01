@@ -1,81 +1,93 @@
 Weather.
 
-Today is partly cloudy with light rain at three to six, New Year's Day carries a snow warning at minus one to two, and Saturday is dry and freezing. On Saturday you will find the de-icer ran out last winter and attack the windscreen with a loyalty card.
+Storm Eric brings heavy rain, perhaps with snow, at zero to two degrees today, then Saturday is dry and freezing and Sunday sleety, both dipping below zero. Tomorrow you will stride confidently onto the ice in your smoothest trainers and discover figure skating.
 
-Here are the biggest news stories and how they connect. Prices are being pushed up from several directions at once. President Trump is weighing fresh strikes on Iran, lifting oil. The Federal Reserve says progress on inflation has stalled and more rate rises are coming. And a new American tariff makes imported copper, the wiring of data centres and power grids, dearer. My speculation: the artificial intelligence buildout feels this first, paying more for power, metal and money together, and January shows whether spending plans bend.
+Here are the biggest news stories and how they connect. The year opens with walls going up. America has raised its tariff on Canadian cars, China vows to answer the American ban on its vehicles, and South Africa and Rwanda lose duty-free access to American markets today. Each adds cost or closes a market just as British households absorb far dearer energy. My speculation: a Democratic Congress, taking over on Sunday, will contest trade powers but reverse little quickly, so goods inflation gets another push.
 
 Politics and government.
 
-UK. From tomorrow, workers gain unfair dismissal protection after six months rather than two years, and the cap on compensation goes. That raises the cost of a bad hire.
+United States. President Trump has ordered investigations and enforcement under a nineteen fifty-four anti-communist law, aimed at ties to Cuba, raising free speech concerns. His allies on Washington's planning commission approved his golf course plan before Democrats arrive, though a judge still blocks it.
 
-Israel. Netanyahu is refusing to leave the prime minister's residence, weeks after losing office, and his successor Eisenkot is living in a hotel.
+UK. Burnham puts the cost of living at the centre of his plans for the year. From today, firms must warn customers before subscriptions renew.
 
-Kazakhstan. The ruling party wants an early presidential election, with President Tokayev eligible to run again under the new constitution.
-
-East Africa. Kenya: the competition regulator has opened an inquiry into mobile money and payments, putting the dominance of Safaricom's M-Pesa in focus. Tanzania: the electoral commission gets three new officials, but no new rules.
+East Africa. Kenya: on Wednesday I said the electoral commission had been cleared to award its election technology contract to Miru Systems. The High Court has now temporarily blocked the signing. Funding shortfalls threaten food aid for more than six hundred twenty-five thousand refugees, and the economy grew four point nine percent in the third quarter, steady on a year earlier. Tanzania: nothing significant.
 
 Conflict and security.
 
-Iran. Trump met national security aides in Florida on next steps. No decision yet, but Israel's military is on high alert.
+Iran. Yesterday I said Trump was weighing fresh strikes. He now says nothing is imminent. Tehran is seeking regional talks, while warning of an unlimited response to any attack.
 
-Yemen. The Houthis say they struck a tanker at Saudi Arabia's Jazan refinery on the Red Sea; maritime agencies report a drone hit there.
+Yemen. The Saudi-led coalition says it intercepted a Houthi cruise missile and drones, and accuses the group of mining the Red Sea.
 
-Ukraine. A two-day New Year truce began after huge Russian strikes and a swap of three hundred fifty prisoners each. The Kremlin says new American-led talks could follow in January.
+Ukraine. The New Year truce ends today. A news agency analysis finds Russia made almost no territorial advances in twenty twenty-six.
+
+Pakistan. Twenty-three soldiers and forty-five militants have been killed in fighting in two provinces, Pakistan says.
+
+Sudan. A drone strike on a hotel killed an Al Jazeera cameraman, as tension with Ethiopia rises.
 
 International affairs.
 
-Cuba. President Díaz-Canel rules out surrender. Trump says the two sides talk daily, while America's embassy tells citizens to consider leaving.
+Three to be aware of: an avalanche in Indian Kashmir, at least twenty-eight dead and many missing; a bus crash in Turkey, twenty-three dead; severe storms in California.
 
-Turkey. It says every Russian S four hundred air-defence missile has left the country, clearing a key hurdle to buying American F thirty-five jets.
+Cuba. Trump says Israeli intelligence warned him Cuban drones could target his Florida estate. Separately, Reuters sources say American intelligence has not established the Cuban missile programme he cites.
 
-Disasters: a magnitude six earthquake off Java; storms flooding California, forcing the Rose Parade's first ever weather postponement.
+Taiwan. China's President Xi used his New Year address to urge Taiwanese to support reunification.
+
+Lebanon. The United Nations peacekeeping mission's mandate has expired, and withdrawal is beginning.
 
 Economy and markets.
 
-Federal Reserve. Mechanism: minutes of December's meeting, where rates rose a quarter point to four to four and a quarter percent, show almost all officials expect further increases, and a couple would go bigger if inflation does not improve. Intended effect: tighten credit until inflation heads back to two percent. Risks: a Phillips curve reading says demand still needs cooling; the supply-shock school says rate rises cannot produce oil and may cost jobs for little gain. Read-through: markets expect another rise in late January, which supports the dollar and raises the discount rate on your long-dated technology earnings.
+UK energy. The price cap rises twenty-six percent today, adding about four hundred forty pounds a year to a typical bill and wiping out the one hundred pound support payment. April brings a forecast fall of only one percent, because grid upgrades cost money. This is cost-push inflation: it lifts the headline rate while squeezing spending, leaving the Bank of England to choose between guarding price expectations and sparing a weakening consumer. Sterling turns on which it picks.
 
-Copper. Mechanism: a fifteen percent tariff on refined copper imports starts tomorrow, doubling in twenty twenty-eight. Intended effect: rebuild American refining for national security. Risks: American manufacturers pay more long before new plants open; supporters say only protection gets them built. Read-through: London copper jumped about seven percent, and data centres and grid upgrades get costlier.
+Canada tariffs. Mechanism: America has raised duties on Canadian passenger cars and parts from twenty-five to thirty-five percent, short of the doubling Trump had threatened. Intended effect: pull production south. Risks: the two countries' supply chains are deeply integrated, so American buyers and factories may pay; protection's defenders answer that investment will follow the tariff. Read-through: more goods inflation for a Federal Reserve already signalling rate rises, which keeps pressure on your long-dated technology holdings.
 
-Artificial intelligence. Hedge funds are heading for their worst year since twenty twenty-two, hurt by the sell-off. Separately, chip designer Broadcom would reportedly lend Oracle up to fifteen point seven billion dollars to buy chips for OpenAI. Suppliers financing their own customers flatters demand.
+China. Beijing vows countermeasures against America's ban on Chinese car sales. None are specified yet.
 
-Chips. America's tighter export controls become law tomorrow. China has promised countermeasures but named none.
+Outlook. Economists polled by the Financial Times expect major economies to withstand artificial intelligence job disruption this year, though younger workers look vulnerable. Over-investment in the technology is among the risks to growth.
+
+Business and industry.
+
+A whistleblower alleges that the chief executive of server maker Supermicro knew of bribes in a scheme smuggling Nvidia chips to China. These are allegations only, but they sharpen the enforcement risk around our largest exposure.
 
 Mergers and acquisitions.
 
-Britain. American investors Sixth Street and Bayview are reportedly in exclusive talks to buy Aldermore, the specialist mortgage and car lender, from South Africa's FirstRand. No price is disclosed. FirstRand is retreating after costly British motor finance compensation; private capital sees a chance to buy once that bill is known.
+Britain. Private equity firm BC Partners had seen an opening to revive Saudi Arabia's five billion dollar LIV Golf venture. The effort has unravelled, defeated by the sport's rivalries: money alone cannot buy a settled competition.
 
-Reckitt will pay four hundred twenty-five million dollars to settle most American claims over its baby formula, clearing the way to sell that nutrition business.
+United States. Chip start-up Groq wants a lawsuit over Nvidia's twenty billion dollar licensing deal thrown out, arguing takeover law does not apply. The outcome matters for deals that hire talent without buying the company.
 
 Science and technology.
 
-Physicists at Europe's particle laboratory report compelling evidence for a new family of exotic particles, built from two charm quarks and two charm antiquarks, which helps explain how matter binds together.
+American security agencies say artificial intelligence research has weakened confidence in several encryption methods, including the family of elliptic curves Bitcoin relies on, and urge migration. No attack on Bitcoin has been shown. Chrome and Firefox plan to drop one affected type of security certificate by March.
 
 Gadgets and consumer tech.
 
-Google is removing Camera Coach, its artificial intelligence photo guide, from Pixel ten and eleven phones at the end of January, citing little use. Sony's new PlayStation privacy policy lets it train artificial intelligence on your data, with no dedicated opt-out.
+A California law taking effect today requires web browsers to offer a setting that automatically tells websites not to sell or share your personal data.
 
 Energy and environment.
 
-Offshore wind developers, including BP and TotalEnergies, are threatening to delay or cancel European projects as costs surge.
+Artificial intelligence firms are building their own power: an unnamed tech giant will be served by a three point two billion dollar gas plant in Texas. Uganda begins pumping export crude on the twenty-second.
 
 Health and medicine.
 
-Black and Asian women in Britain are much less likely to have successful fertility treatment, a study finds.
+From today, anyone born in two thousand nine or later can never legally be sold tobacco in Britain.
+
+Built environment.
+
+A judge has paused a twelve-year tax break for Oracle's forty-three billion dollar Michigan data centre, pending review.
 
 Law and justice.
 
-Yesterday I said new Polymarket accounts bet on the Cuba attack beforehand. Trump has signed a law banning prediction market wagers on war and death. Snapchat's owner will pay up to five hundred million dollars to settle American teen safety claims.
+California's Supreme Court blocked Governor Newsom's bid to commute hundreds of death sentences. Two Claude subscribers are suing Anthropic over hidden software that inspected their computers. The company has apologised, removed the code and promised audits.
 
-Society.
+Culture and sport.
 
-Graduate job adverts on the British recruiter Reed's site are down nearly eighty percent in four years; its boss blames artificial intelligence, though higher employer taxes also play a part.
+Grand Theft Auto six has sold more than sixty-five million copies, analysts estimate.
 
 Special interests and watchlist.
 
-Arsenal: won two-one at Fulham and lead by six points; Ipswich at home on Saturday at three. Cars: Trump has signed the ban on Chinese car sales in America until at least twenty forty-two. Aviation: Air India has quietly dropped streaming entertainment, including on planes with no seatback screens. Cameras: Panasonic holds its final event marking twenty-five years of LUMIX on the twenty-third of January. Chainlink: its year in review says more than sixteen billion dollars of tokens moved onto its cross-chain system. Agronomics: nothing from the company; portfolio firm CellX is moving away from cultivated meat. OriginTrail, projectors, BMW, seven-seaters: nothing.
+Arsenal: Ipswich at home tomorrow at three; Max Dowman, just seventeen, has signed his first professional contract, to twenty twenty-nine. Aviation: Icelandair has raised its order for Airbus's long-range narrow-body to seventeen, and Delta faces a second lawsuit alleging artificial intelligence sets fares from passengers' searches. Cameras: chipmaker Gpixel has unveiled a fifty-two megapixel Four Thirds sensor; no camera uses it yet. Chainlink: no official post. Agronomics: nothing new. OriginTrail, projectors, BMW, cars, seven-seaters: nothing.
 
 Editorial picks.
 
-The Intelligence: why access to pornography and social attitudes to it have drifted apart, and what that means economically. Longreads: a doula on childbirth's battle between safety and autonomy.
+The Intelligence: how researchers in Antarctica keep holiday traditions alive. Longreads: a retired professor who turned the Rio Grande into a memorial to the people he lost.
 
-Not returning today: CSM Commentary, CSM Environment, CSM Politics, Carbon Brief, CoinDesk, Google News robot vacuums, JURIST, NYT Space, Nature, Peter Attia, Politico Europe, Politico London Playbook.
+Not returning today: CSM Commentary, CSM Environment, CSM Politics, Carbon Brief, CoinDesk, Construction Dive, Euronews, Google News Rebellyous and LiveKindly, Google News robot vacuums, JURIST, NYT Space, Nature, Nature Aging, Peter Attia, Politico Europe, Politico London Playbook, Skift Meetings.

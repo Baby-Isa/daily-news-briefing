@@ -26,6 +26,7 @@ permission, a subagent error, something else).
 
 ## Log
 
+- 2027-01-01 — OK — 1136 words, New Year trade barriers, the UK price cap rise and US trade powers ahead of the new Congress lead; all checks passed, no drift lines.
 - 2026-12-31 — OK — 1042 words, Iran strike talks, Fed minutes and the US copper tariff lead; all checks passed, no drift lines.
 - 2026-12-30 — OK — 1108 words, Houthi warnings on Saudi Red Sea ports, Cuba fallout and China's car subsidy plan; all checks passed, no drift lines.
 - 2026-12-29 — OK — 1142 words, Tuesday brief, the Cuba strike and Trump's pre-Congress moves lead; all checks passed, no drift; eleven failed feed entries flagged on air.
